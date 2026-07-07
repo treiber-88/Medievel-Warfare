@@ -1,0 +1,477 @@
+ORNI:
+	Inherits: ^AttackPlane
+	Inherits@AUTOTARGET: ^AutoTargetAll
+	Inherits@AUTOTARGETDEF: ^AutoTargetDefenses
+	Valued:
+		Cost: 1200
+	Tooltip:
+		Name: Ornithopter
+	Buildable:
+		Description: The Ornithopter is an aircraft that flies by flapping its wings.\n  Strong vs Buildings, Cavalry\n  Weak vs Infantry\n  Moderate vs Aircrafts\n  Can attack Aircraft\n\nTrains: 1 Peasant\n
+		BuildPaletteOrder: 40
+		Prerequisites: anyhq
+		Queue: MSiege.GDI
+		BuildDurationModifier: 40
+		IconPalette: raicon
+	Aircraft:
+		CruiseAltitude: 2560
+		InitialFacing: 192
+		TurnSpeed: 4
+		Speed: 158
+		RepulsionSpeed: 40
+		MaximumPitch: 56
+		IdleBehavior: ReturnToBase
+	Health:
+		HP: 10000
+	Armor:
+		Type: LightCavalry
+	RevealsShroud:
+		Range: 10c0
+		Type: CenterPosition
+	Armament:
+		Weapon: ornispearthrow
+		Name: primary
+		LocalOffset: 1024,0,-213
+		PauseOnCondition: !ammo
+	AttackAircraft:
+		AttackType: Strafe
+		FacingTolerance: 20
+	RenderSprites:
+		Image: orni
+		PlayerPalette: raplayer
+	AmmoPool:
+		Ammo: 6
+		Name: primary
+		Armaments: primary
+		PipCount: 6
+		ReloadCount: 2
+		SelfReloadDelay: 125
+		AmmoCondition: ammo
+	ReloadAmmoPool:
+		AmmoPool: primary
+		Delay: 125
+		Count: 2
+	WithMoveAnimation:
+		MoveSequence: move
+	SpawnActorOnDeath:
+		Actor: ORNI.Husk
+	AutoTarget:
+		TargetWhenIdle: false
+		TargetWhenDamaged: false
+		EnableStances: false
+	SelectionDecorations:
+		VisualBounds: 2048, 1365
+	Voiced:
+		VoiceSet: VehicleVoice
+	PersonValued:
+		ActorCount: 1
+		ConvertingActors: mwwand1, mwwand2, mwwand3, mwwand4, mwwand5, mwwand6, mwwand10, mwwand11, mwwand12, noble1, noble2, noble3, noble4
+	Targetable@CombatRole:
+		TargetTypes: Flying
+	AutoTargetPriority@Counter1:
+		ValidTargets: HeavyCavalry, RegularCavalry, LightCavalry, Support, Flying, Defenses
+		Priority: 4
+	
+WARKITE:
+	Inherits: ^Helicopter
+	Inherits@EXPERIENCE: ^GainsExperience
+	Inherits@AUTOTARGET: ^AutoTargetAll
+	Inherits@AUTOTARGETDEF: ^AutoTargetDefenses
+	HitShape:
+	Valued:
+		Cost: 1000
+	Tooltip:
+		Name: WarKite
+	Buildable:
+		Description: The Warkite is a manned heavier-than-air craft with wing surfaces \nthat react against the air to create lift and drag.\n  Strong vs Infantry\n  Weak vs Cavalry and Buildings\n  Moderate vs Aircraft\n  Can attack Aircraft\n\nTrains: 1 Peasant\n
+		BuildPaletteOrder: 40
+		Prerequisites: anyhq
+		Queue: MSiege.Nod
+		BuildDurationModifier: 40
+		IconPalette: raicon
+	Aircraft:
+		InitialFacing: 224
+		TurnSpeed: 10
+		Speed: 158
+	Health:
+		HP: 9000
+	Armor:
+		Type: LightCavalry
+	RevealsShroud:
+		Range: 10c0
+		Type: CenterPosition
+	Armament:
+		Name: primary
+		Weapon: warkitecrossbow
+		LocalOffset: 341,0,456
+		PauseOnCondition: !ammo
+	AttackAircraft:
+		AttackType: Hover
+		FacingTolerance: 20
+	RenderSprites:
+		Image: warkite
+		PlayerPalette: raplayer
+	AmmoPool:
+		Ammo: 10
+		Name: primary
+		Armaments: primary
+		PipCount: 5
+		ReloadCount: 10
+		SelfReloadDelay: 200
+		AmmoCondition: ammo
+	ReloadAmmoPool:
+		AmmoPool: primary
+		Delay: 200
+		Count: 10
+	AutoTarget:
+	WithAttackAnimation:
+		AttackSequence: attack
+	Voiced:
+		VoiceSet: VehicleVoice
+	SpawnActorOnDeath@1:
+		Actor: WARKITEMAN.Husk
+	SpawnActorOnDeath@2:
+		Actor: WARKITEKITE.Husk
+	PersonValued:
+		ActorCount: 1
+		ConvertingActors: mwwand1, mwwand2, mwwand3, mwwand4, mwwand5, mwwand6, mwwand10, mwwand11, mwwand12, noble1, noble2, noble3, noble4
+	Targetable@CombatRole:
+		TargetTypes: Flying
+	AutoTargetPriority@Counter1:
+		ValidTargets: Light, Heavy, Ranged, Support, Flying, LightCavalry
+		Priority: 4
+	SelectionDecorations:
+		VisualBounds: 1109, 1109, 0, -213
+	Selectable:
+		Bounds: 1109, 1109, 0, -213
+	  
+DRGNRDR:
+	Inherits: ^Helicopter
+	Inherits@EXPERIENCE: ^GainsExperience
+	Inherits@AUTOTARGET: ^AutoTargetAll
+	Inherits@AUTOTARGETDEF: ^AutoTargetDefenses
+	GrantRandomCondition:
+		Conditions: valida, validb
+		FallbackCondition: validb
+# anti error fix
+	ExternalCondition@valida:
+		Condition: valida
+	Valued:
+		Cost: 2000
+	Tooltip:
+		Name: Dragon Rider
+	Buildable:
+		Description: The Dragon Rider is a legendary creature, \ntypically scaled or fire-spewing and with serpentine, \nreptilian or avian traits mounted and controlled by a Tamer.\n  Strong vs Infantry, Buildings and Aircraft\n  Moderate vs Cavalry\n  Can attack Aircraft\n\nTrains: 1 Peasant\n
+		BuildPaletteOrder: 100
+		Prerequisites: anycastle
+		Queue: MSiege.GDI
+		BuildDurationModifier: 40
+		IconPalette: raicon
+	Aircraft:
+		InitialFacing: 224
+		TurnSpeed: 10
+		Speed: 100
+	Health:
+		HP: 19000
+	Armor:
+		Type: LightCavalry
+	RevealsShroud:
+		Range: 10c0
+		Type: CenterPosition
+	Armament@Ground:
+		Name: primary
+		Weapon: dragonfire
+		LocalOffset: 1024,0,-213
+		PauseOnCondition: !ammo
+	Armament@Air:
+		Name: secondary
+		Weapon: dragonfireair
+		LocalOffset: 1024,0,-213
+		PauseOnCondition: !ammo
+	AttackAircraft:
+		AttackType: Hover
+		FacingTolerance: 20
+	RenderSprites:
+		Image: drgnrdr
+		PlayerPalette: raplayer
+	AmmoPool:
+		Ammo: 15
+		Name: primary
+		Armaments: primary, secondary
+		PipCount: 5
+		ReloadCount: 2
+		ReloadDelay: 20
+		AmmoCondition: ammo
+	ReloadAmmoPool:
+		AmmoPool: primary
+		Delay: 20
+		Count: 2
+	SpawnActorOnDeath:
+		Actor: DRAGON.Husk
+		RequiresCondition: !valida
+	AutoTarget:
+	SelectionDecorations:
+		VisualBounds: 1707, 1707, 0, 0
+	Selectable:
+		Bounds: 1707, 1707, 0, 0
+	FireWarheadsOnDeath:
+		Weapon: DragonFlame
+		EmptyWeapon: DragonFlame
+	Voiced:
+		VoiceSet: DragonVoice
+	SpawnActorOnDeath@Prime:
+		Actor: DRGNEMPTY
+		Probability: 33
+		OwnerType: InternalName
+		InternalOwner: Neutral
+		RequiresCondition: valida && !validb
+	PersonValued:
+		ActorCount: 1
+		ConvertingActors: mwwand1, mwwand2, mwwand3, mwwand4, mwwand5, mwwand6, mwwand10, mwwand11, mwwand12, noble1, noble2, noble3, noble4
+	Targetable@CombatRole:
+		TargetTypes: Flying
+
+		
+DRAGONWALK:
+	Inherits: ^Siege
+	Inherits@AUTOTARGET: ^AutoTargetGround
+	-FireWarheadsOnDeath@Tib:
+	Valued:
+		Cost: 2500
+	Tooltip:
+		Name: Dragon (Rampaging)
+	Mobile:
+		TurnSpeed: 10
+		Speed: 60
+	Health:
+		HP: 75000
+	Armament:
+		Weapon: Dragonbite
+	AttackFrontal:
+	AutoTarget:
+		ScanRadius: 11
+	RenderSprites:
+		Image: dragonground
+		PlayerPalette: raplayer
+	WithInfantryBody:
+		IdleSequences: stand
+		DefaultAttackSequence: shoot
+	Armor:
+		Type: HeavyCavalry
+	Selectable:
+		Bounds: 1493, 1493, 0, -256
+	Targetable:
+		TargetTypes: Ground, Siege
+	WithDeathAnimation:
+		DeathSequencePalette: raplayer
+		DeathTypes:
+			DefaultDeath: 1
+			RippedApartDeath: 1
+			PoisonDeath: 1
+			BallistaDeath: 1
+			BurnToDeath: 1
+	Voiced:
+		VoiceSet: DragonVoice
+	ExternalCondition@INSTANT:
+		Condition: DragonGroundDead
+	AttackWander: 
+		WanderMoveRadius: 3
+		MinMoveDelay: 50
+		MaxMoveDelay: 750
+	
+DAVINCI:
+	Inherits: ^Helicopter
+	Inherits@EXPERIENCE: ^GainsExperience
+	Inherits@AUTOTARGET: ^AutoTargetGround
+	Inherits@AUTOTARGETDEF: ^AutoTargetDefenses
+	Valued:
+		Cost: 2500
+	Tooltip:
+		Name: Strange Aircraft
+	Aircraft:
+		InitialFacing: 224
+		TurnSpeed: 100
+		Speed: 55
+	Buildable:
+		BuildPaletteOrder: 100
+		Prerequisites: anycastle, ~disabled
+		Queue: MSiege.GDI, MSiege.Nod
+		BuildDurationModifier: 40
+		IconPalette: raicon
+	Health:
+		HP: 35000
+	Armor:
+		Type: MediumCavalry
+	RevealsShroud:
+		Range: 8c0
+		Type: CenterPosition
+	Armament:
+		Weapon: thopterbomb
+		LocalOffset: 1024,0,-213
+	SelectionDecorations:
+		VisualBounds: 1707, 1536, 0, -171
+	Selectable:
+		Bounds: 1707, 1536, 0, -171
+	AttackAircraft:
+		AttackType: Hover
+		FacingTolerance: 20
+	RenderSprites:
+		Image: davinci
+		PlayerPalette: raplayer
+	SpawnActorOnDeath:
+		Actor: DAVINCI.Husk
+	AutoTarget:
+		ScanRadius: 5
+		InitialStance: AttackAnything
+	FireWarheadsOnDeath:
+		Weapon: DragonFlame
+		EmptyWeapon: DragonFlame
+	Voiced:
+		VoiceSet: VehicleVoice
+	PersonValued:
+		ActorCount: 0
+		ConvertingActors: mwwand1, mwwand2, mwwand3, mwwand4, mwwand5, mwwand6, mwwand10, mwwand11, mwwand12, noble1, noble2, noble3, noble4
+	Targetable@CombatRole:
+		TargetTypes: Flying
+	   
+WRBLN:
+	Inherits: ^Helicopter
+	Inherits@EXPERIENCE: ^GainsExperience
+	Inherits@AUTOTARGET: ^AutoTargetAll
+	Inherits@AUTOTARGETDEF: ^AutoTargetDefenses
+	Valued:
+		Cost: 1700
+	Tooltip:
+		Name: War Balloon
+	Buildable:
+		Description: The War Balloon is a lighter than air aircraft consisting\n of a bag, called an envelope, which contains heated air. A Soldier with a double barreled crossbow stands at the front.\n  Strong vs Infantry and Aircraft\n  Moderate vs Cavalry and Buildings\n  Can attack Aircraft\n\nTrains: 1 Peasant\n
+		BuildPaletteOrder: 100
+		Prerequisites: anycastle
+		Queue: MSiege.Nod
+		BuildDurationModifier: 40
+		IconPalette: raicon
+	Aircraft:
+		InitialFacing: 224
+		TurnSpeed: 5
+		Speed: 70
+	Health:
+		HP: 29000
+	Armor:
+		Type: LightCavalry
+	RevealsShroud:
+		Range: 10c0
+		Type: CenterPosition
+	Armament:
+		Weapon: balloncrossbow
+		Name: primary
+		LocalOffset: 404,100,513, 404,-100,513
+		PauseOnCondition: !ammo
+	AttackAircraft:
+		AttackType: Hover
+		FacingTolerance: 20
+	RenderSprites:
+		Image: warballoon
+		PlayerPalette: raplayer
+	AmmoPool:
+		Name: primary
+		Ammo: 14
+		Armaments: primary, secondary
+		PipCount: 5
+		ReloadCount: 10
+		ReloadDelay: 200
+		AmmoCondition: ammo
+	ReloadAmmoPool:
+		AmmoPool: primary
+		Delay: 200
+		Count: 10
+	SpawnActorOnDeath:
+		Actor: WRBLN.Husk
+	AutoTarget:
+	FireWarheadsOnDeath:
+		Weapon: Balloonpop
+		EmptyWeapon: Balloonpop
+	WithAttackAnimation:
+		AttackSequence: attack
+	SelectionDecorations:
+		VisualBounds: 1707, 2219, 0, -1024
+	Selectable:
+		Bounds: 1707, 2219, 0, -1024
+	Voiced:
+		VoiceSet: BalloonVoice
+	PersonValued:
+		ActorCount: 1
+		ConvertingActors: mwwand1, mwwand2, mwwand3, mwwand4, mwwand5, mwwand6, mwwand10, mwwand11, mwwand12, noble1, noble2, noble3, noble4
+	Targetable@CombatRole:
+		TargetTypes: Flying
+	AutoTargetPriority@Counter1:
+		ValidTargets: Light, Heavy, Ranged, Support, Flying, LightCavalry, RegularCavalry, Defenses
+		Priority: 4
+		
+			  
+PLACEHOLDERPLANE:
+	Inherits: ^Plane
+	Interactable:
+	HitShape:
+	-AppearsOnRadar:
+	RenderSprites:
+		Image: placeholder
+		Palette: empty
+	Tooltip:
+		Name:
+	Valued:
+		Cost: 2000
+	Aircraft:
+		TurnSpeed: 4
+		Speed: 303
+		Repulsable: False
+	Health:
+		HP: 15000
+	Armor:
+		Type: Heavy
+	AttackBomber:
+		Armaments: gun, bombs
+		Guns: gun
+		Bombs: bombs
+	Armament@GUNS:
+		Name: gun
+		Weapon: rottenkadaver
+	WithMuzzleOverlay:
+	Armament@BOMBS:
+		Name: bombs
+		Weapon: none
+		
+PLACEHOLDERFLAMESTRIKE:
+	Inherits: ^Plane
+	Interactable:
+	HitShape:
+	-AppearsOnRadar:
+	RenderSprites:
+		Image: placeholder
+		Palette: empty
+	Tooltip:
+		Name:
+	Valued:
+		Cost: 2000
+	Aircraft:
+		TurnSpeed: 4
+		Speed: 303
+		Repulsable: False
+		CruiseAltitude: 13c0
+		IdealSeparation: 0c512
+	Health:
+		HP: 15000
+	Armor:
+		Type: Heavy
+	AttackBomber:
+		Armaments: gun, bombs
+		Guns: gun
+		Bombs: bombs
+	Armament@GUNS:
+		Name: gun
+		Weapon: firebarrage
+		LocalOffset: 0,0,-43, 0,100,-43, 0,100,-43
+	WithMuzzleOverlay:
+	Armament@BOMBS:
+		Name: bombs
+		Weapon: firebarrage
+		LocalOffset: 0,0,-43, 0,100,-43, 0,100,-43

@@ -1,0 +1,292 @@
+resources:
+	Defaults:
+		TilesetOverrides:
+			WINTER: TEMPERAT
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+			SNOW: TEMPERAT
+			DESERT: TEMPERAT
+	guns1:
+		Filename: guns1.shp
+	guns2:
+		Filename: guns2.shp
+	guns3:
+		Filename: guns3.tem
+	guns4:
+		Filename: guns4.tem
+	guns5:
+		Filename: guns5.tem
+	guns6:
+		Filename: guns6.tem
+	reslumb1:
+		Filename: reslumb1.tem
+	reslumb2:
+		Filename: reslumb2.tem
+	reslumb3:
+		Filename: reslumb3.tem
+	reslumb4:
+		Filename: reslumb4.tem
+	reslumb5:
+		Filename: reslumb5.tem
+	reslumb6:
+		Filename: reslumb6.tem
+	goods1:
+		Filename: resgoods1.tem
+	goods2:
+		Filename: resgoods2.tem
+	goods3:
+		Filename: resgoods3.tem
+	goods4:
+		Filename: resgoods4.tem
+	goods5:
+		Filename: resgoods5.tem
+	wood1:
+		Filename: reswoodall.tem
+		Length: 5
+	wood2:
+		Filename: reswoodall.tem
+		Length: 5
+		Start: 5
+	wood3:
+		Filename: reswoodall.tem
+		Length: 5
+		Start: 10
+	wood4:
+		Filename: reswoodall.tem
+		Length: 5
+		Start: 15
+	wood5:
+		Filename: reswoodall.tem
+		Length: 5
+		Start: 20
+	wood6:
+		Filename: reswoodall.tem
+		Length: 5
+		Start: 25
+	wood7:
+		Filename: reswoodall.tem
+		Length: 5
+		Start: 30
+	crop1:
+		Filename: rescrop.tem
+		Length: 12
+		Start: 0
+	crop2:
+		Filename: rescrop.tem
+		Length: 12
+		Start: 12	
+	crop3:
+		Filename: rescrop.tem
+		Length: 12
+		Start: 24
+	crop4:
+		Filename: rescrop.tem
+		Length: 12
+		Start: 36
+	crop5:
+		Filename: rescrop.tem
+		Length: 12
+		Start: 48
+	crop6:
+		Filename: rescrop.tem
+		Length: 12
+		Start: 60
+	crop7:
+		Filename: rescrop.tem
+		Length: 12
+		Start: 72
+	crop8:
+		Filename: rescrop.tem
+		Length: 12
+		Start: 84
+	crop9:
+		Filename: rescrop.tem
+		Length: 12
+		Start: 96
+	crop10:
+		Filename: rescrop.tem
+		Length: 12
+		Start: 108
+	crop11:
+		Filename: rescrop.tem
+		Length: 12
+		Start: 120
+	gold1:
+		Filename: resgol1.tem
+	gold2:
+		Filename: resgol2.tem
+	gold3:
+		Filename: resgol3.tem
+	gold4:
+		Filename: resgol4.tem
+	gold5:
+		Filename: resgol5.tem
+	gold6:
+		Filename: resgol6.tem
+	gold7:
+		Filename: resgol7.tem
+	gold8:
+		Filename: resgol8.tem
+	gold9:
+		Filename: resgol9.tem
+	gold10:
+		Filename: resgol10.tem
+	iron1:
+		Filename: ironres1.tem
+	iron2:
+		Filename: ironres2.tem
+	iron3:
+		Filename: ironres3.tem
+	iron4:
+		Filename: ironres4.tem
+	iron5:
+		Filename: ironres5.tem
+	iron6:
+		Filename: ironres6.tem
+	iron7:
+		Filename: ironres7.tem
+	iron8:
+		Filename: ironres8.tem
+	iron9:
+		Filename: ironres9.tem
+	iron10:
+		Filename: ironres10.tem
+	iron11:
+		Filename: ironres11.tem
+	iron12:
+		Filename: ironres12.tem
+	grain1:
+		Filename: resgrain.tem
+		Offset: 0, -12, 0
+		Start: 0
+		Length: 12
+	grain2:
+		Filename: resgrain.tem
+		Start: 12
+		Length: 12
+		Offset: 0, -12, 0
+	grain3:
+		Filename: resgrain.tem
+		Start: 24
+		Length: 12
+		Offset: 0, -12, 0
+	grain4:
+		Filename: resgrain.tem
+		Start: 36
+		Length: 12
+		Offset: 0, -12, 0
+	grain5:
+		Filename: resgrain.tem
+		Start: 48
+		Length: 12
+		Offset: 0, -12, 0
+	grain6:
+		Filename: resgrain.tem
+		Start: 60
+		Length: 12
+		Offset: 0, -12, 0
+	grain7:
+		Filename: resgrain.tem
+		Start: 72
+		Length: 12
+		Offset: 0, -12, 0
+	corn1:
+		Filename: rescorn.tem
+		Start: 0
+		Length: 12
+		Offset: 0, -12, 0
+	corn2:
+		Filename: rescorn.tem
+		Start: 12
+		Length: 12
+		Offset: 0, -12, 0
+	corn3:
+		Filename: rescorn.tem
+		Start: 24
+		Length: 12
+		Offset: 0, -12, 0
+	corn4:
+		Filename: rescorn.tem
+		Start: 36
+		Length: 12
+		Offset: 0, -12, 0
+	corn5:
+		Filename: rescorn.tem
+		Start: 48
+		Length: 12
+		Offset: 0, -12, 0
+	corn6:
+		Filename: rescorn.tem
+		Start: 60
+		Length: 12
+		Offset: 0, -12, 0
+	corn7:
+		Filename: rescorn.tem
+		Start: 72
+		Length: 12
+		Offset: 0, -12, 0
+	corn8:
+		Filename: rescorn.tem
+		Start: 84
+		Length: 12
+		Offset: 0, -12, 0
+	corn9:
+		Filename: rescorn.tem
+		Start: 96
+		Length: 12
+		Offset: 0, -12, 0
+	corn10:
+		Filename: rescorn.tem
+		Start: 108
+		Length: 12
+		Offset: 0, -12, 0
+	corn11:
+		Filename: rescorn.tem
+		Start: 120
+		Length: 12
+		Offset: 0, -12, 0
+	corrupt1:
+		Filename: corrupt1.tem
+		Start: 1
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+	corrupt2:
+		Filename: corrupt1.tem
+		Start: 2
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+	corrupt3:
+		Filename: corrupt1.tem
+		Start: 3
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+	corrupt4:
+		Filename: corrupt1.tem
+		Start: 4
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+	corrupt5:
+		Filename: corrupt1.tem
+		Start: 5
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+	corrupt6:
+		Filename: corrupt1.tem
+		Start: 6
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+	corrupt7:
+		Filename: corrupt1.tem
+		Start: 7
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+	corrupt8:
+		Filename: corrupt1.tem
+		Start: 8
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+	corrupt9:
+		Filename: corrupt1.tem
+		Start: 9
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 

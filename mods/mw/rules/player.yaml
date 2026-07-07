@@ -1,0 +1,60 @@
+Player:
+	PlaceBuilding:
+	TechTree:
+	SupportPowerManager:
+	ScriptTriggers:
+	MissionObjectives:
+	ConquestVictoryConditions:
+	PowerManager:
+	AllyRepair:
+	PlayerResources:
+		ResourceValues:
+			Iron: 25
+			Gold: 60
+			Crops: 15
+			Grains: 15
+			Corn: 15
+			Wood: 20
+			Lumber: 25
+			Goods: 30
+			Guns: 40
+			Corruption: 0
+	DeveloperMode:
+	DamageNotifier:
+		ValidTargets: Structure
+		Notification: BaseAttack
+	DamageNotifier@Unit:
+		InvalidTargets: Structure
+		NotifyInterval: 10000
+	Shroud:
+	PlayerStatistics:
+	FrozenActorLayer:
+	PlaceBeacon:
+	LobbyPrerequisiteCheckbox@GLOBALFACTUNDEPLOY:
+		ID: factundeploy
+		Label: Redeployable Supply wagons
+		Description: Allow undeploying  Resource Outpost.
+		Enabled: False
+		DisplayOrder: 6
+		Prerequisites: global-factundeploy
+	ProvidesTechPrerequisite@all:
+		Name: No Extra Worker
+		Prerequisites:
+		Id: unrestricted
+	ProvidesTechPrerequisite@nosuper:
+		Name: 2 Extra Worker
+		Prerequisites: 2extra
+		Id: nopowers
+	ProvidesTechPrerequisite@medium:
+		Name: 3 Extra Worker
+		Prerequisites: 3extra
+		Id: medium
+	ProvidesTechPrerequisite@low:
+		Name: 5 Extra Worker
+		Prerequisites: 5extra
+		Id: low
+	GrantConditionOnPrerequisiteManager:
+	ResourceStorageWarning:
+	PlayerExperience:
+	PlayerCivilization:
+		Peasants: MWWAND1, MWWAND2, MWWAND3, MWWAND4, MWWAND5, MWWAND6, MWWAND10, MWWAND11, MWWAND12, NOBLE1, NOBLE2, NOBLE3, NOBLE4

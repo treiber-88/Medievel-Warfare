@@ -1,0 +1,191 @@
+siege1:
+	stand:
+		Filename: siege1.shp
+		Start: 0
+		Facings: 32
+	run:
+		Filename: siege1.shp
+		Start: 32
+		Length: 7
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: siege1.shp
+		Tick: 80
+		Start: 88
+		Length: 7
+		Facings: 32
+	die1:
+		Filename: siege1.shp
+		Start: 345
+		Length: 10
+	# Explode
+	die2:
+		Filename: siege1.shp
+		Start: 345
+		Length: 10
+	# Fly and explode in air
+	die3:
+		Filename: siege1.shp
+		Start: 345
+		Length: 10
+	# Fly through air squish on ground
+	die4:
+		Filename: siege1.shp
+		Start: 345
+		Length: 10
+	# Burn
+	die5:
+		Filename: siege1.shp
+		Start: 345
+		Length: 10
+	# Tib
+	die6:
+		Filename: siege1.shp
+		Start: 345
+		Length: 10
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	icon:
+		Filename: nballistaicon.shp
+
+siege1.husk:
+	start:
+		Filename: siege1husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	idle:
+		Filename: siege1husk.shp
+		Start: 217
+		Facings: 32		
+
+
+warkite:
+	idle:
+		Filename: warkite.shp
+		Start: 225
+		Facings: 32
+		Offset: 0,-4,0
+	attack:
+		Filename: warkite.shp
+		Tick: 120
+		Start: 0
+		Length: 7
+		Facings: 32
+		Offset: 0,-4,0
+	icon:
+		Filename: warkiteicon.shp
+		
+warkitehusk:
+	idle:
+		Filename: warkitehusk.shp
+		Start: 0
+		Facings: 32
+	man:
+		Filename: warkitehusk.shp
+		Start: 0
+		Facings: 32
+	kite:
+		Filename: warkitehusk.shp
+		Start: 32
+		Facings: 32
+	crash:
+		Filename: warkitehusk.shp
+		Start: 64
+		Facings: 32
+		
+warballoon:
+	idle:
+		Filename: warballoon.shp
+		Start: 0
+		Facings: 32
+		Offset: 0,-24,0
+	move:
+		Filename: warballoon.shp
+		Start: 0
+		Length: 7
+		Facings: 32
+		Offset: 0,-24,0
+	attack:
+		Filename: warballoon.shp
+		Tick: 40
+		Start: 32
+		Length: 7
+		Facings: 32
+		Offset: 0,-24,0
+	icon:
+		Filename: nwarballicon.shp
+		
+wrblln.husk:
+	idle:
+		Filename: warballonbottom.shp
+		Facings: 32
+		Offset: 0,-24,0
+        
+wrblln.crash:
+	idle:
+		Filename: warballonhusk.shp
+		Start: 0
+		Facings: 32
+        
+bara:
+	stand:
+		Filename: bara.shp
+		Start: 0
+		Facings: 32
+	run:
+		Filename: bara.shp
+		Start: 32
+		Length: 7
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: bara.shp
+		Start: 88
+		Length: 7
+		Facings: 32
+		Tick: 80
+	die1:
+		Filename: bara.shp
+		Start: 313
+		Length: 10
+		Tick: 80
+	icon:
+		Filename: nbaramicon.shp
+		
+siege5.husk:
+	start:
+		Filename: barahusk.shp
+		Start: 0
+		Length: 7
+		Tick: 100
+		Facings: 32
+	idle:
+		Filename: barahusk.shp
+		Start: 217
+		Facings: 32  
+		
+
+newhorse:
+	idle:
+		Filename: newhorse.shp
+		Start: 63
+		Facings: 32
+	stand:
+		Filename: newhorse.shp
+		Start: 63
+		Facings: 32
+	die1:
+		Filename: trojanhorse.shp
+		Start: 2
+		Offset: 0,-14
+	icon:
+		Filename: trojanicon.shp
+
+

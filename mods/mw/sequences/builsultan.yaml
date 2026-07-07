@@ -1,0 +1,861 @@
+sulnuke:
+	Inherits: ^scaffold
+	idle:
+		Filename: sulnuke.shp
+		Start: 19
+	damaged-idle:
+		Filename: sulnuke.shp
+		Start: 20
+	dead:
+		Filename: sulnuke.shp
+		Start: 21
+		Tick: 800
+	make:
+		Filename: sulnukemake.shp
+		Length: *
+		Tick: 80
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib3.tem
+			WINTER: mwbib3.win
+			SNOW: mwbib3.sno
+			DESERT: mwbib3.des
+			JUNGLE: mwbib3.jun
+			INTERIOR: mwbib3.tem
+		Length: *
+	icon:
+		Filename: sulnukeicon.shp
+	make1:
+		Filename: sulnukemake.shp
+		Start: 0
+		ZOffset: -25
+	make2:
+		Filename: sulnukemake.shp
+		Start: 1
+		ZOffset: -25
+	make3:
+		Filename: sulnukemake.shp
+		Start: 2
+		ZOffset: -25
+	make4:
+		Filename: sulnukemake.shp
+		Start: 3
+		ZOffset: -25
+	make5:
+		Filename: sulnukemake.shp
+		Start: 4
+		ZOffset: -25
+	make6:
+		Filename: sulnukemake.shp
+		Start: 5
+		ZOffset: -25
+		
+sulnuk2:
+	Inherits: ^scaffold
+	idle:
+		Filename: sulnuk2.shp
+		Start: 19
+		Offset: 0,-15
+	damaged-idle:
+		Filename: sulnuk2.shp
+		Start: 20
+		Offset: 0,-15
+	dead:
+		Filename: sulnuk2.shp
+		Start: 21
+		Tick: 800
+		Offset: 0,-15
+	make:
+		Filename: sulnuk2make.shp
+		Length: *
+		Tick: 80
+		Offset: 0,-15
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: sulnuk2icon.shp
+	make1:
+		Filename: sulnuk2make.shp
+		Start: 0
+		ZOffset: -25
+		Offset: 0,-15
+	make2:
+		Filename: sulnuk2make.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 0,-15
+	make3:
+		Filename: sulnuk2make.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 0,-15
+	make4:
+		Filename: sulnuk2make.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-15
+	make5:
+		Filename: sulnuk2make.shp
+		Start: 4
+		ZOffset: -25
+		Offset: 0,-15
+	make6:
+		Filename: sulnuk2make.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 0,-15
+ 
+	
+sulmill:
+	Inherits: ^scaffold
+	idle:
+		Filename: sulmill.shp
+		Start: 0
+		Length: 19
+		Offset: 12,-12,0
+		Tick: 50
+	damaged-idle:
+		Filename: sulmill.shp
+		Start: 20
+		Length: 19
+		Offset: 12,-12,0
+		Tick: 50
+	dead:
+		Filename: sulmill.shp
+		Start: 40
+		Tick: 800
+		Offset: 12,-12,0
+	make:
+		Filename: sulmilmake.shp
+		Length: *
+		Tick: 80
+		Offset: 12,-12,0
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib3.tem
+			WINTER: bib3.win
+			SNOW: bib3.sno
+			DESERT: bib3.des
+			JUNGLE: bib3.jun
+			INTERIOR: bib3.tem
+		Length: *
+	icon:
+		Filename: sulmillicon.shp
+	make1:
+		Filename: sulmilmake.shp
+		Offset: 12,-12,0
+		Start: 0
+		ZOffset: -25
+	make2:
+		Filename: sulmilmake.shp
+		Offset: 12,-12,0
+		Start: 1
+		ZOffset: -25
+	make3:
+		Filename: sulmilmake.shp
+		Offset: 12,-12,0
+		Start: 2
+		ZOffset: -25
+	make4:
+		Filename: sulmilmake.shp
+		Offset: 12,-12,0
+		Start: 3
+		ZOffset: -25
+	make5:
+		Filename: sulmilmake.shp
+		Offset: 12,-12,0
+		Start: 4
+		ZOffset: -25
+		
+sulref:
+	Inherits: ^scaffold
+	idle:
+		Filename: sulref.shp
+		Start: 6
+		Offset: 2,4
+	damaged-idle:
+		Filename: sulref.shp
+		Start: 7
+		Offset: 2,4
+	dead:
+		Filename: sulref.shp
+		Start: 8
+		Offset: 2,4
+	make:
+		Filename: sulref.shp
+		Length: 5
+		Tick: 80
+		Offset: 2,4
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: sulreficon.shp
+	make1:
+		Filename: sulref.shp
+		Start: 0
+		ZOffset: -25
+		Offset: 2,4
+	make2:
+		Filename: sulref.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 2,4
+	make3:
+		Filename: sulref.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 2,4
+	make4:
+		Filename: sulref.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 2,4
+	make5:
+		Filename: sulref.shp
+		Start: 4
+		ZOffset: -25
+		Offset: 2,4
+	make6:
+		Filename: sulref.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 2,4
+
+sullodge:
+	Inherits: ^scaffold
+	idle:
+		Filename: sullodge.shp
+		Start: 5
+		Offset: 0,-12
+	damaged-idle:
+		Filename: sullodge.shp
+		Start: 6
+		Offset: 0,-12
+	dead:
+		Filename: sullodge.shp
+		Start: 6
+		Tick: 800
+		Offset: 0,-12
+	make:
+		Filename: sullodge.shp
+		Length: *
+		Tick: 80
+		Offset: 0,-12
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib3.tem
+			WINTER: mwbib3.win
+			SNOW: mwbib3.sno
+			DESERT: mwbib3.des
+			JUNGLE: mwbib3.jun
+			INTERIOR: mwbib3.tem
+		Length: *
+	icon:
+		Filename: sullodgeicon.shp
+	make1:
+		Filename: sullodge.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 0,-12
+	make2:
+		Filename: sullodge.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 0,-12
+	make3:
+		Filename: sullodge.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-12
+	make4:
+		Filename: sullodge.shp
+		Start: 4
+		ZOffset: -25
+		Offset: 0,-12
+
+sulbarr:
+	Inherits: ^scaffold
+	idle:
+		Filename: sulbarr.shp
+		Start: 29
+	damaged-idle:
+		Filename: sulbarr.shp
+		Start: 30
+	dead:
+		Filename: sulbarr.shp
+		Start: 31
+		Tick: 800
+	make:
+		Filename: sulbarr.shp
+		Length: 29
+		Tick: 80
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: sulbarricon.shp
+	make1:
+		Filename: sulbarrmake.shp
+		Start: 0
+		ZOffset: -25
+	make2:
+		Filename: sulbarrmake.shp
+		Start: 1
+		ZOffset: -25
+	make3:
+		Filename: sulbarrmake.shp
+		Start: 2
+		ZOffset: -25
+	make4:
+		Filename: sulbarrmake.shp
+		Start: 3
+		ZOffset: -25
+	make5:
+		Filename: sulbarrmake.shp
+		Start: 4
+		ZOffset: -25	   
+		
+sulmystic:
+	Inherits: ^scaffold
+	idle:
+		Filename: sulmystic.shp
+		Start: 29
+		Offset: 12,-24,0
+	damaged-idle:
+		Filename: sulmystic.shp
+		Start: 30
+		Offset: 12,-24,0
+	dead:
+		Filename: sulmystic.shp
+		Start: 31
+		Tick: 800
+		Offset: 12,-24,0
+	make:
+		Filename: sulmystic.shp
+		Length: 29
+		Tick: 80
+		Offset: 12,-24,0
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: sulmysticicon.shp
+	make1:
+		Filename: sulmystic.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 12,-24,0
+	make2:
+		Filename: sulmystic.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 12,-24,0
+	make3:
+		Filename: sulmystic.shp
+		Start: 10
+		ZOffset: -25
+		Offset: 12,-24,0
+	make4:
+		Filename: sulmystic.shp
+		Start: 15
+		ZOffset: -25
+		Offset: 12,-24,0
+	make5:
+		Filename: sulmystic.shp
+		Start: 20
+		ZOffset: -25
+		Offset: 12,-24,0
+	make6:
+		Filename: sulmystic.shp
+		Start: 25
+		ZOffset: -25
+		Offset: 12,-24,0
+		
+		
+sulcastle:
+	Inherits: ^scaffold
+	idle:
+		Filename: sulcastle.shp
+		Start: 25
+		Offset: 0,-18
+	damaged-idle:
+		Filename: sulcastle.shp
+		Start: 26
+		Offset: 0,-18
+	dead:
+		Filename: sulcastle.shp
+		Start: 27
+		Tick: 800
+		Offset: 0,-18
+	make:
+		Filename: sulcastle.shp
+		Length: 25
+		Tick: 80
+		Offset: 0,-18
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: sulcastleicon.shp
+	tower1:
+		Filename: sultow1.shp
+		Start: 28
+		Offset: 0, -36
+		ZOffset: -100
+	damaged-tower1:
+		Filename: sultow1.shp
+		Start: 29
+		Offset: 0, -36
+		ZOffset: -100
+	tower1make:
+		Filename: sultow1.shp
+		Length: 28
+		Tick: 80
+		Offset: 0, -36
+		ZOffset: -100
+	tower2:
+		Filename: sultow2.shp
+		Start: 28
+		Offset: 0, -36
+	damaged-tower2:
+		Filename: sultow2.shp
+		Start: 29
+		Offset: 0, -36
+	tower2make:
+		Filename: sultow2.shp
+		Length: 28
+		Tick: 80
+		Offset: 0, -36
+	tower3:
+		Filename: sultow3.shp
+		Start: 28
+		Offset: 0, -36
+	damaged-tower3:
+		Filename: sultow3.shp
+		Start: 29
+		Offset: 0, -36
+	tower3make:
+		Filename: sultow3.shp
+		Length: 28
+		Tick: 80
+		Offset: 0, -36
+	tower4:
+		Filename: sultow4.shp
+		Start: 28
+		Offset: 0, -36
+		ZOffset: -100
+	damaged-tower4:
+		Filename: sultow4.shp
+		Start: 29
+		Offset: 0, -36
+		ZOffset: -100
+	tower4make:
+		Filename: sultow4.shp
+		Length: 28
+		Tick: 80
+		Offset: 0, -36
+		ZOffset: -100
+	make1:
+		Filename: sulcastlemake.shp
+		Start: 0
+		ZOffset: -25
+		Offset: 0,-18
+	make2:
+		Filename: sulcastlemake.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 0,-18
+	make3:
+		Filename: sulcastlemake.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 0,-18
+	make4:
+		Filename: sulcastlemake.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-18
+	make5:
+		Filename: sulcastlemake.shp
+		Start: 4
+		ZOffset: -25
+		Offset: 0,-18
+	make6:
+		Filename: sulcastlemake.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 0,-18
+		
+sultow1:
+	Inherits: ^scaffold
+	idle:
+		Filename: sultow1.shp
+		Start: 28
+		Offset: 0, -36
+	damaged-idle:
+		Filename: sultow1.shp
+		Start: 29
+		Offset: 0, -36
+	dead:
+		Filename: sultow1.shp
+		Start: 30
+		Tick: 800
+		Offset: 0, -36
+	idle-plug:
+		Filename: sultow1.shp
+		Start: 28
+		Offset: 0, -36
+	damaged-idle-plug:
+		Filename: sultow1.shp
+		Start: 29
+		Offset: 0, -36
+	make:
+		Filename: sultow1.shp
+		Length: 28
+		Tick: 80
+		Offset: 0, -36
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib2.tem
+			WINTER: bib2.win
+			SNOW: bib2.sno
+			DESERT: bib2.des
+			JUNGLE: bib2.jun
+			INTERIOR: bib2.tem
+		Length: *
+	icon:
+		Filename: sultow1icon.shp
+		
+sultow2:
+	Inherits: ^scaffold
+	idle:
+		Filename: sultow2.shp
+		Start: 28
+		Offset: 0, -36
+	damaged-idle:
+		Filename: sultow2.shp
+		Start: 29
+		Offset: 0, -36
+	dead:
+		Filename: sultow2.shp
+		Start: 30
+		Tick: 800
+		Offset: 0, -36
+	idle-plug:
+		Filename: sultow2.shp
+		Start: 28
+		Offset: 0, -36
+	damaged-idle-plug:
+		Filename: sultow2.shp
+		Start: 29
+		Offset: 0, -36
+	make:
+		Filename: sultow2.shp
+		Length: 28
+		Tick: 80
+		Offset: 0, -36
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib2.tem
+			WINTER: bib2.win
+			SNOW: bib2.sno
+			DESERT: bib2.des
+			JUNGLE: bib2.jun
+			INTERIOR: bib2.tem
+		Length: *
+	icon:
+		Filename: sultow2icon.shp
+		
+sultow3:
+	Inherits: ^scaffold
+	idle:
+		Filename: sultow3.shp
+		Start: 28
+		Offset: 0, -36
+	damaged-idle:
+		Filename: sultow3.shp
+		Start: 29
+		Offset: 0, -36
+	dead:
+		Filename: sultow3.shp
+		Start: 30
+		Tick: 800
+		Offset: 0, -36
+	idle-plug:
+		Filename: sultow3.shp
+		Start: 28
+		Offset: 0, -36
+	damaged-idle-plug:
+		Filename: sultow3.shp
+		Start: 29
+		Offset: 0, -36
+	make:
+		Filename: sultow3.shp
+		Length: 28
+		Tick: 80
+		Offset: 0, -36
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib2.tem
+			WINTER: bib2.win
+			SNOW: bib2.sno
+			DESERT: bib2.des
+			JUNGLE: bib2.jun
+			INTERIOR: bib2.tem
+		Length: *
+	icon:
+		Filename: sultow3icon.shp
+		
+sultow4:
+	Inherits: ^scaffold
+	idle:
+		Filename: sultow4.shp
+		Start: 28
+		Offset: 0, -36
+	active:
+		Filename: sultow4.shp
+		Start: 28
+		Offset: 0, -36
+	damaged-idle:
+		Filename: sultow4.shp
+		Start: 29
+		Offset: 0, -36
+	damaged-idle:
+		Filename: sultow4.shp
+		Start: 29
+		Offset: 0, -36
+	dead:
+		Filename: sultow4.shp
+		Start: 30
+		Tick: 800
+		Offset: 0, -36
+	idle-plug:
+		Filename: sultow4.shp
+		Start: 28
+		Offset: 0, -36
+	damaged-idle-plug:
+		Filename: sultow4.shp
+		Start: 29
+		Offset: 0, -36
+	make:
+		Filename: sultow4.shp
+		Length: 28
+		Tick: 80
+		Offset: 0, -36
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib2.tem
+			WINTER: bib2.win
+			SNOW: bib2.sno
+			DESERT: bib2.des
+			JUNGLE: bib2.jun
+			INTERIOR: bib2.tem
+		Length: *
+	icon:
+		Filename: sultow4icon.shp
+		
+sulfix:
+	Inherits: ^scaffold
+	idle:
+		Filename: sulfix.shp
+		Start: 30
+		Offset: 0, -12
+	damaged-idle:
+		Filename: sulfix.shp
+		Start: 31
+		Offset: 0, -12
+	active:
+		Filename: sulfixanim.shp
+		Length: *
+		Tick: 100
+		Offset: 0, -12
+	damaged-active:
+		Filename: sulfixanimd.shp
+		Length: *
+		Tick: 100
+		Offset: 0, -12
+	dead:
+		Filename: sulfix.shp
+		Tick: 800
+		Start: 32
+		Offset: 0, -12
+	make:
+		Filename: sulfix.shp
+		Length: 30
+		Tick: 80
+		Offset: 0, -12
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib2.tem
+			WINTER: bib2.win
+			SNOW: bib2.sno
+			DESERT: bib2.des
+			JUNGLE: bib2.jun
+			INTERIOR: bib2.tem
+		Length: *
+	icon:
+		Filename: sulfixicon.shp
+	make1:
+		Filename: sulfix.shp
+		Start: 10
+		ZOffset: -25
+		Offset: 0, -12
+	make2:
+		Filename: sulfix.shp
+		Start: 15
+		ZOffset: -25
+		Offset: 0, -12
+	make3:
+		Filename: sulfix.shp
+		Start: 20
+		ZOffset: -25
+		Offset: 0, -12
+	make4:
+		Filename: sulfix.shp
+		Start: 25
+		ZOffset: -25
+		Offset: 0, -12
+		
+sulcnshmbr:
+	Inherits: ^scaffold
+	idle:
+		Filename: sulcnshmbr.shp
+		Start: 6
+		Offset: 0,-12
+	damaged-idle:
+		Filename: sulcnshmbr.shp
+		Start: 7
+		Offset: 0,-12
+	dead:
+		Filename: sulcnshmbr.shp
+		Start: 8
+		Tick: 800
+		Offset: 0,-12
+	make:
+		Filename: sulcnshmbr.shp
+		Length: 6
+		Tick: 80
+		Offset: 0,-12
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: sulcnshmbricon.shp
+	make1:
+		Filename: sulcnshmbr.shp
+		Start: 0
+		ZOffset: -25
+		Offset: 0,-12
+	make2:
+		Filename: sulcnshmbr.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 0,-12
+	make3:
+		Filename: sulcnshmbr.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 0,-12
+	make4:
+		Filename: sulcnshmbr.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-12
+	make5:
+		Filename: sulcnshmbr.shp
+		Start: 4
+		ZOffset: -25
+		Offset: 0,-12
+	make6:
+		Filename: sulcnshmbr.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 0,-12
+
+		
+silonew:
+	Inherits: ^scaffold
+	idle:
+		Filename: silonew.shp
+	damaged-idle:
+		Filename: silonew.shp
+		Start: 5
+	dead:
+		Filename: silonew.shp
+	stages:
+		Filename: silonew.shp
+		Length: 5
+	damaged-stages:
+		Filename: silonew.shp
+		Start: 5
+		Length: 5
+	make:
+		Filename: silonewmake.shp
+		Length: *
+		Tick: 80
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbSILO.tem
+			WINTER: mbSILO.tem
+			SNOW: mbSILO.sno
+			DESERT: mbSILO.des
+			JUNGLE: mbSILO.tem
+			INTERIOR: mbSILO.tem
+		Length: *
+	icon:
+		Filename: silonewicon.shp
+	make1:
+		Filename: silonewmake.shp
+		Start: 1
+		ZOffset: -25
+	make2:
+		Filename: silonewmake.shp
+		Start: 4
+		ZOffset: -25
+	make3:
+		Filename: silonewmake.shp
+		Start: 7
+		ZOffset: -25
+	make4:
+		Filename: silonewmake.shp
+		Start: 12
+		ZOffset: -25
+		

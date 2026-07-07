@@ -1,0 +1,356 @@
+#SiegeWeapons
+
+sulxl:
+	dock:
+		Filename: sulxl.shp
+		Start: 238
+		Length: 10
+		Tick: 80
+	dock-loop:
+		Filename: sulxl.shp
+		Start: 248
+		Length: 1
+		Tick: 80
+	move:
+		Filename: sulxl.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 80
+	stand:
+		Filename: sulxl.shp
+		Start: 149
+		Facings: 8
+		Tick: 80
+	idle:
+		Filename: sulxl.shp
+		Start: 149
+		Facings: 8
+		Tick: 80
+	empty-move:
+		Filename: sulxl.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 80
+	empty-idle:
+		Filename: sulxl.shp
+		Start: 149
+		Facings: 8
+		Tick: 80
+	empty-harvest:
+		Filename: sulxl.shp
+		Start: 66
+		Facings: 8
+		Length: 10
+		Tick: 80
+	half-move:
+		Filename: sulxl.shp
+		Start: 173
+		Length: 8
+		Facings: 8
+		Tick: 80
+	half-idle:
+		Filename: sulxl.shp
+		Frames: 173, 184, 191, 199, 207, 215, 223, 231
+		Facings: 8
+		Tick: 80
+	half-harvest:
+		Filename: sulxl.shp
+		Start: 249
+		Facings: 8
+		Length: 10
+		Tick: 80
+	full-move:
+		Filename: sulxl.shp
+		Start: 173
+		Length: 8
+		Facings: 8
+		Tick: 80
+	full-idle:
+		Filename: sulxl.shp
+		Frames: 173, 184, 191, 199, 207, 215, 223, 231
+		Facings: 8
+		Tick: 80
+	full-harvest:
+		Filename: sulxl.shp
+		Start: 249
+		Facings: 8
+		Length: 10
+		Tick: 80  
+	die1:
+		Filename: sulxl.shp
+		Start: 157
+		Length: 15
+		Tick: 80
+	icon:
+		Filename: sulxlicon.shp
+
+sulb0:
+	stand:
+		Filename: sulb0.shp
+		Start: 0
+		Facings: 32
+	run:
+		Filename: sulb0.shp
+		Start: 88
+		Length: 7
+		Facings: 32
+		Tick: 100
+	die:
+		Filename: sulb0.shp
+		Start: 312
+		Tick: 100
+		Length: 12
+	icon:
+		Filename: sulb0icon.shp
+	turretidle:
+		Filename: sule3.shp
+		Start: 122
+		Facings: 8
+	turretanim:
+		Filename: sule3.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8 
+
+sulb1:
+	stand:
+		Filename: sulb1.shp
+		Start: 0
+		Facings: 32
+	run:
+		Filename: sulb1.shp
+		Start: 32
+		Length: 7
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: sulb1.shp
+		Tick: 80
+		Start: 88
+		Length: 7
+		Facings: 32
+	die1:
+		Filename: sulb1husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	# Explode
+	die2:
+		Filename: sulb1husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	# Fly and explode in air
+	die3:
+		Filename: sulb1husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	# Fly through air squish on ground
+	die4:
+		Filename: sulb1husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	# Burn
+	die5:
+		Filename: sulb1husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	# Tib
+	die6:
+		Filename: sulb1husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	icon:
+		Filename: sulb1icon.shp
+
+sulb1.husk:
+	start:
+		Filename: sulb1husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	idle:
+		Filename: sulb1husk.shp
+		Start: 225
+		Facings: 32		
+		
+sulb2:
+	stand:
+		Filename: sulb2.shp
+		Start: 0
+		Facings: 32
+	run:
+		Filename: sulb2.shp
+		Start: 32
+		Length: 7
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: sulb2.shp
+		Tick: 80
+		Start: 88
+		Length: 7
+		Facings: 32
+	die1:
+		Filename: sulb2husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	# Explode
+	die2:
+		Filename: sulb2husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	# Fly and explode in air
+	die3:
+		Filename: sulb2husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	# Fly through air squish on ground
+	die4:
+		Filename: sulb2husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	# Burn
+	die5:
+		Filename: sulb2husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	# Tib
+	die6:
+		Filename: sulb2husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	icon:
+		Filename: sulb2icon.shp
+
+sulb2.husk:
+	start:
+		Filename: sulb2husk.shp
+		Start: 0
+		Tick: 100
+		Length: 7
+		Facings: 32
+	idle:
+		Filename: sulb2husk.shp
+		Start: 225
+		Facings: 32  
+
+sulb3:
+	idle:
+		Filename: sulb3.shp
+		Start: 0
+		Length: 7
+		Facings: 32
+		Tick: 100
+	move:
+		Filename: sulb3.shp
+		Start: 0
+		Length: 7
+		Facings: 32
+		Tick: 60
+	attack:
+		Filename: sulb3.shp
+		Tick: 80
+		Start: 225
+		Length: 7
+		Facings: 32
+	icon:
+		Filename: sulb3icon.shp
+
+sulb3.husk:
+	idle:
+		Filename: sulb3.shp
+		Start: 449
+		Facings: 32		 
+
+sulspball:
+	turretanim:
+		Filename: sulspball.shp
+		Start: 32
+		Facings: 32
+		Length: 7
+		Tick: 80
+	turret:
+		Filename: sulspball.shp
+		Start: 32
+		Facings: 32
+		Length: 7
+		Tick: 80
+	idle:
+		Filename: sulspball.shp
+		Start: 0
+		Facings: 32
+	damaged-idle:
+		Filename: sulspballd.shp
+		Start: 0
+		Facings: 32
+	dead:
+		Filename: sulspballd.shp
+		Tick: 800
+		Start: 289
+	make:
+		Filename: sulspballmake.shp
+		Length: *
+		Tick: 80
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbSILO.tem
+			WINTER: mbSILO.tem
+			SNOW: mbSILO.tem
+			DESERT: mbSILO.des
+			JUNGLE: mbSILO.tem
+			INTERIOR: mbSILO.tem
+		Length: *
+	icon:
+		Filename: sulspballicon.shp
+	
+#misc
+sulturnxl:
+	make:
+		Filename: sulturn.shp
+		Start: 0
+		Length: 40
+		Tick: 100
+		Offset: 30, -52
+		ZOffset: 2024
+	idle:
+		Filename: sulturn.shp
+		Start: 40
+		Length: 130
+		Tick: 100
+		Offset: 30, -52
+		ZOffset: 2024
+	die:
+		Filename: sulturn.shp
+		Start: 180
+		Length: 30
+		Tick: 100
+		Offset: 30, -52
+		ZOffset: 2024
+		

@@ -1,0 +1,73 @@
+Container@LOBBY_OPTIONS_BIN:
+	Width: PARENT_WIDTH
+	Height: PARENT_HEIGHT
+	Children:
+		Label@TITLE:
+			Y: 0 - 25
+			Width: PARENT_WIDTH
+			Height: 25
+			Font: Bold
+			Align: Center
+			Text: Map Options
+		ScrollPanel:
+			Logic: LobbyOptionsLogic
+			Width: PARENT_WIDTH
+			Height: PARENT_HEIGHT
+			Children:
+				Container@LOBBY_OPTIONS:
+					X: 18
+					Y: 9
+					Width: PARENT_WIDTH - 24 - 18
+					Children:
+						Container@CHECKBOX_ROW_TEMPLATE:
+							Height: 34
+							Children:
+								Checkbox@A:
+									Width: 175
+									Height: 20
+									Font: Regular
+									Visible: False
+									TooltipContainer: TOOLTIP_CONTAINER
+								Checkbox@B:
+									X: 195
+									Width: 175
+									Height: 20
+									Font: Regular
+									Visible: False
+									TooltipContainer: TOOLTIP_CONTAINER
+								Checkbox@C:
+									X: 375
+									Width: 175
+									Height: 20
+									Font: Regular
+									Visible: False
+									TooltipContainer: TOOLTIP_CONTAINER
+						Container@DROPDOWN_ROW_TEMPLATE:
+							Height: 34
+							Width: PARENT_WIDTH
+							Children:
+								Label@A_DESC:
+									Width: 80
+									Height: 25
+									Align: Right
+									Visible: False
+								DropDownButton@A:
+									X: 85
+									Width: 160
+									Height: 25
+									Font: Regular
+									Visible: False
+									TooltipContainer: TOOLTIP_CONTAINER
+								Label@B_DESC:
+									X: PARENT_WIDTH - WIDTH - 183
+									Width: 160
+									Height: 25
+									Align: Right
+									Visible: False
+								DropDownButton@B:
+									X: PARENT_WIDTH - WIDTH - 18
+									Width: 160
+									Height: 25
+									Font: Regular
+									Visible: False
+									TooltipContainer: TOOLTIP_CONTAINER

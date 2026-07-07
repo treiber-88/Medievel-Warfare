@@ -1,0 +1,347 @@
+Metadata:
+	Title: mod-title
+	Version: release-20180718
+	Website: https://www.openra.net
+	WindowTitle: mod-windowtitle
+
+PackageFormats: Mix
+
+FileSystem: ContentInstallerFileSystem
+	SystemPackages:
+		^EngineDir
+		$mw: mw
+		^EngineDir|mods/common: common
+		~^SupportDir|Content/cnc: content
+		common|scripts
+		mw|bits
+		mw|bits/cnc/snow.mix
+		mw|bits/cnc
+		mw|bits/cnc/desert
+		mw|bits/cnc/ss
+		mw|bits/Announcer
+		mw|bits/Misc
+		mw|bits/Music
+		mw|bits/Sounds
+		mw|bits/Voice
+		mw|bits/Scripts
+		mw|bits/Icons
+		mw|bits/Resources
+		mw|bits/Buildings
+		mw|bits/Sultan
+		mw|bits/Sultan/Sounds
+		mw|uibits
+		mw|bits/terrain
+		mw|bits/terrain/Desert
+		mw|bits/Undead
+		mw|bits/Undead/voice
+		mw|bits/Trees
+		mw|bits/Trees/Anim
+		mw|bits/interior
+	ContentPackages:
+		~content|speech.mix
+		~content|conquer.mix
+		~content|sounds.mix
+		~content|tempicnh.mix
+		~content|temperat.mix
+		~content|winter.mix
+		~content|desert.mix
+		~content|movies
+		~content|scores.mix
+		~content|scores2.mix
+		~content|scores-covertops.mix
+		~content|transit.mix
+	ContentInstallerMod: cnc-content
+
+MapFolders:
+	mw|maps: System
+	~^SupportDir|maps/mw/release-20180718: User
+
+Rules:
+	mw|rules/AI.yaml
+	mw|rules/Aircraft.yaml
+	mw|rules/Buildings.yaml
+	mw|rules/BuildingScaffolds.yaml
+	mw|rules/Cavalry.yaml
+	mw|rules/civilian.yaml
+	mw|rules/civilian-desert.yaml
+	mw|rules/defaults.yaml
+	mw|rules/Defenses.yaml
+	mw|rules/Environment.yaml
+	mw|rules/Infantry.yaml
+	mw|rules/misc.yaml
+	mw|rules/palettes.yaml
+	mw|rules/player.yaml
+	mw|rules/Props.yaml
+	mw|rules/Siegeweapons.yaml
+	mw|rules/trees.yaml
+	mw|rules/world.yaml
+	mw|rules/Sultan.yaml
+	mw|rules/SultanScaffolds.yaml
+	mw|rules/Undead.yaml
+
+Sequences:
+	mw|sequences/builking.yaml
+	mw|sequences/builbaron.yaml
+	mw|sequences/builsultan.yaml
+	mw|sequences/builundead.yaml
+	mw|sequences/buildefense.yaml
+	mw|sequences/builmisc.yaml
+	mw|sequences/infcivilianpeasants.yaml
+	mw|sequences/infking.yaml
+	mw|sequences/infbaron.yaml
+	mw|sequences/infsultan.yaml
+	mw|sequences/infundead.yaml
+	mw|sequences/infmisc.yaml
+	mw|sequences/infwildlife.yaml
+	mw|sequences/cavalryking.yaml
+	mw|sequences/cavalrybaron.yaml
+	mw|sequences/cavalrysultan.yaml
+	mw|sequences/cavalryundead.yaml
+	mw|sequences/cavalrymisc.yaml
+	mw|sequences/siegeking.yaml
+	mw|sequences/siegebaron.yaml
+	mw|sequences/siegesultan.yaml
+	mw|sequences/siegeundead.yaml
+	mw|sequences/siegemisc.yaml
+	mw|sequences/resources.yaml
+	mw|sequences/misc.yaml
+	mw|sequences/misc2.yaml
+	mw|sequences/environments.yaml
+	mw|sequences/decorations.yaml
+	mw|sequences/props.yaml
+	mw|sequences/interior.yaml
+
+TileSets:
+	mw|tilesets/desert.yaml
+	mw|tilesets/winter.yaml
+	mw|tilesets/snow.yaml
+	mw|tilesets/temperat.yaml
+	mw|tilesets/interior.yaml
+
+Weapons:
+	mw|weapons/MWWeapons.yaml
+	mw|weapons/MWSultanW.yaml
+	mw|weapons/MWUndeadGuns.yaml
+
+Cursors:
+	mw|cursors.yaml
+
+Chrome:
+	mw|chrome.yaml
+
+Assemblies: OpenRA.Mods.Common.dll, OpenRA.Mods.Cnc.dll, FuzzyLogicLibrary.dll, OpenRA.Mods.MW.dll
+
+ChromeLayout:
+	mw|chrome/mainmenu.yaml
+	common|chrome/mainmenu-prompts.yaml
+	common|chrome/playerprofile.yaml
+	mw|chrome/multiplayer-browser.yaml
+	mw|chrome/multiplayer-browserpanels.yaml
+	mw|chrome/multiplayer-createserver.yaml
+	mw|chrome/multiplayer-directconnect.yaml
+	mw|chrome/lobby.yaml
+	mw|chrome/lobby-mappreview.yaml
+	mw|chrome/lobby-players.yaml
+	mw|chrome/lobby-options.yaml
+	mw|chrome/lobby-music.yaml
+	mw|chrome/lobby-servers.yaml
+	mw|chrome/lobby-kickdialogs.yaml
+	mw|chrome/connection.yaml
+	mw|chrome/color-picker.yaml
+	mw|chrome/mapchooser.yaml
+	mw|chrome/replaybrowser.yaml
+	common|chrome/gamesave-browser.yaml
+	common|chrome/gamesave-loading.yaml
+	mw|chrome/ingame.yaml
+	mw|chrome/ingame-chat.yaml
+	common|chrome/ingame-transients.yaml
+	mw|chrome/ingame-menu.yaml
+	mw|chrome/ingame-debug.yaml
+	common|chrome/ingame-debug-hpf.yaml
+	mw|chrome/ingame-infochat.yaml
+	mw|chrome/ingame-info.yaml
+	mw|chrome/ingame-infobriefing.yaml
+	mw|chrome/ingame-infoscripterror.yaml
+	mw|chrome/ingame-infoobjectives.yaml
+	mw|chrome/ingame-infostats.yaml
+	common|chrome/ingame-info-lobby-options.yaml
+	common|chrome/ingame-debuginfo.yaml
+	mw|chrome/ingame-observerstats.yaml
+	mw|chrome/music.yaml
+	mw|chrome/settings.yaml
+	common|chrome/settings-display.yaml
+	common|chrome/settings-gameplay.yaml
+	common|chrome/settings-audio.yaml
+	common|chrome/settings-input.yaml
+	common|chrome/settings-hotkeys.yaml
+	common|chrome/settings-advanced.yaml
+	mw|chrome/credits.yaml
+	mw|chrome/dialogs.yaml
+	mw|chrome/tooltips.yaml
+	mw|chrome/assetbrowser.yaml
+	mw|chrome/missionbrowser.yaml
+	mw|chrome/editor.yaml
+	common|chrome/text-notifications.yaml
+
+FluentMessages:
+	common|fluent/common.ftl
+	common|fluent/chrome.ftl
+	common|fluent/hotkeys.ftl
+	common|fluent/rules.ftl
+	mw|fluent/mw.ftl
+
+AllowUnusedFluentMessagesInExternalPackages: true
+
+Voices:
+	mw|audio/MWVoices.yaml
+
+Notifications:
+	mw|audio/MWNotifications.yaml
+
+Music:
+	mw|audio/MWMusic.yaml
+
+Hotkeys:
+	common|hotkeys/game.yaml
+	common|hotkeys/observer.yaml
+	common|hotkeys/production-common.yaml
+	common|hotkeys/supportpowers.yaml
+	common|hotkeys/viewport.yaml
+	common|hotkeys/chat.yaml
+	common|hotkeys/editor.yaml
+	common|hotkeys/control-groups.yaml
+	mw|hotkeys.yaml
+
+LoadScreen: CncLoadScreen
+	Image: mw|uibits/chrome.png
+	Image2x: mw|uibits/chrome.png
+	Image3x: mw|uibits/chrome.png
+
+ServerTraits:
+	LobbyCommands
+	SkirmishLogic
+	PlayerPinger
+	MasterServerPinger
+
+ChromeMetrics:
+	common|metrics.yaml
+	mw|metrics.yaml
+
+Fonts:
+	tsrsmall:
+		Font: mw|AlfredDrake.ttf
+		Size: 12
+		Ascender: 9
+	tsrregular:
+		Font: mw|AlfredDrake.ttf
+		Size: 14
+		Ascender: 11
+	tsrmedium:
+		Font: mw|AlfredDrake.ttf
+		Size: 18
+		Ascender: 14
+	Infestsmall:
+		Font: mw|infested.ttf
+		Size: 12
+		Ascender: 9
+	Infestregular:
+		Font: mw|infested.ttf
+		Size: 14
+		Ascender: 11
+	Infestmedium:
+		Font: mw|infested.ttf
+		Size: 18
+		Ascender: 14
+	Small:
+		Font: common|FreeSans.ttf
+		Size: 12
+		Ascender: 9
+	Regular:
+		Font: mw|vinque.ttf
+		Size: 14
+		Ascender: 11
+	Bold:
+		Font: mw|vinque.ttf
+		Size: 14
+		Ascender: 11
+	Title:
+		Font: mw|vinque.ttf
+		Size: 32
+		Ascender: 24
+	MediumBold:
+		Font: mw|vinque.ttf
+		Size: 18
+		Ascender: 14
+	BigBold:
+		Font: mw|vinque.ttf
+		Size: 24
+		Ascender: 18
+	Tiny:
+		Font: common|FreeSans.ttf
+		Size: 10
+		Ascender: 8
+	TinyBold:
+		Font: common|FreeSansBold.ttf
+		Size: 10
+		Ascender: 8
+
+Missions:
+
+MapGrid:
+	TileSize: 24,24
+	Type: Rectangular
+
+DefaultOrderGenerator: UnitOrderGenerator
+
+SupportsMapsFrom: mw, cnc
+
+SoundFormats: Aud, Wav
+
+SpriteFormats: ShpTD, TmpTD, ShpTS, TmpRA
+
+VideoFormats: Vqa, Wsa
+
+TerrainFormat: DefaultTerrain
+
+SpriteSequenceFormat: ClassicTilesetSpecificSpriteSequence
+	TilesetExtensions:
+		TEMPERAT: .tem
+		WINTER: .win
+		SNOW: .sno
+		DESERT: .des
+		JUNGLE: .jun
+		INTERIOR: .tem
+
+
+GameSpeeds:
+	DefaultSpeed: default
+	Speeds:
+		default:
+			Name: Normal
+			Timestep: 40
+			OrderLatency: 3
+		hdefault:
+			Name: Normal (High Latency)
+			Timestep: 40
+			OrderLatency: 6
+		vhldefault:
+			Name: Normal (Very High Latency)
+			Timestep: 40
+			OrderLatency: 9
+		faster:
+			Name: Faster
+			Timestep: 30
+			OrderLatency: 4
+		hfaster:
+			Name: Faster (High Latency)
+			Timestep: 30
+			OrderLatency: 6
+		vfaster:
+			Name: Faster (Very High Latency)
+			Timestep: 30
+			OrderLatency: 9
+		superfast:
+			Name: Super Fast (AI only)
+			Timestep: 10
+			OrderLatency: 5
+

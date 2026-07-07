@@ -1,0 +1,377 @@
+PROP1:
+	Inherits: ^Props
+	RenderSprites:
+		Image: prop1
+		Palette: mwcivilian
+	WithIdleOverlay:
+		Sequence: burnloop
+		Palette: effect
+		
+PROP2:
+	Inherits: ^Props
+	RenderSprites:
+		Image: prop2
+		Palette: mwcivilian
+PROP3:
+	Inherits: ^Props
+	RenderSprites:
+		Image: prop3
+		Palette: mwcivilian
+		
+PROP4:
+	Inherits: ^Props
+	RenderSprites:
+		Image: prop4
+		Palette: mwcivilian
+		
+PROP5:
+	Inherits: ^Props
+	RenderSprites:
+		Image: prop5
+		Palette: mwcivilian
+		
+PROP6:
+	Inherits: ^Props
+	RenderSprites:
+		Image: prop6
+		Palette: mwcivilian
+		
+PROP7:
+	Inherits: ^Props
+	RenderSprites:
+		Image: prop7
+		Palette: mwcivilian
+		
+SIEGE4.Husk:
+	Inherits: ^MedievalHusk
+	Tooltip:
+		Name: Battering Ram (Destroyed)
+	RenderSprites:
+		PlayerPalette: raplayer
+		Image: siege5.husk
+	WithFacingSpriteBody:
+		StartSequence: start
+		Sequence: idle
+		
+SIEGE3.Husk:
+	Inherits: ^MedievalHusk
+	Tooltip:
+		Name: Siege Tower (Destroyed)
+	RenderSprites:
+		PlayerPalette: raplayer
+		Image: siege3.husk
+	WithFacingSpriteBody:
+		StartSequence: start
+		Sequence: idle
+		
+SIEGE2.Husk:
+	Inherits: ^MedievalHusk
+	Tooltip:
+		Name: Catapult (Destroyed)
+	RenderSprites:
+		PlayerPalette: raplayer
+		Image: siege2.husk
+	WithFacingSpriteBody:
+		StartSequence: start
+		Sequence: idle
+		
+SIEGE1.Husk:
+	Inherits: ^MedievalHusk
+	Tooltip:
+		Name: Siege Ballista (Destroyed)
+	RenderSprites:
+		PlayerPalette: raplayer
+		Image: siege1.husk
+	WithFacingSpriteBody:
+		StartSequence: start
+		Sequence: idle
+	
+MCVNEW2.Husk:
+	Inherits: ^Husk
+	Tooltip:
+		Name: Supply wagon (Destroyed)
+	TransformOnCapture:
+		IntoActor: mcv2new
+	RenderSprites:
+		Image: mcvnew2.destroyed
+		PlayerPalette: raplayer
+
+ORNI.Husk:
+	Inherits@1: ^SpriteActor
+	Interactable:
+	HitShape:
+	Health:
+		HP: 280
+	Armor:
+		Type: Heavy
+	HiddenUnderFog:
+		Type: GroundPosition
+	ScriptTriggers:
+	WithFacingSpriteBody:
+	WithShadow:
+		Offset: 43, 128, 0
+		ZOffset: -129
+	Aircraft:
+		TurnSpeed: 5
+		Speed: 149
+	FallsToEarth:
+		Spins: False
+		Moves: True
+		Velocity: 86
+		Explosion: GroundHit
+	Tooltip:
+		Name: Ornithopter
+	RevealsShroud:
+		Range: 10c0
+		Type: CenterPosition
+	RenderSprites:
+		Image: orni
+		PlayerPalette: raplayer
+	KillsSelf:
+		Delay: 25
+	SpawnActorOnDeath:
+		Actor: ORNICRASH.Husk
+	FireWarheadsOnDeath:
+		Weapon: GroundHit
+		EmptyWeapon: GroundHit
+		
+ORNICRASH.Husk:
+	Inherits: ^MedievalHusk
+	Tooltip:
+		Name: Ornithopter (Destroyed)
+	TransformOnCapture:
+		IntoActor: orni
+	RenderSprites:
+		PlayerPalette: raplayer
+		Image: ornicrash
+	ThrowsParticle@Wing1:
+		Anim: wing
+		MinThrowRange: 0c512
+		MaxThrowRange: 2c512
+		MaxThrowAngle: 360
+		TurnSpeed: 35
+	ThrowsParticle@Wing2:
+		Anim: wing
+		MinThrowRange: 0c512
+		MaxThrowRange: 2c512
+		MaxThrowAngle: 360
+		urnSpeed: 35
+		
+WARKITEMAN.Husk:
+	Inherits: ^HelicopterHusk
+	Tooltip:
+		Name: Dude
+	WithFacingSpriteBody:
+		Sequence: man
+	Aircraft:
+		TurnSpeed: 4
+		Speed: 156
+	RevealsShroud:
+		Range: 10c0
+		Type: CenterPosition
+	RenderSprites:
+		Image: warkitehusk  
+		PlayerPalette: raplayer
+	FallsToEarth:
+		Spins: True
+		Moves: False
+		Explosion: GroundHit
+	
+WARKITEKITE.Husk:
+	Inherits@1: ^SpriteActor
+	Interactable:
+	HitShape:
+	Health:
+		HP: 280
+	Armor:
+		Type: Heavy
+	HiddenUnderFog:
+		Type: GroundPosition
+	ScriptTriggers:
+	WithFacingSpriteBody:
+		Sequence: kite
+	WithShadow:
+		Offset: 43, 128, 0
+		ZOffset: -129
+	Aircraft:
+		TurnSpeed: 1
+		Speed: 380
+	FallsToEarth:
+		Spins: True
+		Moves: True
+		Velocity: 26
+		Explosion: GroundHit
+	Tooltip:
+		Name: Kite out of controle
+	RevealsShroud:
+		Range: 1c0
+		Type: CenterPosition
+	RenderSprites:
+		Image: warkitehusk
+		PlayerPalette: raplayer
+	KillsSelf:
+		Delay: 40
+	SpawnActorOnDeath:
+		Actor: WARKITECRASH.Husk
+	FireWarheadsOnDeath:
+		Weapon: GroundHit
+		EmptyWeapon: GroundHit
+		
+WARKITECRASH.Husk:
+	Inherits: ^MedievalHusk
+	Tooltip:
+		Name: Warkite (Destroyed)
+	RenderSprites:
+		PlayerPalette: raplayer
+		Image: warkitehusk
+	WithFacingSpriteBody:
+		Sequence: crash
+		
+DRAGONDEADPLACEHOLDER:
+	Immobile:
+		OccupiesSpace: false
+	HiddenUnderFog:
+		Type: CenterPosition
+	KillsSelf:
+		Delay: 5
+	ProximityExternalCondition@INSTANT:
+		Range: 1c0
+		ValidRelationships: Ally, Neutral
+		Condition: DragonGroundDead
+		
+DRAGON.Husk:
+	Inherits: ^HelicopterHusk
+	Tooltip:
+		Name: Dragon Rider (Falling)
+	Aircraft:
+		TurnSpeed: 4
+		Speed: 186
+	RevealsShroud:
+		Range: 10c0
+		Type: CenterPosition
+	RenderSprites:
+		Image: drgnrdr.husk   
+		PlayerPalette: raplayer
+	FallsToEarth:
+		Spins: True
+		Moves: False
+		Explosion: DragonDecay
+	KillsSelf@2:
+		Delay: 25
+	GrantRandomCondition:
+		Conditions: valida, validb, validc, validd, valide
+		FallbackCondition: valida
+	SpawnActorOnDeath@Dragon:
+		Actor: DRAGONWALK
+		Probability: 100
+		OwnerType: InternalName
+		RequiresCondition: valida
+		InternalOwner: Creeps
+	SpawnActorOnDeath@chance:
+		Actor: DRAGONDEADPLACEHOLDER
+		Probability: 100
+		OwnerType: InternalName
+		RequiresCondition: validb || validc || validd || valide
+		InternalOwner: Creeps
+# anti error fix
+	ExternalCondition@valida:
+		Condition: valida
+# anti error fix
+	ExternalCondition@validb:
+		Condition: validb
+# anti error fix
+	ExternalCondition@validc:
+		Condition: validc
+# anti error fix
+	ExternalCondition@validd:
+		Condition: validd
+# anti error fix
+	ExternalCondition@valide:
+		Condition: valide
+	
+DRGNEMPTY:
+	Inherits: ^Helicopter
+	Valued:
+		Cost: 1000
+	Tooltip:
+		Name: Dragon
+	Aircraft:
+		InitialFacing: 224
+		TurnSpeed: 10
+		Speed: 100
+		IdleBehavior: LeaveMap
+	Health:
+		HP: 10000
+	Armor:
+		Type: LightCavalry
+	RevealsShroud:
+		Range: 2c0
+		Type: CenterPosition
+	RenderSprites:
+		Image: drgnempty
+		PlayerPalette: raplayer
+	SelectionDecorations:
+		VisualBounds: 2048, 1365
+	FireWarheadsOnDeath:
+		Weapon: DragonFlame
+		EmptyWeapon: DragonFlame
+		
+DAVINCI.Husk:
+	Inherits: ^HelicopterHusk
+	Tooltip:
+		Name: Orca
+	Aircraft:
+		TurnSpeed: 4
+		Speed: 186
+	RevealsShroud:
+		Range: 8
+		Type: CenterPosition
+	RenderSprites:
+		Image: davinci   
+		PlayerPalette: raplayer
+	FallsToEarth:
+		Spins: True
+		Moves: False
+		Explosion: GroundHit
+	KillsSelf:
+		Delay: 25
+	SpawnActorOnDeath:
+		Actor: DAVINCICRASH.Husk
+		
+DAVINCICRASH.Husk:
+	Inherits: ^MedievalHusk
+	RenderSprites:
+		PlayerPalette: raplayer
+		Image: davincihusk
+	Tooltip:
+		Name: Strange Aircraft (Destroyed)   
+		
+WRBLN.Crash:
+	Inherits: ^MedievalHusk
+	RenderSprites:
+		PlayerPalette: raplayer
+		Image: wrblln.crash
+	Tooltip:
+		Name: War Balloon (Destroyed)  
+	
+WRBLN.Husk:
+	Inherits: ^HelicopterHusk
+	Tooltip:
+		Name: Orca
+	Aircraft:
+		TurnSpeed: 4
+		Speed: 186
+	RevealsShroud:
+		Range: 10c0
+		Type: CenterPosition
+	RenderSprites:
+		Image: wrblln.husk   
+		PlayerPalette: raplayer
+	FallsToEarth:
+		Spins: True
+		Moves: False
+		Explosion: GroundHit
+	KillsSelf:
+		Delay: 25
+	SpawnActorOnDeath:
+		Actor: WRBLN.Crash

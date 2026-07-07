@@ -1,0 +1,137 @@
+Container@SERVER_LOBBY:
+	Logic: LobbyLogic
+	X: (WINDOW_WIDTH - WIDTH) / 2
+	Y: (WINDOW_HEIGHT - 560) / 2
+	Width: 800
+	Height: 575
+	Children:
+		Label@SERVER_NAME:
+			Width: PARENT_WIDTH
+			Y: 0 - 25
+			Font: BigBold
+			Contrast: true
+			Align: Center
+		Background@bg:
+			Width: PARENT_WIDTH
+			Height: PARENT_HEIGHT - 35
+			Background: panel-black
+			Children:
+				Container@MAP_PREVIEW_ROOT:
+					X: PARENT_WIDTH - 15 - WIDTH
+					Y: 30
+					Width: 174
+					Height: 250
+				DropDownButton@SLOTS_DROPDOWNBUTTON:
+					X: 15
+					Y: 254
+					Width: 162
+					Height: 25
+					Text: Slot Admin
+				Button@PLAYERS_TAB:
+					X: 182
+					Y: 248
+					Width: 135
+					Height: 31
+					Text: Players
+				Button@OPTIONS_TAB:
+					X: 322
+					Y: 248
+					Width: 135
+					Height: 31
+					Text: Options
+				Button@MUSIC_TAB:
+					X: 462
+					Y: 248
+					Width: 135
+					Height: 31
+					Text: Music
+				Button@CHANGEMAP_BUTTON:
+					X: PARENT_WIDTH - WIDTH - 15
+					Y: 254
+					Width: 174
+					Height: 25
+					Text: Change Map
+				Container@TOP_PANELS_ROOT:
+					X: 15
+					Y: 30
+					Width: 582
+					Height: 219
+				Button@LOBBYCHAT_TAB:
+					X: 15
+					Y: PARENT_HEIGHT - 46
+					Width: 95
+					Height: 31
+					Text: Game
+				Button@GLOBALCHAT_TAB:
+					X: 115
+					Y: PARENT_HEIGHT - 46
+					Width: 95
+					Height: 31
+					Text: Global
+				Container@LOBBYCHAT:
+					X: 15
+					Y: 285
+					Width: PARENT_WIDTH - 30
+					Height: PARENT_HEIGHT - 300
+					Children:
+						ScrollPanel@CHAT_DISPLAY:
+							Width: PARENT_WIDTH
+							Height: PARENT_HEIGHT - 30
+							TopBottomSpacing: 2
+							ItemSpacing: 2
+							Children:
+								Container@CHAT_TEMPLATE:
+									Width: PARENT_WIDTH - 27
+									Height: 16
+									X: 2
+									Y: 0
+									Children:
+										Label@TIME:
+											X: 3
+											Width: 50
+											Height: 15
+											VAlign: Top
+											Shadow: True
+										Label@NAME:
+											X: 45
+											Width: 50
+											Height: 15
+											VAlign: Top
+											Shadow: True
+										Label@TEXT:
+											X: 55
+											Width: PARENT_WIDTH - 60
+											Height: 15
+											WordWrap: true
+											VAlign: Top
+											Shadow: True
+						Button@CHAT_MODE:
+							Y: PARENT_HEIGHT - HEIGHT
+							Width: 50
+							Height: 25
+							Text: Chat
+							Font: Bold
+							Key: ToggleChatMode
+						TextField@CHAT_TEXTFIELD:
+							X: 50
+							Y: PARENT_HEIGHT - HEIGHT
+							Width: PARENT_WIDTH - 50
+							Height: 25
+				Container@GLOBALCHAT_ROOT:
+					X: 15
+					Y: 285
+					Width: PARENT_WIDTH - 30
+					Height: PARENT_HEIGHT - 300
+		Button@DISCONNECT_BUTTON:
+			Y: PARENT_HEIGHT - 36
+			Width: 140
+			Height: 35
+			Text: Leave Game
+		Button@START_GAME_BUTTON:
+			X: PARENT_WIDTH - WIDTH
+			Y: PARENT_HEIGHT - 36
+			Width: 140
+			Height: 35
+			Text: Start Game
+		Container@FACTION_DROPDOWN_PANEL_ROOT:
+		TooltipContainer@TOOLTIP_CONTAINER:

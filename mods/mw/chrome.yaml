@@ -1,0 +1,565 @@
+^CNCChrome:
+	Image: chrome.png
+	Image2x: chrome.png
+	Image3x: chrome.png
+
+^MWChrome:
+	Image: chromeMW.png
+	Image2x: chromeMW.png
+	Image3x: chromeMW.png
+
+reload-icon:
+	Inherits: ^CNCChrome
+	Regions:
+		enabled: 0, 0, 16, 16
+		disabled-0: 16, 0, 16, 16
+		disabled-1: 32, 0, 16, 16
+		disabled-2: 48, 0, 16, 16
+		disabled-3: 64, 0, 16, 16
+		disabled-4: 80, 0, 16, 16
+		disabled-5: 96, 0, 16, 16
+		disabled-6: 112, 0, 16, 16
+		disabled-7: 128, 0, 16, 16
+		disabled-8: 144, 0, 16, 16
+		disabled-9: 160, 0, 16, 16
+		disabled-10: 176, 0, 16, 16
+		disabled-11: 192, 0, 16, 16
+
+shellmapbits:
+	Inherits: ^CNCChrome
+	Regions:
+		record: 288, 16, 16, 16
+
+logos:
+	Inherits: ^CNCChrome
+	Regions:
+		eva: 323, 129, 55, 63
+		nod-load: 4, 27, 308, 160
+		gdi-load: 256, 256, 256, 256
+
+thanks:
+	Image: thanksto.png
+	Image2x: thanksto.png
+	Image3x: thanksto.png
+	Regions:
+		thankv: 4, 27, 308, 160
+
+paperframe:
+	Inherits: ^MWChrome
+	PanelRegion: 216, 96, 24, 24, 48, 48, 24, 24
+
+castleframe:
+	Inherits: ^MWChrome
+	PanelRegion: 216, 4, 24, 20, 72, 48, 24, 12
+
+castleframenocolum:
+	Inherits: ^MWChrome
+	PanelRegion: 240, 24, 0, 0, 72, 48, 0, 0
+
+button:
+	Inherits: ^MWChrome
+	PanelRegion: 72, 72, 7, 8, 57, 57, 8, 7
+
+button-hover:
+	Inherits: ^MWChrome
+	PanelRegion: 72, 216, 7, 8, 57, 57, 8, 7
+
+button-disabled:
+	Inherits: ^MWChrome
+	PanelRegion: 72, 144, 7, 8, 57, 57, 8, 7
+
+button-pressed:
+	Inherits: ^MWChrome
+	PanelRegion: 72, 144, 7, 8, 57, 57, 8, 7
+
+button-highlighted:
+	Inherits: ^MWChrome
+	PanelRegion: 0, 72, 7, 8, 57, 57, 8, 7
+
+button-highlighted-hover:
+	Inherits: ^MWChrome
+	PanelRegion: 0, 216, 7, 8, 57, 57, 8, 7
+
+button-highlighted-pressed:
+	Inherits: ^MWChrome
+	PanelRegion: 0, 144, 7, 8, 57, 57, 8, 7
+
+button-highlighted-disabled:
+	Inherits: ^MWChrome
+	PanelRegion: 0, 144, 7, 8, 57, 57, 8, 7
+
+textfield:
+	Inherits: ^MWChrome
+	PanelRegion: 40, 360, 4, 5, 31, 31, 5, 4
+
+textfield-hover:
+	Inherits: ^MWChrome
+	PanelRegion: 40, 540, 4, 5, 31, 31, 5, 4
+
+textfield-disabled:
+	Inherits: ^MWChrome
+	PanelRegion: 40, 440, 4, 5, 31, 31, 5, 4
+
+textfield-focused:
+	Inherits: ^MWChrome
+	PanelRegion: 80, 360, 4, 5, 31, 31, 5, 4
+
+progressbar-bg:
+	Inherits: ^CNCChrome
+	PanelRegion: 0, 192, 2, 2, 60, 60, 2, 2
+
+progressbar-thumb:
+	Inherits: ^MWChrome
+	PanelRegion: 120, 440, 4, 5, 31, 31, 5, 4
+
+panel-black:
+	Inherits: ^MWChrome
+	PanelRegion: 360, 24, 0, 0, 72, 48, 0, 0
+
+panel-darkred:
+	Inherits: ^MWChrome
+	PanelRegion: 72, 288, 7, 8, 57, 57, 8, 7
+
+panel-gray:
+	Inherits: ^MWChrome
+	PanelRegion: 72, 288, 7, 8, 57, 57, 8, 7
+
+panel-allblack:
+	Inherits: ^CNCChrome
+	PanelRegion: 0, 0, 2, 2, 60, 60, 2, 2
+
+panel-transparent:
+	Inherits: ^CNCChrome
+	PanelRegion: 128, 0, 2, 2, 60, 60, 2, 2
+
+shellmapborder:
+	Inherits: ^CNCChrome
+	PanelRegion: 128, 128, 33, 33, 62, 62, 33, 33
+
+scrollpanel-bg:
+	Inherits: ^MWChrome
+	PanelRegion: 442, 443, 5, 5, 57, 57, 5, 5
+
+scrollpanel-button:
+	Inherits: ^MWChrome
+	PanelRegion: 144, 72, 7, 8, 57, 57, 8, 7
+
+scrollpanel-button-hover:
+	Inherits: ^MWChrome
+	PanelRegion: 144, 216, 7, 8, 57, 57, 8, 7
+
+scrollpanel-button-disabled:
+	Inherits: ^MWChrome
+	PanelRegion: 144, 144, 7, 8, 57, 57, 8, 7
+
+scrollpanel-button-pressed:
+	Inherits: ^MWChrome
+	PanelRegion: 144, 144, 7, 8, 57, 57, 8, 7
+
+scrollitem:
+
+scrollitem-hover:
+	Inherits: ^MWChrome
+	PanelRegion: 200, 440, 4, 5, 31, 31, 5, 4
+
+scrollitem-selected:
+	Inherits: ^MWChrome
+	PanelRegion: 160, 440, 4, 5, 31, 31, 5, 4
+
+scrollitem-pressed:
+	Inherits: ^MWChrome
+	PanelRegion: 200, 440, 4, 5, 31, 31, 5, 4
+
+scrollitem-highlighted:
+	Inherits: ^MWChrome
+	PanelRegion: 160, 440, 4, 5, 31, 31, 5, 4
+
+scrollitem-highlighted-hover:
+	Inherits: ^MWChrome
+	PanelRegion: 160, 440, 4, 5, 31, 31, 5, 4
+
+scrollitem-highlighted-pressed:
+	Inherits: ^MWChrome
+	PanelRegion: 160, 440, 4, 5, 31, 31, 5, 4
+
+scrollitem-nohover:
+
+scrollitem-nohover-highlighted:
+	Inherits: ^MWChrome
+	PanelRegion: 160, 440, 4, 5, 31, 31, 5, 4
+
+scrollheader:
+	Inherits: ^MWChrome
+	PanelRegion: 80, 440, 4, 5, 31, 31, 5, 4
+
+scrollheader-highlighted:
+	Inherits: ^MWChrome
+	PanelRegion: 80, 440, 4, 5, 31, 31, 5, 4
+
+slider:
+	Inherits: ^CNCChrome
+	Regions:
+		tick: 64, 64, 1, 4
+
+slider-track:
+	Inherits: ^MWChrome
+	PanelRegion: 160, 440, 4, 5, 31, 31, 5, 4
+
+slider-thumb:
+	Inherits: ^MWChrome
+	PanelRegion: 0, 288, 7, 8, 57, 57, 8, 7
+
+slider-thumb-hover:
+	Inherits: ^MWChrome
+	PanelRegion: 144, 288, 7, 8, 57, 57, 8, 7
+
+slider-thumb-disabled:
+	Inherits: ^MWChrome
+	PanelRegion: 72, 288, 7, 8, 57, 57, 8, 7
+
+slider-thumb-pressed:
+	Inherits: ^MWChrome
+	PanelRegion: 72, 288, 7, 8, 57, 57, 8, 7
+
+checkbox:
+	Inherits: ^MWChrome
+	PanelRegion: 0, 288, 7, 8, 57, 57, 8, 7
+
+checkbox-hover:
+	Inherits: ^MWChrome
+	PanelRegion: 144, 288, 7, 8, 57, 57, 8, 7
+
+checkbox-disabled:
+	Inherits: ^MWChrome
+	PanelRegion: 72, 288, 7, 8, 57, 57, 8, 7
+
+checkbox-pressed:
+	Inherits: ^MWChrome
+	PanelRegion: 72, 288, 7, 8, 57, 57, 8, 7
+
+checkbox-highlighted:
+	Inherits: ^MWChrome
+	PanelRegion: 144, 288, 7, 8, 57, 57, 8, 7
+
+checkbox-highlighted-hover:
+	Inherits: ^MWChrome
+	PanelRegion: 144, 288, 7, 8, 57, 57, 8, 7
+
+checkbox-highlighted-pressed:
+	Inherits: ^MWChrome
+	PanelRegion: 144, 288, 7, 8, 57, 57, 8, 7
+
+checkbox-highlighted-disabled:
+	Inherits: ^MWChrome
+	PanelRegion: 144, 288, 7, 8, 57, 57, 8, 7
+
+music:
+	Inherits: ^CNCChrome
+	Regions:
+		pause: 256, 0, 16, 16
+		stop: 272, 0, 16, 16
+		play: 288, 0, 16, 16
+		next: 256, 16, 16, 16
+		prev: 272, 16, 16, 16
+		fastforward: 416, 64, 16, 16
+		slowmo: 416, 80, 16, 16
+
+lobby-bits:
+	Inherits: ^CNCChrome
+	Regions:
+		spawn-claimed: 458, 55, 19, 19
+		spawn-unclaimed: 435, 55, 19, 19
+		spawn-disabled: 458, 55, 19, 19
+		admin: 340, 39, 7, 5
+		colorpicker: 257, 33, 14, 14
+		huepicker: 388, 96, 7, 15
+		kick: 386, 115, 11, 11
+		protected: 403, 97, 10, 13
+		protected-disabled: 403, 113, 10, 13
+		authentication: 403, 97, 10, 13
+		authentication-disabled: 403, 113, 10, 13
+		admin-registered: 340, 39, 7, 5
+		admin-anonymous: 340, 39, 7, 5
+		player-registered: 340, 39, 7, 5
+		player-anonymous: 340, 39, 7, 5
+		bot: 340, 39, 7, 5
+
+checkbox-bits:
+	Inherits: ^CNCChrome
+	Regions:
+		checked: 272, 32, 16, 16
+		checked-disabled: 272, 48, 16, 16
+		crossed: 288, 32, 16, 16
+		crossed-disabled: 288, 48, 16, 16
+
+checkmark-tick:
+	Inherits: ^CNCChrome
+	Regions:
+		checked: 272, 32, 16, 16
+		checked-pressed: 272, 32, 16, 16
+		checked-disabled: 272, 48, 16, 16
+		unchecked: 0, 0, 0, 0
+		unchecked-pressed: 0, 0, 0, 0
+
+checkmark-tick-highlighted:
+	Inherits: checkmark-tick
+
+checkmark-cross:
+	Inherits: ^CNCChrome
+	Regions:
+		checked: 288, 32, 16, 16
+		checked-pressed: 288, 32, 16, 16
+		checked-disabled: 288, 48, 16, 16
+		unchecked: 0, 0, 0, 0
+		unchecked-pressed: 0, 0, 0, 0
+
+checkmark-cross-highlighted:
+	Inherits: checkmark-cross
+
+checkmark-mute:
+	Inherits: ^CNCChrome
+	Regions:
+		unchecked: 272, 0, 16, 16
+		unchecked-pressed: 272, 0, 16, 16
+		checked: 256, 0, 16, 16
+		checked-pressed: 256, 0, 16, 16
+
+checkmark-mute-highlighted:
+	Inherits: checkmark-mute
+
+scrollbar:
+	Inherits: ^CNCChrome
+	Regions:
+		down_arrow: 304, 0, 16, 16
+		down_pressed: 304, 16, 16, 16
+		up_arrow: 304, 32, 16, 16
+		up_pressed: 304, 48, 16, 16
+		right_arrow: 320, 48, 16, 16
+		right_pressed: 336, 48, 16, 16
+		left_arrow: 352, 48, 16, 16
+		left_pressed: 368, 48, 16, 16
+
+scrollpanel-decorations:
+	Inherits: ^CNCChrome
+	Regions:
+		down: 304, 0, 16, 16
+		down-disabled: 304, 16, 16, 16
+		up: 304, 32, 16, 16
+		up-disabled: 304, 48, 16, 16
+		right: 320, 48, 16, 16
+		right-disabled: 336, 48, 16, 16
+		left: 352, 48, 16, 16
+		left-disabled: 368, 48, 16, 16
+
+dropdown-decorations:
+	Inherits: ^CNCChrome
+	Regions:
+		marker: 304, 0, 16, 16
+
+prioritybuttons:
+	Inherits: ^CNCChrome
+	Regions:
+		down_arrow: 470, 193, 24, 24
+		down_arrow-highlighted: 470, 193, 24, 24
+		down_arrow-pressed: 470, 216, 24, 24
+		down_arrow-disabled: 470, 216, 24, 24
+		up_arrow: 446, 193, 24, 24
+		up_arrow-highlighted: 446, 193, 24, 24
+		up_arrow-disabled: 446, 217, 24, 24
+		up_arrow-pressed: 446, 217, 24, 24
+
+flags:
+	Inherits: ^CNCChrome
+	Regions:
+		nod: 352, 0, 32, 16
+		gdi: 352, 16, 32, 16
+		sul: 480, 145, 32, 16
+		ded: 480, 161, 32, 16
+		Random: 352, 32, 32, 16
+
+strategic:
+	Image: strategic.png
+	Image2x: strategic.png
+	Image3x: strategic.png
+	Regions:
+		unowned: 0, 0, 32, 32
+		critical_unowned: 0, 32, 32, 32
+		enemy_owned: 32, 32, 32, 32
+		player_owned: 96, 0, 32, 32
+
+sidebar-bits:
+	Inherits: ^MWChrome
+	Regions:
+		indicator-left: 336, 265, 16, 8
+		indicator-right: 336, 273, 16, 8
+		indicator-peasant: 264, 264, 24, 24
+		production-tooltip-time: 192, 1, 24, 24
+		production-tooltip-power: 264, 264, 24, 24
+		production-tooltip-cost: 240, 264, 24, 24
+		production-tooltip-actors: 264, 264, 24, 24
+
+production-icons:
+	Inherits: ^MWChrome
+	Regions:
+		building: 0, 0, 24, 24
+		building-disabled: 0, 24, 24, 24
+		building-alert: 0, 48, 24, 24
+		building3: 24, 0, 24, 24
+		building3-disabled: 24, 24, 24, 24
+		building3-alert: 24, 48, 24, 24
+		infantry: 48, 0, 24, 24
+		infantry-disabled: 48, 24, 24, 24
+		infantry-alert: 48, 48, 24, 24
+		vehicle: 72, 0, 24, 24
+		vehicle-disabled: 72, 24, 24, 24
+		vehicle-alert: 72, 48, 24, 24
+		aircraft: 96, 0, 24, 24
+		aircraft-disabled: 96, 24, 24, 24
+		aircraft-alert: 96, 48, 24, 24
+		support: 120, 0, 24, 24
+		support-disabled: 120, 24, 24, 24
+		support-alert: 120, 48, 24, 24
+		building2: 360, 264, 24, 24
+		building2-disabled: 360, 288, 24, 24
+		building2-alert: 360, 312, 24, 24
+		tech: 384, 264, 24, 24
+		tech-disabled: 384, 288, 24, 24
+		tech-alert: 384, 312, 24, 24
+
+order-icons:
+	Inherits: ^MWChrome
+	Regions:
+		options: 120, 0, 24, 24
+		options-disabled: 120, 24, 24, 24
+		options-active: 120, 48, 24, 24
+		sell: 144, 0, 24, 24
+		sell-disabled: 144, 24, 24, 24
+		sell-active: 144, 48, 24, 24
+		repair: 168, 0, 24, 24
+		repair-disabled: 168, 24, 24, 24
+		repair-active: 168, 48, 24, 24
+		beacon: 288, 264, 24, 24
+		beacon-disabled: 288, 288, 24, 24
+		beacon-active: 288, 312, 24, 24
+		stats: 312, 264, 24, 24
+		stats-disabled: 312, 288, 24, 24
+		stats-active: 312, 312, 24, 24
+
+dropdown:
+	Inherits: ^CNCChrome
+	Regions:
+		separator: 64, 1, 1, 19
+
+dropdown-separators:
+	Inherits: ^CNCChrome
+	Regions:
+		separator: 64, 1, 1, 19
+		separator-hover: 64, 1, 1, 19
+		separator-pressed: 64, 1, 1, 19
+		separator-disabled: 64, 1, 1, 19
+
+separator:
+	Inherits: button
+
+command-button:
+	Inherits: ^CNCChrome
+
+command-button-hover:
+	Inherits: ^CNCChrome
+	PanelRegion: 2, 130, 0, 0, 60, 60, 0, 0
+
+command-button-disabled:
+	Inherits: ^CNCChrome
+
+command-button-pressed:
+	Inherits: ^CNCChrome
+
+command-button-highlighted:
+	Inherits: ^CNCChrome
+	PanelRegion: 257, 129, 0, 0, 30, 30, 0, 0
+
+command-button-highlighted-hover:
+	Inherits: ^CNCChrome
+	PanelRegion: 289, 129, 0, 0, 30, 30, 0, 0
+
+command-button-highlighted-pressed:
+	Inherits: ^CNCChrome
+	PanelRegion: 257, 161, 0, 0, 30, 30, 0, 0
+
+command-button-highlighted-disabled:
+	Inherits: ^CNCChrome
+	PanelRegion: 289, 161, 0, 0, 30, 30, 0, 0
+
+stance-button:
+	Inherits: ^CNCChrome
+	PanelRegion: 2, 194, 0, 0, 60, 60, 0, 0
+
+stance-button-hover:
+	Inherits: ^CNCChrome
+	PanelRegion: 2, 130, 0, 0, 60, 60, 0, 0
+
+stance-button-disabled:
+	Inherits: ^CNCChrome
+	PanelRegion: 66, 130, 0, 0, 60, 60, 0, 0
+
+stance-button-pressed:
+	Inherits: ^CNCChrome
+	PanelRegion: 66, 194, 0, 0, 60, 60, 0, 0
+
+stance-button-highlighted:
+	Inherits: ^CNCChrome
+	PanelRegion: 257, 129, 0, 0, 30, 30, 0, 0
+
+stance-button-highlighted-hover:
+	Inherits: ^CNCChrome
+	PanelRegion: 289, 129, 0, 0, 30, 30, 0, 0
+
+stance-button-highlighted-pressed:
+	Inherits: ^CNCChrome
+	PanelRegion: 257, 161, 0, 0, 30, 30, 0, 0
+
+stance-button-highlighted-disabled:
+	Inherits: ^CNCChrome
+	PanelRegion: 289, 161, 0, 0, 30, 30, 0, 0
+
+command-icons:
+	Inherits: ^CNCChrome
+	Regions:
+		attack-move: 256, 192, 24, 24
+		attack-move-disabled: 256, 216, 24, 24
+		force-move: 280, 192, 24, 24
+		force-move-disabled: 280, 216, 24, 24
+		force-attack: 303, 192, 24, 24
+		force-attack-disabled: 303, 216, 24, 24
+		guard: 328, 192, 24, 24
+		guard-disabled: 328, 216, 24, 24
+		deploy: 352, 192, 24, 24
+		deploy-disabled: 352, 216, 24, 24
+		scatter: 376, 192, 24, 24
+		scatter-disabled: 376, 216, 24, 24
+		stop: 400, 192, 24, 24
+		stop-disabled: 400, 216, 24, 24
+		queue-orders: 423, 192, 24, 24
+		queue-orders-disabled: 423, 216, 24, 24
+
+command-icons-highlighted:
+	Inherits: command-icons
+
+stance-icons:
+	Inherits: ^CNCChrome
+	Regions:
+		attack-anything: 256, 240, 16, 16
+		attack-anything-disabled: 272, 240, 16, 16
+		attack-anything-active: 288, 240, 16, 16
+		defend: 304, 240, 16, 16
+		defend-disabled: 320, 240, 16, 16
+		defend-active: 336, 240, 16, 16
+		return-fire: 352, 240, 16, 16
+		return-fire-disabled: 368, 240, 16, 16
+		return-fire-active: 384, 240, 16, 16
+		hold-fire: 400, 240, 16, 16
+		hold-fire-disabled: 416, 240, 16, 16
+		hold-fire-active: 432, 240, 16, 16
+
+stance-icons-highlighted:
+	Inherits: stance-icons

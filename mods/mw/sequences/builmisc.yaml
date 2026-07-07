@@ -1,0 +1,876 @@
+^scaffold:
+	scaffn0:
+		Filename: scaffoldN.shp
+		Start: 0
+		ZOffset: -50
+	scaffn1:
+		Filename: scaffoldN.shp
+		Start: 1
+		ZOffset: -50
+	scaffn2:
+		Filename: scaffoldN.shp
+		Start: 2
+		ZOffset: -50
+	scaffn3:
+		Filename: scaffoldN.shp
+		Start: 3
+		ZOffset: -50
+	scaffn4:
+		Filename: scaffoldN.shp
+		Start: 4
+		ZOffset: -50
+	scaffn5:
+		Filename: scaffoldN.shp
+		Start: 5
+		ZOffset: -50
+	scaffn6:
+		Filename: scaffoldN.shp
+		Start: 6
+		ZOffset: -50
+	scaffs0:
+		Filename: scaffoldS.shp
+		Start: 0
+	scaffs1:
+		Filename: scaffoldS.shp
+		Start: 1
+	scaffs2:
+		Filename: scaffoldS.shp
+		Start: 2
+	scaffs3:
+		Filename: scaffoldS.shp
+		Start: 3
+	scaffs4:
+		Filename: scaffoldS.shp
+		Start: 4
+	scaffs5:
+		Filename: scaffoldS.shp
+		Start: 5
+	scaffs6:
+		Filename: scaffoldS.shp
+		Start: 6
+	scaffw0:
+		Filename: scaffoldW.shp
+		Start: 0
+	scaffw1:
+		Filename: scaffoldW.shp
+		Start: 1
+	scaffw2:
+		Filename: scaffoldW.shp
+		Start: 2
+	scaffw3:
+		Filename: scaffoldW.shp
+		Start: 3
+	scaffw4:
+		Filename: scaffoldW.shp
+		Start: 4
+	scaffw5:
+		Filename: scaffoldW.shp
+		Start: 5
+	scaffw6:
+		Filename: scaffoldW.shp
+		Start: 6
+	scaffe0:
+		Filename: scaffoldE.shp
+		Start: 0
+	scaffe1:
+		Filename: scaffoldE.shp
+		Start: 1
+	scaffe2:
+		Filename: scaffoldE.shp
+		Start: 2
+	scaffe3:
+		Filename: scaffoldE.shp
+		Start: 3
+	scaffe4:
+		Filename: scaffoldE.shp
+		Start: 4
+	scaffe5:
+		Filename: scaffoldE.shp
+		Start: 5
+	scaffe6:
+		Filename: scaffoldE.shp
+		Start: 6
+	scaffne0:
+		Filename: scaffoldNE.shp
+		Start: 0
+		ZOffset: -50
+	scaffne1:
+		Filename: scaffoldNE.shp
+		Start: 1
+		ZOffset: -50
+	scaffne2:
+		Filename: scaffoldNE.shp
+		Start: 2
+		ZOffset: -50
+	scaffne3:
+		Filename: scaffoldNE.shp
+		Start: 3
+		ZOffset: -50
+	scaffne4:
+		Filename: scaffoldNE.shp
+		Start: 4
+		ZOffset: -50
+	scaffne5:
+		Filename: scaffoldNE.shp
+		Start: 5
+		ZOffset: -50
+	scaffne6:
+		Filename: scaffoldNE.shp
+		Start: 6
+		ZOffset: -50
+	scaffnw0:
+		Filename: scaffoldNW.shp
+		Start: 0
+		ZOffset: -50
+	scaffnw1:
+		Filename: scaffoldNW.shp
+		Start: 1
+		ZOffset: -50
+	scaffnw2:
+		Filename: scaffoldNW.shp
+		Start: 2
+		ZOffset: -50
+	scaffnw3:
+		Filename: scaffoldNW.shp
+		Start: 3
+		ZOffset: -50
+	scaffnw4:
+		Filename: scaffoldNW.shp
+		Start: 4
+		ZOffset: -50
+	scaffnw5:
+		Filename: scaffoldNW.shp
+		Start: 5
+		ZOffset: -50
+	scaffnw6:
+		Filename: scaffoldNW.shp
+		Start: 6
+		ZOffset: -50
+	scaffse0:
+		Filename: scaffoldSE.shp
+		Start: 0
+	scaffse1:
+		Filename: scaffoldSE.shp
+		Start: 1
+	scaffse2:
+		Filename: scaffoldSE.shp
+		Start: 2
+	scaffse3:
+		Filename: scaffoldSE.shp
+		Start: 3
+	scaffse4:
+		Filename: scaffoldSE.shp
+		Start: 4
+	scaffse5:
+		Filename: scaffoldSE.shp
+		Start: 5
+	scaffse6:
+		Filename: scaffoldSE.shp
+		Start: 6
+	scaffsw0:
+		Filename: scaffoldSW.shp
+		Start: 0
+	scaffsw1:
+		Filename: scaffoldSW.shp
+		Start: 1
+	scaffsw2:
+		Filename: scaffoldSW.shp
+		Start: 2
+	scaffsw3:
+		Filename: scaffoldSW.shp
+		Start: 3
+	scaffsw4:
+		Filename: scaffoldSW.shp
+		Start: 4
+	scaffsw5:
+		Filename: scaffoldSW.shp
+		Start: 5
+	scaffsw6:
+		Filename: scaffoldSW.shp
+		Start: 6
+		
+lodge:
+	Inherits: ^scaffold
+	idle:
+		Filename: lodge.shp
+		Start: 5
+		Offset: 0,-12
+	damaged-idle:
+		Filename: lodge.shp
+		Start: 6
+		Offset: 0,-12
+	dead:
+		Filename: lodge.shp
+		Start: 6
+		Tick: 800
+		Offset: 0,-12
+	make:
+		Filename: lodge.shp
+		Length: *
+		Tick: 80
+		Offset: 0,-12
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib3.tem
+			WINTER: bib3.win
+			SNOW: bib3.sno
+			DESERT: bib3.des
+			JUNGLE: bib3.jun
+			INTERIOR: bib3.tem
+		Length: *
+	icon:
+		Filename: lodgeicon.shp
+	make1:
+		Filename: lodge.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 0,-12
+	make2:
+		Filename: lodge.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 0,-12
+	make3:
+		Filename: lodge.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-12
+	make4:
+		Filename: lodge.shp
+		Start: 4
+		ZOffset: -25
+		Offset: 0,-12
+		
+		
+procnew:
+	Inherits: ^scaffold
+	idle:
+		Filename: procnew.shp
+		Offset: 2,4
+	damaged-idle:
+		Filename: procnew.shp
+		Start: 1
+		Offset: 2,4
+	dead:
+		Filename: procnew.shp
+		Start: 2
+		Offset: 2,4
+	make:
+		Filename: procnewmake.shp
+		Length: *
+		Tick: 80
+		Offset: 2,4
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: refnewicon.shp
+	make1:
+		Filename: procnewmake.shp
+		Start: 0
+		ZOffset: -25
+		Offset: 2,4
+	make2:
+		Filename: procnewmake.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 2,4
+	make3:
+		Filename: procnewmake.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 2,4
+	make4:
+		Filename: procnewmake.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 2,4
+	make5:
+		Filename: procnewmake.shp
+		Start: 4
+		ZOffset: -25
+		Offset: 2,4
+	make6:
+		Filename: procnewmake.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 2,4
+		
+wtentt:
+	idle:
+		Filename: wtentt.shp
+		Start: 0
+	damaged-idle:
+		Filename: wtentt.shp
+		Start: 1
+	dead:
+		Filename: wtentt.shp
+		Start: 2
+		Tick: 800
+	flag1start:
+		Filename: newflag.shp
+		Start: 0
+		Length: 9
+		Tick: 120
+		ZOffset: -1024
+	flag1:
+		Filename: newflag.shp
+		Start: 9
+		Length: 4
+		Tick: 120
+		ZOffset: -1024
+	make:
+		Filename: wtenttmake.shp
+		Length: *
+		Tick: 120
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib2.tem
+			WINTER: bib2.win
+			SNOW: bib2.sno
+			DESERT: bib2.des
+			JUNGLE: bib2.jun
+			INTERIOR: bib2.tem
+		Length: *
+	icon:
+		Filename: keepicon.shp
+		
+newfact:
+	idle:
+		Filename: kingfact0.shp
+		Start: 0
+	idle0:
+		Filename: kingfact0.shp
+		Offset: 0,-11
+	damaged-idle:
+		Filename: kingfact0.shp
+		Offset: 0,-11
+		Start: 1
+	idle1:
+		Filename: kingfact1.shp
+		Offset: 0,-11
+		Start: 0
+	damaged-idle1:
+		Filename: kingfact1.shp
+		Offset: 0,-11
+		Start: 1
+	idle2:
+		Filename: kingfact2.shp
+		Offset: 0,-11
+		Start: 0
+		Length: 14
+		Tick: 150
+	damaged-idle2:
+		Filename: kingfact2.shp
+		Offset: 0,-11
+		Start: 14
+		Length: 14
+		Tick: 150
+	idle3:
+		Filename: kingfact3.shp
+		Offset: 0, -12
+		Start: 0
+		Length: 14
+		Tick: 150
+	damaged-idle3:
+		Filename: kingfact3.shp
+		Offset: 0, -12
+		Start: 14
+		Length: 14
+		Tick: 150
+	idle4:
+		Filename: newfact2.shp
+		Start: 0
+		Offset: 0, -12
+	damaged-idle4:
+		Filename: newfact2.shp
+		Start: 1
+		Offset: 0, -12
+	dead:
+		Filename: newfact.shp
+		Start: 2
+		Tick: 800
+	flag1start:
+		Filename: newflag.shp
+		Start: 0
+		Length: 9
+		Tick: 120
+		ZOffset: -1024
+	flag1:
+		Filename: newflag.shp
+		Start: 9
+		Length: 4
+		Tick: 120
+		ZOffset: -1024
+	make:
+		Filename: kingfact0make.shp
+		Length: *
+		Tick: 120
+		Offset: 0, -15
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: keepicon.shp
+		
+nodfact:
+	idle:
+		Filename: baronfact0.shp
+		Start: 0
+	idle0:
+		Filename: baronfact0.shp
+		Offset: 0,-11
+	damaged-idle:
+		Filename: baronfact0.shp
+		Offset: 0,-11
+		Start: 1
+	idle1:
+		Filename: baronfact1.shp
+		Offset: 0,-11
+		Start: 0
+	damaged-idle1:
+		Filename: baronfact1.shp
+		Offset: 0,-11
+		Start: 1
+	idle2:
+		Filename: baronfact2.shp
+		Offset: 0,-11
+		Start: 0
+		Length: 14
+		Tick: 150
+	damaged-idle2:
+		Filename: baronfact2.shp
+		Offset: 0,-11
+		Start: 14
+		Length: 14
+		Tick: 150
+	idle3:
+		Filename: baronfact3.shp
+		Offset: 0, -12
+		Start: 0
+		Length: 14
+		Tick: 150
+	damaged-idle3:
+		Filename: baronfact3.shp
+		Offset: 0, -12
+		Start: 14
+		Length: 14
+		Tick: 150
+	idle4:
+		Filename: nodfact.shp
+		Start: 0
+		Offset: 0, -12
+	damaged-idle4:
+		Filename: nodfact.shp
+		Start: 1
+		Offset: 0, -12
+	dead:
+		Filename: newfact.shp
+		Start: 2
+		Tick: 800
+	flag1start:
+		Filename: newflag.shp
+		Start: 0
+		Length: 9
+		Tick: 120
+		ZOffset: -1024
+	flag1:
+		Filename: newflag.shp
+		Start: 9
+		Length: 4
+		Tick: 120
+		ZOffset: -1024
+	make:
+		Filename: baronfact0make.shp
+		Offset: 0,-11
+		Length: *
+		Tick: 120
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: keepicon.shp
+
+		
+sulfact:
+	idle:
+		Filename: sulfact0.shp
+		Start: 0
+	idle0:
+		Filename: sulfact0.shp
+		Offset: 0,-4
+	damaged-idle:
+		Filename: sulfact0.shp
+		Offset: 0,-4
+		Start: 1
+	idle1:
+		Filename: sulfact1.shp
+		Offset: 0,-4
+		Start: 0
+	damaged-idle1:
+		Filename: sulfact1.shp
+		Offset: 0,-4
+		Start: 1
+	idle2:
+		Filename: sulfact2.shp
+		Offset: 0,-4
+		Start: 0
+		Length: 14
+		Tick: 150
+	damaged-idle2:
+		Filename: sulfact2.shp
+		Offset: 0,-4
+		Start: 14
+		Length: 14
+		Tick: 150
+	idle3:
+		Filename: sulfact3.shp
+		Offset: 0, -12
+		Start: 0
+		Length: 14
+		Tick: 150
+	damaged-idle3:
+		Filename: sulfact3.shp
+		Offset: 0, -12
+		Start: 14
+		Length: 14
+		Tick: 150
+	idle4:
+		Filename: sulfactpalette.shp
+		Start: 0
+		Offset: 0, -12
+	damaged-idle4:
+		Filename: sulfactpalette.shp
+		Start: 1
+		Offset: 0, -12
+	dead:
+		Filename: newfact.shp
+		Start: 2
+		Tick: 800
+	flag1start:
+		Filename: newflag.shp
+		Start: 0
+		Length: 9
+		Tick: 120
+		ZOffset: -1024
+	flag1:
+		Filename: newflag.shp
+		Start: 9
+		Length: 4
+		Tick: 120
+		ZOffset: -1024
+	make:
+		Filename: sulfact0make.shp
+		Offset: 0,-4
+		Length: *
+		Tick: 120
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: keepicon.shp
+
+
+ziggurat1:
+	idle:
+		Filename: ziggurat1.shp
+		Start: 25
+		Offset: 0,-24
+	damaged-idle:
+		Filename: ziggurat1.shp
+		Start: 26
+		Offset: 0,-24
+	dead:
+		Filename: ziggurat1.shp
+		Start: 27
+		Offset: 0,-24
+		Tick: 800
+	make:
+		Filename: ziggurat1.shp
+		Length: 25
+		Tick: 200
+		Offset: 0,-24
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib1.tem
+			WINTER: bib1.win
+			SNOW: bib1.sno
+			DESERT: bib1.des
+			JUNGLE: bib1.jun
+			INTERIOR: bib1.tem
+		Length: *
+	icon:
+		Filename: ziggurat1icon.shp
+		
+ziggurat2:
+	idle:
+		Filename: ziggurat2.shp
+		Start: 25
+		Offset: 0,-24
+	damaged-idle:
+		Filename: ziggurat2.shp
+		Start: 26
+		Offset: 0,-24
+	dead:
+		Filename: ziggurat2.shp
+		Start: 27
+		Offset: 0,-24
+		Tick: 800
+	make:
+		Filename: ziggurat2.shp
+		Length: 25
+		Tick: 200
+		Offset: 0,-24
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib1.tem
+			WINTER: bib1.win
+			SNOW: bib1.sno
+			DESERT: bib1.des
+			JUNGLE: bib1.jun
+			INTERIOR: bib1.tem
+		Length: *
+	icon:
+		Filename: ziggurat2icon.shp
+
+
+ziggurat3:
+	idle:
+		Filename: ziggurat3.shp
+		Start: 25
+		Offset: 0,-24
+	active:
+		Filename: ziggurat3.shp
+		Start: 25
+		Offset: 0,-24
+	damaged-idle:
+		Filename: ziggurat3.shp
+		Start: 26
+		Offset: 0,-24
+	dead:
+		Filename: ziggurat3.shp
+		Start: 27
+		Offset: 0,-24
+		Tick: 800
+	make:
+		Filename: ziggurat3.shp
+		Length: 25
+		Tick: 200
+		Offset: 0,-24
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib1.tem
+			WINTER: bib1.win
+			SNOW: bib1.sno
+			DESERT: bib1.des
+			JUNGLE: bib1.jun
+			INTERIOR: bib1.tem
+		Length: *
+	icon:
+		Filename: ziggurat3icon.shp
+		
+barn:
+	Inherits: ^scaffold
+	idle:
+		Filename: barn.shp
+		Offset: 0,-12
+	damaged-idle:
+		Filename: barn.shp
+		Start: 6
+		Offset: 0,-12
+	dead:
+		Filename: barn.shp
+		Start: 12
+		Offset: 0,-12
+	stages:
+		Filename: barn.shp
+		Length: 6
+		Offset: 0,-12
+	damaged-stages:
+		Filename: barn.shp
+		Start: 6
+		Length: 6
+		Offset: 0,-12
+	make:
+		Filename: barnmake.shp
+		Length: *
+		Tick: 80
+		Offset: 0,-12
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbSILO.tem
+			WINTER: mbSILO.tem
+			SNOW: mbSILO.sno
+			DESERT: mbSILO.des
+			JUNGLE: mbSILO.tem
+			INTERIOR: mbSILO.tem
+		Length: *
+	icon:
+		Filename: barnicon.shp
+	make1:
+		Filename: barnmake.shp
+		Start: 0
+		ZOffset: -25
+		Offset: 0,-12
+	make2:
+		Filename: barnmake.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 0,-12
+	make3:
+		Filename: barnmake.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 0,-12
+	make4:
+		Filename: barnmake.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-12
+	make5:
+		Filename: barnmake.shp
+		Start: 4
+		ZOffset: -25
+		Offset: 0,-12
+	make6:
+		Filename: barnmake.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 0,-12
+		
+
+missnew:
+	idle:
+		Filename: techcenternew.shp
+		Offset: 0,-1
+	damaged-idle:
+		Filename: techcenternew.shp
+		Start: 1
+		Offset: 0,-1
+	make:
+		Filename: missmake.shp
+		Length: *
+		Tick: 80
+		Offset: 0,-1
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbMISS.tem
+			WINTER: mbMISS.tem
+			SNOW: mbMISS.sno
+			DESERT: mbMISS.des
+			JUNGLE: mbMISS.tem
+			INTERIOR: mbMISS.tem
+		Length: *
+		Offset: 0,1
+	icon:
+		Filename: missicnh.shp
+	
+tech1:
+	idle:
+		Filename: techbuilding1.shp
+	damaged-idle:
+		Filename: techbuilding1.shp
+		Start: 1
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	turret:
+		Filename: techbuilding1turret.shp
+		Facings: 32
+	muzzle:
+		Filename: gunfire2.shp
+		Length: *
+	
+tech1.husk:
+	idle:
+		Filename: techbuilding1.shp
+		Start: 2
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	
+bacamp:
+	idle:
+		Filename: bacamp.shp
+	damaged-idle:
+		Filename: bacamp.shp
+		Start: 1
+	make:
+		Filename: missmake.shp
+		Length: *
+		Tick: 80
+		Offset: 0,-1
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbMISS.tem
+			WINTER: mbMISS.tem
+			SNOW: mbMISS.sno
+			DESERT: mbMISS.des
+			JUNGLE: mbMISS.tem
+			INTERIOR: mbMISS.tem
+		Length: *	   
+	flag1start:
+		Filename: newflag.shp
+		Start: 0
+		Length: 9
+		Tick: 120
+		ZOffset: -1024
+	flag1:
+		Filename: newflag.shp
+		Start: 9
+		Length: 4
+		Tick: 120
+		ZOffset: -1024
+	
+bacamp.husk:
+	idle:
+		Filename: bacamp.shp
+		Start: 2
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbMISS.tem
+			WINTER: mbMISS.tem
+			SNOW: mbMISS.sno
+			DESERT: mbMISS.des
+			JUNGLE: mbMISS.tem
+			INTERIOR: mbMISS.tem
+		Length: *
+        
+
+		

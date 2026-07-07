@@ -1,0 +1,1762 @@
+wood:
+	idle:
+		Filename: wood.shp
+		Length: 16
+	damaged-idle:
+		Filename: wood.shp
+		Start: 16
+		Length: 16
+		
+
+rock1:
+	idle:
+		Filename: rock1.des
+
+rock2:
+	idle:
+		Filename: rock2.des
+
+rock3:
+	idle:
+		Filename: rock3.des
+
+rock4:
+	idle:
+		Filename: rock4.des
+
+rock5:
+	idle:
+		Filename: rock5.des
+
+rock6:
+	idle:
+		Filename: rock6.des
+
+rock7:
+	idle:
+		Filename: rock7.des
+
+tc04:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: maple4.tem
+			WINTER: maple4.win
+			SNOW: maple4.sno
+			DESERT: maple4.tem
+			JUNGLE: maple4.tem
+			INTERIOR: maple4.tem
+#		Length: *
+		Tick: 120
+		Offset: 4,-5
+	damaged-idle:
+		TilesetFilenames:
+			TEMPERAT: tc04.tem
+			WINTER: tc04.win
+			SNOW: tc04.sno
+			DESERT: tc04.tem
+			JUNGLE: tc04.tem
+			INTERIOR: tc04.tem
+		Start: 1
+
+tc04.husk:
+	Defaults: tc04
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: maple4.tem
+		Start: 0
+	dead:
+		Filename: maple4.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+tc05:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: maple2.tem
+			WINTER: maple2.win
+			SNOW: maple2.sno
+			DESERT: maple2.tem
+			JUNGLE: maple2.tem
+			INTERIOR: maple2.tem
+#		Length: *
+		Tick: 120
+		Offset: 3,7 
+	damaged-idle:
+		TilesetFilenames:
+			TEMPERAT: tc05.tem
+			WINTER: tc05.win
+			SNOW: tc05.sno
+			DESERT: tc05.tem
+			JUNGLE: tc05.tem
+			INTERIOR: tc05.tem
+		Start: 1
+
+tc05.husk:
+	Defaults: tc05
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: maple2.tem
+		Start: 0
+	dead:
+		Filename: maple2.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+tc03:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tc03.tem
+			WINTER: tc03.win
+			SNOW: tc03.sno
+			DESERT: tc03.tem
+			JUNGLE: tc03.tem
+			INTERIOR: tc03.tem
+
+tc03.husk:
+	Defaults: tc03
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: maple3.tem
+		Start: 0
+	dead:
+		Filename: maple3.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+tc02:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: maple3.tem
+			WINTER: maple3.win
+			SNOW: maple3.sno
+			DESERT: maple3.tem
+			JUNGLE: maple3.tem
+			INTERIOR: maple3.tem
+#		Length: *
+		Tick: 120
+		Offset: 2,7 
+
+tc02.husk:
+	Defaults: tc02
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: maple3.tem
+		Start: 0
+	dead:
+		Filename: maple3.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+tc01:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: maple1.tem
+			WINTER: maple1.win
+			SNOW: maple1.sno
+			DESERT: maple1.tem
+			JUNGLE: maple1.tem
+			INTERIOR: maple1.tem
+#		Length: *
+		Tick:120
+		Offset: 4,2 
+
+tc01.husk:
+	Defaults: tc01
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: maple1.tem
+		Start: 0
+	dead:
+		Filename: maple1.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t18:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: destree1.des
+#		Length: *
+		Tick: 120
+		Offset: -4,7 
+		
+t18a:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: destree2.des
+#		Length: *
+		Tick: 120
+		Offset: 0,-3
+		
+t18b:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: destree3.des
+#		Length: *
+		Tick: 120
+		Offset: -3,-7
+		
+t18c:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: destree4.des
+#		Length: *
+		Tick: 120
+		Offset: 4,0 
+
+
+t18.husk:
+	Defaults: t18
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: t18.des
+		Start: 1
+	dead:
+		Filename: t18.des
+		Start: 2
+		Length: 8
+		Tick:120
+		
+t17a:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree9.tem
+			WINTER: tree9.win
+			SNOW: tree9.sno
+			DESERT: tree9.tem
+			JUNGLE: tree9.tem
+			INTERIOR: tree9.tem
+#		Length: *
+		Tick:120
+		Offset: -3,-7 
+
+t17:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree8.tem
+			WINTER: tree8.win
+			SNOW: tree8.sno
+			DESERT: tree8.tem
+			JUNGLE: tree8.tem
+			INTERIOR: tree8.tem
+#		Length: *
+		Tick:120
+		Offset: 2,2 
+
+t17.husk:
+	Defaults: t17
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree8.tem
+			WINTER: tree8.win
+			SNOW: tree8.sno
+			DESERT: tree8.tem
+			JUNGLE: tree8.tem
+			INTERIOR: tree8.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tree8.tem
+			WINTER: tree8.win
+			SNOW: tree8.sno
+			DESERT: tree8.tem
+			JUNGLE: tree8.tem
+			INTERIOR: tree8.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t16:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree7.tem
+			WINTER: tree7.win
+			SNOW: tree7.sno
+			DESERT: tree7.tem
+			JUNGLE: tree7.tem
+			INTERIOR: tree7.tem
+#		Length: *
+		Tick:120
+		Offset: 2,-2 
+
+t16.husk:
+	Defaults: t16
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree7.tem
+			WINTER: tree7.win
+			SNOW: tree7.sno
+			DESERT: tree7.tem
+			JUNGLE: tree7.tem
+			INTERIOR: tree7.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tree7.tem
+			WINTER: tree7.win
+			SNOW: tree7.sno
+			DESERT: tree7.tem
+			JUNGLE: tree7.tem
+			INTERIOR: tree7.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t15:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree6.tem
+			WINTER: tree6.win
+			SNOW: tree6.sno
+			DESERT: tree6.tem
+			JUNGLE: tree6.tem
+			INTERIOR: tree6.tem
+#		Length: *
+		Tick:120
+		Offset: -2,2 
+
+t15.husk:
+	Defaults: t15
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree6.tem
+			WINTER: tree6.win
+			SNOW: tree6.sno
+			DESERT: tree6.tem
+			JUNGLE: tree6.tem
+			INTERIOR: tree6.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tree6.tem
+			WINTER: tree6.win
+			SNOW: tree6.sno
+			DESERT: tree6.tem
+			JUNGLE: tree6.tem
+			INTERIOR: tree6.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t14:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree5.tem
+			WINTER: tree5.win
+			SNOW: tree5.sno
+			DESERT: tree5.tem
+			JUNGLE: tree5.tem
+			INTERIOR: tree5.tem
+#		Length: *
+		Tick:120
+		Offset: -4,0 
+
+t14.husk:
+	Defaults: t14
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree5.tem
+			WINTER: tree5.win
+			SNOW: tree5.sno
+			DESERT: tree5.tem
+			JUNGLE: tree5.tem
+			INTERIOR: tree5.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tree5.tem
+			WINTER: tree5.win
+			SNOW: tree5.sno
+			DESERT: tree5.tem
+			JUNGLE: tree5.tem
+			INTERIOR: tree5.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t13:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree4.tem
+			WINTER: tree4.win
+			SNOW: tree4.sno
+			DESERT: tree4.tem
+			JUNGLE: tree4.tem
+			INTERIOR: tree4.tem
+#		Length: *
+		Tick:120
+		Offset: -4,1		
+
+t13.husk:
+	Defaults: t13
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree4.tem
+			WINTER: tree4.win
+			SNOW: tree4.sno
+			DESERT: tree4.tem
+			JUNGLE: tree4.tem
+			INTERIOR: tree4.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tree4.tem
+			WINTER: tree4.win
+			SNOW: tree4.sno
+			DESERT: tree4.tem
+			JUNGLE: tree4.tem
+			INTERIOR: tree4.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t12:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree3.tem
+			WINTER: tree3.win
+			SNOW: tree3.sno
+			DESERT: tree3.tem
+			JUNGLE: tree3.tem
+			INTERIOR: tree3.tem
+#		Length: *
+		Tick:120
+		Offset: 3,-2 
+
+t12.husk:
+	Defaults: t12
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree3.tem
+			WINTER: tree3.win
+			SNOW: tree3.sno
+			DESERT: tree3.tem
+			JUNGLE: tree3.tem
+			INTERIOR: tree3.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tree3.tem
+			WINTER: tree3.win
+			SNOW: tree3.sno
+			DESERT: tree3.tem
+			JUNGLE: tree3.tem
+			INTERIOR: tree3.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t11:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree2.tem
+			WINTER: tree2.win
+			SNOW: tree2.sno
+			DESERT: tree2.tem
+			JUNGLE: tree2.tem
+			INTERIOR: tree2.tem
+#		Length: *
+		Tick:120
+		Offset: -2,-5
+
+t11.husk:
+	Defaults: t11
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree2.tem
+			WINTER: tree2.win
+			SNOW: tree2.sno
+			DESERT: tree2.tem
+			JUNGLE: tree2.tem
+			INTERIOR: tree2.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tree2.tem
+			WINTER: tree2.win
+			SNOW: tree2.sno
+			DESERT: tree2.tem
+			JUNGLE: tree2.tem
+			INTERIOR: tree2.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t10:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree1.tem
+			WINTER: tree1.win
+			SNOW: tree1.sno
+			DESERT: tree1.tem
+			JUNGLE: tree1.tem
+			INTERIOR: tree1.tem
+#		Length: *
+		Tick:120
+		Offset: 4,2 
+
+t10.husk:
+	Defaults: t10
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree1.tem
+			WINTER: tree1.win
+			SNOW: tree1.sno
+			DESERT: tree1.tem
+			JUNGLE: tree1.tem
+			INTERIOR: tree1.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tree1.tem
+			WINTER: tree1.win
+			SNOW: tree1.sno
+			DESERT: tree1.tem
+			JUNGLE: tree1.tem
+			INTERIOR: tree1.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t09:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: t09.des
+
+t09.husk:
+	Defaults: t09
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: t09.des
+		Start: 1
+	dead:
+		Filename: t09.des
+		Start: 2
+		Length: 8
+		Tick:120
+
+t08:
+	Defaults:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree10.tem
+			WINTER: tree10.win
+			SNOW: tree10.sno
+			DESERT: tree10.des
+			JUNGLE: tree10.tem
+			INTERIOR: tree10.tem
+#		Length: *
+		Tick:120
+		Offset: -2,2
+
+t08.husk:
+	Defaults: t08
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree10.tem
+			WINTER: tree10.win
+			SNOW: tree10.sno
+			DESERT: tree10.des
+			JUNGLE: tree10.tem
+			INTERIOR: tree10.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tree10.tem
+			WINTER: tree10.win
+			SNOW: tree10.sno
+			DESERT: tree10.des
+			JUNGLE: tree10.tem
+			INTERIOR: tree10.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t07:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree11.tem
+			WINTER: tree11.win
+			SNOW: tree11.sno
+			DESERT: tree11.tem
+			JUNGLE: tree11.tem
+			INTERIOR: tree11.tem
+#		Length: *
+		Tick:120
+		Offset: -5,4 
+
+t07.husk:
+	Defaults: t07
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree11.tem
+			WINTER: tree11.win
+			SNOW: tree11.sno
+			DESERT: tree11.tem
+			JUNGLE: tree11.tem
+			INTERIOR: tree11.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tree11.tem
+			WINTER: tree11.win
+			SNOW: tree11.sno
+			DESERT: tree11.tem
+			JUNGLE: tree11.tem
+			INTERIOR: tree11.tem
+		Start: 0
+		Length: 1
+		Tick:120
+		
+t06b:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tanne7.tem
+			WINTER: tanne7.win
+			SNOW: tanne7.sno
+			DESERT: tanne7.tem
+			JUNGLE: tanne7.tem
+			INTERIOR: tanne7.tem
+#		Length: *
+		Tick:120
+		Offset: 5,-9		
+t06a:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tanne6.tem
+			WINTER: tanne6.win
+			SNOW: tanne6.sno
+			DESERT: tanne6.tem
+			JUNGLE: tanne6.tem
+			INTERIOR: tanne6.tem
+#		Length: *
+		Tick:120
+		Offset: 0,-8 
+
+t06:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tanne5.tem
+			WINTER: tanne5.win
+			SNOW: tanne5.sno
+			DESERT: tanne5.tem
+			JUNGLE: tanne5.tem
+			INTERIOR: tanne5.tem
+#		Length: *
+		Tick:120
+		Offset: 3,5 
+
+t06.husk:
+	Defaults: t06
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tanne5.tem
+			WINTER: tanne5.win
+			SNOW: tanne5.sno
+			DESERT: tanne5.tem
+			JUNGLE: tanne5.tem
+			INTERIOR: tanne5.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tanne5.tem
+			WINTER: tanne5.win
+			SNOW: tanne5.sno
+			DESERT: tanne5.tem
+			JUNGLE: tanne5.tem
+			INTERIOR: tanne5.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t05:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tanne4.tem
+			WINTER: tanne4.win
+			SNOW: tanne4.sno
+			DESERT: tanne4.tem
+			JUNGLE: tanne4.tem
+			INTERIOR: tanne4.tem
+#		Length: *
+		Tick:120
+		Offset: -2,-5 
+
+t05.husk:
+	Defaults: t05
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tanne4.tem
+			WINTER: tanne4.win
+			SNOW: tanne4.sno
+			DESERT: tanne4.tem
+			JUNGLE: tanne4.tem
+			INTERIOR: tanne4.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tanne4.tem
+			WINTER: tanne4.win
+			SNOW: tanne4.sno
+			DESERT: tanne4.tem
+			JUNGLE: tanne4.tem
+			INTERIOR: tanne4.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t04:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: t04.des
+
+t04.husk:
+	Defaults: t04
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: t04.des
+		Start: 1
+	dead:
+		Filename: t04.des
+		Start: 2
+		Length: 8
+		Tick:120
+
+t03:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tanne3.tem
+			WINTER: tanne3.win
+			SNOW: tanne3.sno
+			DESERT: tanne3.tem
+			JUNGLE: tanne3.tem
+			INTERIOR: tanne3.tem
+#		Length: *
+		Tick:120
+		Offset: 4,0 
+
+t03.husk:
+	Defaults: t03
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tanne3.tem
+			WINTER: tanne3.win
+			SNOW: tanne3.sno
+			DESERT: tanne3.tem
+			JUNGLE: tanne3.tem
+			INTERIOR: tanne3.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tanne3.tem
+			WINTER: tanne3.win
+			SNOW: tanne3.sno
+			DESERT: tanne3.tem
+			JUNGLE: tanne3.tem
+			INTERIOR: tanne3.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t02:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tanne2.tem
+			WINTER: tanne2.win
+			SNOW: tanne2.sno
+			DESERT: tanne2.tem
+			JUNGLE: tanne2.tem
+			INTERIOR: tanne2.tem
+#		Length: *
+		Tick:120
+		Offset: -4,-6
+
+t02.husk:
+	Defaults: t02
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tanne2.tem
+			WINTER: tanne2.win
+			SNOW: tanne2.sno
+			DESERT: tanne2.tem
+			JUNGLE: tanne2.tem
+			INTERIOR: tanne2.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tanne2.tem
+			WINTER: tanne2.win
+			SNOW: tanne2.sno
+			DESERT: tanne2.tem
+			JUNGLE: tanne2.tem
+			INTERIOR: tanne2.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+t01:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tanne1.tem
+			WINTER: tanne1.win
+			SNOW: tanne1.sno
+			DESERT: tanne1.tem
+			JUNGLE: tanne1.tem
+			INTERIOR: tanne1.tem
+#		Length: *
+		Tick:120
+		Offset: 0,4 
+
+t01.husk:
+	Defaults: t01
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tanne1.tem
+			WINTER: tanne1.win
+			SNOW: tanne1.sno
+			DESERT: tanne1.tem
+			JUNGLE: tanne1.tem
+			INTERIOR: tanne1.tem
+		Start: 0
+	dead:
+		TilesetFilenames:
+			TEMPERAT: tanne1.tem
+			WINTER: tanne1.win
+			SNOW: tanne1.sno
+			DESERT: tanne1.tem
+			JUNGLE: tanne1.tem
+			INTERIOR: tanne1.tem
+		Start: 0
+		Length: 1
+		Tick:120
+
+v01:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+
+v01.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+
+v02:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+
+v02.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+
+v03:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+
+v03.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+
+v04:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+
+v04.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+
+v05:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+
+v05.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+
+v06:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+
+v06.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+
+v07:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+	damaged-idle:
+		Filename: v19.shp
+		Start: 2
+
+v07.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+
+v08:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+
+v08.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+
+v09:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+
+v09.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+
+v10:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+
+v10.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+
+v11:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+
+v11.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+
+v12:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+		ZOffset: -512
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+		ZOffset: -512
+
+v12.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+		ZOffset: -512
+
+v13:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+		ZOffset: -512
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+		ZOffset: -512
+
+v13.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+		ZOffset: -512
+
+v14:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+		ZOffset: -512
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+		ZOffset: -512
+
+v14.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+		ZOffset: -512
+
+v15:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+		ZOffset: -512
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+		ZOffset: -512
+
+v15.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+		ZOffset: -512
+
+v16:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+		ZOffset: -512
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+		ZOffset: -512
+
+v16.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+		ZOffset: -512
+
+v17:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+		ZOffset: -512
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+		ZOffset: -512
+
+v17.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+		ZOffset: -512
+
+v18:
+	Defaults:
+		TilesetOverrides:
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+		ZOffset: -512
+	damaged-idle:
+		Filename: v19.shp
+		Start: 1
+		ZOffset: -512
+
+v18.husk:
+	idle:
+		TilesetFilenames:
+			TEMPERAT: v19.shp
+			WINTER: v19.shp
+			SNOW: v19.shp
+			DESERT: v19.shp
+			JUNGLE: v19.shp
+			INTERIOR: v19.shp
+		Start: 2
+		ZOffset: -512
+
+v19:
+	idle:
+		Filename: v19.shp
+		Length: 14
+		Tick: 120
+	damaged-idle:
+		Filename: v19.shp
+		Start: 14
+		Length: 14
+		Tick: 120
+
+v19.husk:
+	idle:
+		Filename: v19.shp
+		Start: 28
+	fire-start:
+		Filename: flmspt.shp
+#		Length: *
+		Offset: 7,-15
+		ZOffset: 1
+	fire-loop:
+		Filename: flmspt.shp
+		Start: 50
+#		Length: *
+		Offset: 7,-15
+		ZOffset: 1
+
+v20:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+		Length: 3
+		Tick: 120
+	damaged-idle:
+		Filename: v19.shp
+		Start: 3
+		Length: 3
+		Tick: 120
+
+v20.husk:
+	idle:
+		Filename: v19.shp
+		Start: 6
+
+v21:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+		Length: 3
+		Tick: 120
+	damaged-idle:
+		Filename: v19.shp
+		Start: 3
+		Length: 3
+		Tick: 120
+
+v21.husk:
+	idle:
+		Filename: v19.shp
+		Start: 6
+
+v22:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+		Length: 3
+		Tick: 120
+	damaged-idle:
+		Filename: v19.shp
+		Start: 3
+		Length: 3
+		Tick: 120
+
+v22.husk:
+	idle:
+		Filename: v19.shp
+		Start: 6
+
+v23:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v19.shp
+		Length: 3
+		Tick: 120
+	damaged-idle:
+		Filename: v19.shp
+		Start: 3
+		Length: 3
+		Tick: 120
+
+v23.husk:
+	idle:
+		Filename: v19.shp
+		Start: 6
+
+v24:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v24.des
+	damaged-idle:
+		Filename: v24.des
+		Start: 1
+
+v24.husk:
+	idle:
+		Filename: v24.des
+		Start: 2
+
+v25:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v25.des
+	damaged-idle:
+		Filename: v25.des
+		Start: 1
+
+v25.husk:
+	idle:
+		Filename: v25.des
+		Start: 2
+
+v26:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v26.des
+	damaged-idle:
+		Filename: v26.des
+		Start: 1
+
+v26.husk:
+	idle:
+		Filename: v26.des
+		Start: 2
+
+v27:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v27.des
+	damaged-idle:
+		Filename: v27.des
+		Start: 1
+
+v27.husk:
+	idle:
+		Filename: v27.des
+		Start: 2
+
+v28:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v28.des
+	damaged-idle:
+		Filename: v28.des
+		Start: 1
+
+v28.husk:
+	idle:
+		Filename: v28.des
+		Start: 2
+
+v29:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v29.des
+	damaged-idle:
+		Filename: v29.des
+		Start: 1
+
+v29.husk:
+	idle:
+		Filename: v29.des
+		Start: 2
+
+v30:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v30.des
+	damaged-idle:
+		Filename: v30.des
+		Start: 2
+
+v30.husk:
+	idle:
+		Filename: v30.des
+		Start: 2
+
+v31:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v31.des
+	damaged-idle:
+		Filename: v31.des
+		Start: 1
+
+v31.husk:
+	idle:
+		Filename: v31.des
+		Start: 2
+
+v32:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v32.des
+	damaged-idle:
+		Filename: v32.des
+		Start: 1
+
+v32.husk:
+	idle:
+		Filename: v32.des
+		Start: 2
+
+v33:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v33.des
+	damaged-idle:
+		Filename: v33.des
+		Start: 1
+
+v33.husk:
+	idle:
+		Filename: v33.des
+		Start: 2
+
+v34:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v34.des
+	damaged-idle:
+		Filename: v34.des
+		Start: 1
+
+v34.husk:
+	idle:
+		Filename: v34.des
+		Start: 2
+
+v35:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v35.des
+	damaged-idle:
+		Filename: v35.des
+		Start: 1
+
+v35.husk:
+	idle:
+		Filename: v35.des
+		Start: 2
+
+v36:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v36.des
+	damaged-idle:
+		Filename: v36.des
+		Start: 1
+
+v36.husk:
+	idle:
+		Filename: v36.des
+		Start: 2
+
+v37:
+	Defaults:
+		AddExtension: false
+		TilesetOverrides:
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: v37.des
+	damaged-idle:
+		Filename: v37.des
+		Start: 1
+
+v37.husk:
+	idle:
+		Filename: v37.des
+		Start: 2
+
+arco:
+	idle:
+		Filename: arco.shp
+	damaged-idle:
+		Filename: arco.shp
+		Start: 1
+
+arco.husk:
+	idle:
+		Filename: arco.shp
+		Start: 1

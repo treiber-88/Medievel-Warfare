@@ -1,0 +1,189 @@
+ross2:
+	stand:
+		Filename: ross2.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: ross2.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: ross2s.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: ross2.shp
+		Tick: 100
+		Start: 150
+		Length: 7
+		Facings: 8
+	idle2:
+		Filename: ross2.shp
+		Tick: 100
+		Start: 206
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: ross2.shp
+		Start: 132
+		Length: 18
+		Tick: 80
+	# Burn
+	die2:
+		Filename: burninghorserider.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: nmcavicon.shp
+		
+kingross:
+	stand:
+		Filename: kingross.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: kingross.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: kingross.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	shoot2:
+		Filename: kingross.shp
+		Tick: 100
+		Start: 262
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: kingross.shp
+		Tick: 100
+		Start: 150
+		Length: 7
+		Facings: 8
+	idle2:
+		Filename: kingross.shp
+		Tick: 100
+		Start: 206
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: kingross.shp
+		Start: 132
+		Length: 18
+		Tick: 80
+	# Burn
+	die2:
+		Filename: burninghorserider.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: koenigicon.shp
+
+ross5:
+	Defaults:
+		Offset: 0,-10,0
+	stand:
+		Filename: ross5.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: ross5.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	stab:
+		Filename: ross5.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	shoot:
+		Filename: ross5.shp
+		Tick: 100
+		Start: 259
+		Length: 14
+		Facings: 8
+	shootground:
+		Filename: ross5.shp
+		Tick: 100
+		Start: 373
+		Length: 14
+		Facings: 8
+	idle1:
+		Filename: ross5.shp
+		Tick: 100
+		Start: 146
+		Length: 7
+		Facings: 8
+	idle2:
+		Filename: ross5.shp
+		Tick: 100
+		Start: 202
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: ross5.shp
+		Start: 131
+		Length: 15
+		Tick: 80
+	# Burn
+	die2:
+		Filename: burninghorserider.shp
+		Length: *
+		Tick: 80
+		Offset: 0,0,0
+	icon:
+		Filename: nhcavicon.shp
+		Offset: 0,0,0
+
+ross4b:
+	stand:
+		Filename: ross4b.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: ross4b.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: ross4b.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: ross4b.shp
+		Tick: 100
+		Start: 149
+		Length: 7
+		Facings: 8
+	idle2:
+		Filename: ross4b.shp
+		Tick: 100
+		Start: 205
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: ross4b.shp
+		Start: 132
+		Length: 18
+		Tick: 80
+	# Burn
+	die2:
+		Filename: burninghorserider.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: nflailicon.shp

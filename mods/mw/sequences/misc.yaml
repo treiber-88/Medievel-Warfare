@@ -1,0 +1,952 @@
+debuffs:
+	poison:
+		Filename: debuffs.shp
+		Start: 0
+	bleed:
+		Filename: debuffs.shp
+		Start: 1
+	slowed:
+		Filename: debuffs.shp
+		Start: 2
+	immobile:
+		Filename: debuffs.shp
+		Start: 3
+	reanimated:
+		Filename: debuffs.shp
+		Start: 4
+
+upgradeguns1:	
+	icon:
+		Filename: guns1.shp
+		
+upgradeguns2:
+	icon:
+		Filename: guns2.shp
+
+fb4:
+	idle:
+		Filename: fb4.shp
+		Length: 4
+		ZOffset: 1023
+		
+menu:
+	idle:
+		Filename: menu.shp
+		Length: *
+		Tick: 200
+
+fire:
+	1:
+		Filename: fire1.shp
+		Length: *
+		Offset: 0,-3
+		ZOffset: 1023
+	2:
+		Filename: fire2.shp
+		Length: *
+		Offset: 0,-3
+		ZOffset: 1023
+		
+pillow:
+	lagepillow:
+		Filename: pillowxl.shp
+		ZOffset: 2023
+		Tick: 800
+		Length: *
+	normalpillow:
+		Filename: pillow.shp
+		ZOffset: 2023
+		Length: *
+		Tick: 800
+	smallpillow:
+		Filename: pillows.shp
+		ZOffset: 2023
+		Tick: 800
+		Length: *
+	tinypillow:
+		Filename: pillowxs.shp
+		ZOffset: 2023
+		Tick: 800
+		Length: *
+		
+firesmoke:
+	fire1:
+		Filename: fire1.shp
+		Length: *
+		Offset: 0,-3
+		ZOffset: 1023
+		Tick: 60
+
+burn-l:
+	idle:
+		Filename: burn-l.shp
+		Length: *
+		ZOffset: 512
+	loop:
+		Filename: burn-l.shp
+		Start: 16
+		Length: 44
+		ZOffset: 512
+	end:
+		Filename: burn-l.shp
+		Start: 60
+		Length: 6
+		ZOffset: 512
+
+burn-m:
+	idle:
+		Filename: burn-m.shp
+		Length: *
+		ZOffset: 512
+	loop:
+		Filename: burn-m.shp
+		Start: 16
+		Length: 44
+		ZOffset: 512
+	end:
+		Filename: burn-m.shp
+		Start: 60
+		Length: 6
+		ZOffset: 512
+
+burn-s:
+	idle:
+		Filename: burn-s.shp
+		Length: *
+		ZOffset: 512
+	loop:
+		Filename: burn-s.shp
+		Start: 12
+		Length: 46
+		ZOffset: 512
+	end:
+		Filename: burn-s.shp
+		Start: 59
+		Length: 5
+		ZOffset: 512
+
+120mm:
+	idle:
+		Filename: 120mm.shp
+		ZOffset: 1023
+
+smoke_m:
+	idle:
+		Filename: smoke_m.shp
+		Length: *
+		Offset: 2, -5
+		ZOffset: 512
+	loop:
+		Filename: smoke_m.shp
+		Start: 49
+		Length: 42
+		Offset: 2, -5
+		ZOffset: 512
+	end:
+		Filename: smoke_m.shp
+		Start: 26
+		Length: 26
+		Offset: 2, -5
+		ZOffset: 512
+
+laserfire:
+	idle:
+		Filename: veh-hit3.shp
+		Length: *
+		ZOffset: 511
+
+dragon:
+	idle:
+		Filename: dragon.shp
+		Facings: 32
+		ZOffset: 1023
+
+smokey:
+	idle:
+		Filename: smokey.shp
+		Length: *
+		ZOffset: 1023
+
+bomb:
+	idle:
+		Filename: bomb.shp
+		Length: *
+		ZOffset: 1023
+
+missile:
+	idle:
+		Filename: missile.shp
+		Facings: 32
+		ZOffset: 1023
+
+patriot:
+	idle:
+		Filename: patriot.shp
+		Facings: 32
+		ZOffset: 1023
+        
+smbllboltdown:	 
+	idle:
+		Filename: smallaaballarrow.shp
+		Start: 16
+		
+snakemissil:	 
+	idle:
+		Filename: sulm4.shp
+		Start: 288
+		Tick: 80
+		Facings: 8
+		Length: 3
+		
+sulb3feather:	 
+	idle:
+		Filename: patriot.shp
+		Facings: 32
+		
+sulb3feathersmall:	
+	idle:
+		Filename: patriot.shp
+		Facings: 32
+		
+giantrock:
+	idle:
+		Filename: undead7.shp
+		Start: 277
+		Length: 9
+		Tick: 30
+
+zombspark:
+	bright:
+		Filename: zombspark.shp
+		Length: 4
+		ZOffset: 1023
+	dim:
+		Filename: zombspark.shp
+		Start: 4
+		Length: 4
+		ZOffset: 1023
+		
+bloodspark:
+	bright:
+		Filename: bloodspark.shp
+		Length: 4
+		ZOffset: 1023
+	dim:
+		Filename: bloodspark.shp
+		Start: 4
+		Length: 4
+		ZOffset: 1023
+
+burningprints:
+	idle:
+		Filename: fire4.shp
+		Length: *
+		ZOffset: -1023
+		
+flicker: 
+	idle:
+		Filename: fire4.shp
+		Offset: 0,-10
+		Length: *
+		Tick: 40
+		BlendMode: Additive
+	make:
+		Filename: fire4.shp
+		Offset: 0,-10
+		Length: *
+		Tick: 40
+		BlendMode: Additive
+	active:
+		Filename: fire4.shp
+		Offset: 0,-10
+		Length: *
+		Tick: 40
+		BlendMode: Additive
+		
+skytheproj:
+	idle:
+		Filename: grim.shp
+		Length: 32
+		Start: 349
+		Tick: 10
+		
+bloodparticle:
+	idle:
+		Filename: bloodparticle.shp
+		Length: *
+	
+
+
+explosion:
+	Defaults:
+		Length: *
+		ZOffset: 511
+	nuke_explosion:
+		Filename: atomsfx.shp
+	piff:
+		Filename: piff.shp
+	piffs:
+		Filename: piffpiff.shp
+	chemball:
+		Filename: chemball.shp
+	small_napalm:
+		Filename: napalm1.shp
+	med_napalm:
+		Filename: napalm2.shp
+	big_napalm:
+		Filename: napalm3.shp
+	small_frag:
+		Filename: veh-hit3.shp
+	med_frag:
+		Filename: frag1.shp
+	big_frag:
+		Filename: frag3.shp
+	small_poof:
+		Filename: veh-hit2.shp
+	poof:
+		Filename: art-exp1.shp
+	small_building:
+		Filename: veh-hit1.shp
+	building:
+		Filename: fball1.shp
+	building_napalm:
+		Filename: napalm2.shp
+		FlipX: true
+	gianthand:
+		Filename: acolytebattack.shp
+		Length: *
+		Tick: 80
+	rockimpact:
+		Filename: undead7.shp
+		Start: 287
+		Length: 7
+		Tick: 100
+	grimsummon:
+		Filename: grim.shp
+		Start: 270
+		Length: 23
+		Tick: 20
+	handa1:
+		Filename: handa1.shp
+		Start: 0
+		Length:*
+		Tick: 100
+	handa2:
+		Filename: handa2.shp
+		Start: 0
+		Length:*
+		Tick: 100
+	handa3:
+		Filename: handa3.shp
+		Start: 0
+		Length:*
+		Tick: 100
+	handa4:
+		Filename: handa4.shp
+		Start: 0
+		Length:*
+		Tick: 100
+
+rank:
+	rank-veteran-1:
+		Filename: rank.shp
+	rank-veteran-2:
+		Filename: rank.shp
+		Start: 1
+	rank-veteran-3:
+		Filename: rank.shp
+		Start: 2
+	rank-elite:
+		Filename: rank.shp
+		Start: 3
+
+rallypoint:
+	flag:
+		Filename: newflag.shp
+		Start: 9
+		Length: 4
+		Tick: 120
+		Offset: 12, -14
+	circles:
+		Filename: fpls.shp
+		Length: *
+		ZOffset: 2047
+
+beacon:
+	Defaults:
+		ZOffset: 2535
+	arrow:
+		Filename: mouse2.shp
+		Start: 5
+		Offset: 1,-12
+	circles:
+		Filename: fpls.shp
+		Length: *
+		ZOffset: 2047
+	airstrike:
+		Filename: bombicon.shp
+		Offset: 0,-42
+	atomic:
+		Filename: atomicon.shp
+		Offset: 0,-42
+	clock:
+		Filename: beaconclock.shp
+		Length: *
+		Offset: 0,-42
+	sulspballiconstiny:
+		Filename: sulspballiconstiny.shp
+		Offset: 0,-42
+	handaiconsmall:
+		Filename: handaiconsmall.shp
+		Offset: 0,-42
+	
+select:
+	repair:
+		Filename: select.shp
+		Start: 2
+
+allyrepair:
+	repair:
+		Filename: allyrepair.shp
+		Length: *
+		Tick: 160
+		ZOffset: 2047
+
+crate:
+	idle:
+		Filename: crate.shp
+		ZOffset: -511
+
+xcratea:
+	idle:
+		Filename: xcrate.shp
+		ZOffset: -511
+
+xcrateb:
+	idle:
+		Filename: xcrate.shp
+		Start: 1
+		ZOffset: -511
+
+xcratec:
+	idle:
+		Filename: xcrate.shp
+		Start: 2
+		ZOffset: -511
+
+xcrated:
+	idle:
+		Filename: xcrate.shp
+		Start: 3
+		ZOffset: -511
+
+crate-effects:
+	Defaults:
+		Length: *
+		ZOffset: 2047
+	airstrike:
+		Filename: deviator.shp
+	nuke:
+		Filename: missile2.shp
+	dollar:
+		Filename: dollar.shp
+	reveal-map:
+		Filename: radarcrate.shp
+	hide-map:
+		Filename: empulse.shp
+	heal:
+		Filename: healcrate.shp
+	mine:
+		Filename: mine.shp
+	redskull:
+		Filename: rapid.shp
+	cloak:
+		Filename: cloakcrate.shp
+	levelup:
+		Filename: levelup.shp
+		Tick: 200
+	firepowerup:
+		Filename: firepowercrate.shp
+	armorup:
+		Filename: armorcrate.shp
+	speedup:
+		Filename: speedcrate.shp
+
+atomic:
+	Defaults:
+		Length: *
+		ZOffset: 1023
+	up:
+		Filename: atomicup.shp
+	down:
+		Filename: atomicdn.shp
+
+ionsfx:
+	idle:
+		Filename: ionsfx.shp
+		Length: *
+		Offset: 0, -78
+		ZOffset: 1023
+
+bomblet:
+	idle:
+		Filename: bomblet.shp
+		Length: *
+		ZOffset: 1023
+
+mpspawn:
+	idle:
+		Filename: mpspawn.shp
+		Length: *
+
+waypoint:
+	idle:
+		Filename: waypoint.shp
+		Length: *
+
+camera:
+	idle:
+		Filename: camera.shp
+		Length: *
+
+clock:
+	idle:
+		Filename: mwclock.shp
+		Length: *
+	old:
+		Filename: hclock.shp
+		Length: *
+
+
+pips:
+	pip-empty:
+		Filename: pips.shp
+	pip-green:
+		Filename: pips.shp
+		Start: 1
+	pip-yellow:
+		Filename: pips.shp
+		Start: 2
+	pip-gray:
+		Filename: pips.shp
+		Start: 3
+	pip-red:
+		Filename: pips.shp
+		Start: 4
+	pip-blue:
+		Filename: pips.shp
+		Start: 5
+	pip-heal:
+		Filename: pip-heal.shp
+		Length: *
+	groups:
+		Filename: pdigits.shp
+		Length: *
+		Offset: 9, 5
+	pip-hazmat:
+		Filename: pip-hazmat.shp
+		Length: *
+
+overlay:
+	build-valid-desert:
+		Filename: mwoverlay.shp
+	build-valid-snow:
+		Filename: mwoverlay.shp
+		Start: 2
+	build-valid-temperat:
+		Filename: mwoverlay.shp
+	build-valid-winter:
+		Filename: mwoverlay.shp
+	build-valid-jungle:
+		Filename: mwoverlay.shp
+	build-valid-interior:
+		Filename: mwoverlay.shp
+	build-invalid:
+		Filename: mwoverlay.shp
+		Start: 1
+	target-select:
+		Filename: mwoverlay.shp
+		Start: 3
+	target-valid-desert:
+		Filename: mwoverlay.shp
+	target-valid-snow:
+		Filename: mwoverlay.shp
+		Start: 2
+	target-valid-temperat:
+		Filename: mwoverlay.shp
+	target-valid-interior:
+		Filename: mwoverlay.shp
+	target-valid-winter:
+		Filename: mwoverlay.shp
+	target-valid-jungle:
+		Filename: mwoverlay.shp
+	target-invalid:
+		Filename: mwoverlay.shp
+		Start: 1
+
+editor-overlay:
+	copy:
+		Filename: mwoverlay.shp
+		Start: 0
+	paste:
+		Filename: mwoverlay.shp
+		Start: 1
+
+poweroff:
+	offline:
+		Filename: poweroff.shp
+		Length: *
+		Tick: 160
+		ZOffset: 2047
+
+icon:
+	Defaults:
+		AddExtension: False
+	airstrike:
+		Filename: bombicnh.tem
+	ioncannon:
+		Filename: ionicnh.tem
+	abomb:
+		Filename: atomicnh.tem
+
+moveflsh:
+	idle:
+		Filename: moveflsh.shp
+		Length: *
+		Tick: 80
+		ZOffset: 2047
+
+resources:
+	Defaults:
+		Length: *
+	ti1:
+		TilesetFilenames:
+			TEMPERAT: ti1.tem
+			WINTER: ti1.win
+			SNOW: ti1.sno
+			DESERT: ti1.des
+			JUNGLE: ti1.jun
+			INTERIOR: ti1.tem
+	ti2:
+		TilesetFilenames:
+			TEMPERAT: ti2.tem
+			WINTER: ti2.win
+			SNOW: ti2.sno
+			DESERT: ti2.des
+			JUNGLE: ti2.jun
+			INTERIOR: ti2.tem
+	ti3:
+		TilesetFilenames:
+			TEMPERAT: ti3.tem
+			WINTER: ti3.win
+			SNOW: ti3.sno
+			DESERT: ti3.des
+			JUNGLE: ti3.jun
+			INTERIOR: ti3.tem
+	ti4:
+		TilesetFilenames:
+			TEMPERAT: ti4.tem
+			WINTER: ti4.win
+			SNOW: ti4.sno
+			DESERT: ti4.des
+			JUNGLE: ti4.jun
+			INTERIOR: ti4.tem
+	ti5:
+		TilesetFilenames:
+			TEMPERAT: ti5.tem
+			WINTER: ti5.win
+			SNOW: ti5.sno
+			DESERT: ti5.des
+			JUNGLE: ti5.jun
+			INTERIOR: ti5.tem
+	ti6:
+		TilesetFilenames:
+			TEMPERAT: ti6.tem
+			WINTER: ti6.win
+			SNOW: ti6.sno
+			DESERT: ti6.des
+			JUNGLE: ti6.jun
+			INTERIOR: ti6.tem
+	ti7:
+		TilesetFilenames:
+			TEMPERAT: ti7.tem
+			WINTER: ti7.win
+			SNOW: ti7.sno
+			DESERT: ti7.des
+			JUNGLE: ti7.jun
+			INTERIOR: ti7.tem
+	ti8:
+		TilesetFilenames:
+			TEMPERAT: ti8.tem
+			WINTER: ti8.win
+			SNOW: ti8.sno
+			DESERT: ti8.des
+			JUNGLE: ti8.jun
+			INTERIOR: ti8.tem
+	ti9:
+		TilesetFilenames:
+			TEMPERAT: ti9.tem
+			WINTER: ti9.win
+			SNOW: ti9.sno
+			DESERT: ti9.des
+			JUNGLE: ti9.jun
+			INTERIOR: ti9.tem
+	ti10:
+		TilesetFilenames:
+			TEMPERAT: ti10.tem
+			WINTER: ti10.win
+			SNOW: ti10.sno
+			DESERT: ti10.des
+			JUNGLE: ti10.jun
+			INTERIOR: ti10.tem
+	ti11:
+		TilesetFilenames:
+			TEMPERAT: ti11.tem
+			WINTER: ti11.win
+			SNOW: ti11.sno
+			DESERT: ti11.des
+			JUNGLE: ti11.jun
+			INTERIOR: ti11.tem
+	ti12:
+		TilesetFilenames:
+			TEMPERAT: ti12.tem
+			WINTER: ti12.win
+			SNOW: ti12.sno
+			DESERT: ti12.des
+			JUNGLE: ti12.jun
+			INTERIOR: ti12.tem
+	bti1:
+		TilesetFilenames:
+			TEMPERAT: rtib1.tem
+			WINTER: rtib1.tem
+			SNOW: rtib1.tem
+			DESERT: rtib1.des
+			JUNGLE: rtib1.tem
+			INTERIOR: rtib1.tem
+	bti2:
+		TilesetFilenames:
+			TEMPERAT: rtib2.tem
+			WINTER: rtib2.tem
+			SNOW: rtib2.tem
+			DESERT: rtib2.des
+			JUNGLE: rtib2.tem
+			INTERIOR: rtib2.tem
+	bti3:
+		TilesetFilenames:
+			TEMPERAT: rtib3.tem
+			WINTER: rtib3.tem
+			SNOW: rtib3.tem
+			DESERT: rtib3.des
+			JUNGLE: rtib3.tem
+			INTERIOR: rtib3.tem
+	bti4:
+		TilesetFilenames:
+			TEMPERAT: rtib4.tem
+			WINTER: rtib4.tem
+			SNOW: rtib4.tem
+			DESERT: rtib4.des
+			JUNGLE: rtib4.tem
+			INTERIOR: rtib4.tem
+	bti5:
+		TilesetFilenames:
+			TEMPERAT: rtib5.tem
+			WINTER: rtib5.tem
+			SNOW: rtib5.tem
+			DESERT: rtib5.des
+			JUNGLE: rtib5.tem
+			INTERIOR: rtib5.tem
+	bti6:
+		TilesetFilenames:
+			TEMPERAT: rtib6.tem
+			WINTER: rtib6.tem
+			SNOW: rtib6.tem
+			DESERT: rtib6.des
+			JUNGLE: rtib6.tem
+			INTERIOR: rtib6.tem
+	bti7:
+		TilesetFilenames:
+			TEMPERAT: rtib7.tem
+			WINTER: rtib7.tem
+			SNOW: rtib7.tem
+			DESERT: rtib7.des
+			JUNGLE: rtib7.tem
+			INTERIOR: rtib7.tem
+	bti8:
+		TilesetFilenames:
+			TEMPERAT: rtib8.tem
+			WINTER: rtib8.tem
+			SNOW: rtib8.tem
+			DESERT: rtib8.des
+			JUNGLE: rtib8.tem
+			INTERIOR: rtib8.tem
+	bti9:
+		TilesetFilenames:
+			TEMPERAT: rtib9.tem
+			WINTER: rtib9.tem
+			SNOW: rtib9.tem
+			DESERT: rtib9.des
+			JUNGLE: rtib9.tem
+			INTERIOR: rtib9.tem
+	bti10:
+		TilesetFilenames:
+			TEMPERAT: rtib10.tem
+			WINTER: rtib10.tem
+			SNOW: rtib10.tem
+			DESERT: rtib10.des
+			JUNGLE: rtib10.tem
+			INTERIOR: rtib10.tem
+	bti11:
+		TilesetFilenames:
+			TEMPERAT: rtib11.tem
+			WINTER: rtib11.tem
+			SNOW: rtib11.tem
+			DESERT: rtib11.des
+			JUNGLE: rtib11.tem
+			INTERIOR: rtib11.tem
+	bti12:
+		TilesetFilenames:
+			TEMPERAT: rtib12.tem
+			WINTER: rtib12.tem
+			SNOW: rtib12.tem
+			DESERT: rtib12.des
+			JUNGLE: rtib12.tem
+			INTERIOR: rtib12.tem
+
+shroud:
+	Defaults:
+		Length: 12
+	typea:
+		Filename: shadow.shp
+	typeb:
+		Filename: shadow.shp
+		Start: 12
+	typec:
+		Filename: shadow.shp
+		Start: 24
+	typed:
+		Filename: shadow.shp
+		Start: 36
+	full:
+		Filename: fullshroud.shp
+		Length: 1
+
+# Note: The order of smudges and craters determines
+# the index that is mapped to them in maps
+scorches:
+	Defaults:
+		Length: *
+	sc1:
+		TilesetFilenames:
+			TEMPERAT: sc1.tem
+			WINTER: sc1.win
+			SNOW: sc1.sno
+			DESERT: sc1.des
+			JUNGLE: sc1.jun
+			INTERIOR: sc1.tem
+	sc2:
+		TilesetFilenames:
+			TEMPERAT: sc2.tem
+			WINTER: sc2.win
+			SNOW: sc2.sno
+			DESERT: sc2.des
+			JUNGLE: sc2.jun
+			INTERIOR: sc2.tem
+	sc3:
+		TilesetFilenames:
+			TEMPERAT: sc3.tem
+			WINTER: sc3.win
+			SNOW: sc3.sno
+			DESERT: sc3.des
+			JUNGLE: sc3.jun
+			INTERIOR: sc3.tem
+	sc4:
+		TilesetFilenames:
+			TEMPERAT: sc4.tem
+			WINTER: sc4.win
+			SNOW: sc4.sno
+			DESERT: sc4.des
+			JUNGLE: sc4.jun
+			INTERIOR: sc4.tem
+	sc5:
+		TilesetFilenames:
+			TEMPERAT: sc5.tem
+			WINTER: sc5.win
+			SNOW: sc5.sno
+			DESERT: sc5.des
+			JUNGLE: sc5.jun
+			INTERIOR: sc5.tem
+	sc6:
+		TilesetFilenames:
+			TEMPERAT: sc6.tem
+			WINTER: sc6.win
+			SNOW: sc6.sno
+			DESERT: sc6.des
+			JUNGLE: sc6.jun
+			INTERIOR: sc6.tem
+
+craters:
+	Defaults:
+		Length: *
+	cr1:
+		TilesetFilenames:
+			TEMPERAT: cr1.tem
+			WINTER: cr1.win
+			SNOW: cr1.sno
+			DESERT: cr1.des
+			JUNGLE: cr1.jun
+			INTERIOR: cr1.tem
+	cr2:
+		TilesetFilenames:
+			TEMPERAT: cr2.tem
+			WINTER: cr2.win
+			SNOW: cr2.sno
+			DESERT: cr2.des
+			JUNGLE: cr2.jun
+			INTERIOR: cr2.tem
+	cr3:
+		TilesetFilenames:
+			TEMPERAT: cr3.tem
+			WINTER: cr3.win
+			SNOW: cr3.sno
+			DESERT: cr3.des
+			JUNGLE: cr3.jun
+			INTERIOR: cr3.tem
+	cr4:
+		TilesetFilenames:
+			TEMPERAT: cr4.tem
+			WINTER: cr4.win
+			SNOW: cr4.sno
+			DESERT: cr4.des
+			JUNGLE: cr4.jun
+			INTERIOR: cr4.tem
+	cr5:
+		TilesetFilenames:
+			TEMPERAT: cr5.tem
+			WINTER: cr5.win
+			SNOW: cr5.sno
+			DESERT: cr5.des
+			JUNGLE: cr5.jun
+			INTERIOR: cr5.tem
+	cr6:
+		TilesetFilenames:
+			TEMPERAT: cr6.tem
+			WINTER: cr6.win
+			SNOW: cr6.sno
+			DESERT: cr6.des
+			JUNGLE: cr6.jun
+			INTERIOR: cr6.tem
+
+smokland:
+	open:
+		Filename: smokland.shp
+		Length: 60
+		Tick: 120
+		ZOffset: 1023
+	idle:
+		Filename: smokland.shp
+		Start: 60
+		Length: 32
+		Tick: 120
+		ZOffset: 1023
+        
+        

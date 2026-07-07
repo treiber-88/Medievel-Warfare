@@ -1,0 +1,309 @@
+deadross:
+	stand:
+		Filename: deadross.shp
+		Start: 122
+		Facings: 8
+	idle:
+		Filename: deadross.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: deadross.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	move:
+		Filename: deadross.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: deadross.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: deadross.shp
+		Start: 132
+		Length: 18
+		Tick: 80
+	make:
+		Filename: deadross.shp
+		Start: 262
+		Length: 15
+		Tick: 100
+	# Burn
+	die2:
+		Filename: burninghorserider.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: deadrossicon.shp
+		
+demonhorse:
+	idle1:
+		Filename: demonhorse.shp
+		Tick: 100
+		Start: 150
+		Length: 7
+		Facings: 8
+		Offset: 0,4,0
+	stand:
+		Filename: demonhorse.shp
+		Start: 122
+		Facings: 8
+		Offset: 0,4,0
+	run:
+		Filename: demonhorse.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 80
+		Offset: 0,4,0
+	shoot:
+		Filename: demonhorse.shp
+		Tick: 80
+		Start: 66
+		Length: 7
+		Facings: 8
+		Offset: 0,4,0
+	die1:
+		Filename: demonhorse.shp
+		Start: 132
+		Length: 18
+		Tick: 80
+		Offset: 0,4,0
+	# Burn
+	die2:
+		Filename: burninghorserider.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: demonhorseicon.shp
+
+
+vamp:
+
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: vamp.shp
+		Start: 122
+		Facings: 8
+	idle-flying:
+		Filename: vamp.shp
+		Start: 254
+		Length: 8
+		Facings: 8
+		Tick: 80
+	stand-flying:
+		Filename: vamp.shp
+		Start: 254
+		Length: 8
+		Facings: 8
+		Tick: 80
+	stand:
+		Filename: vamp.shp
+		Start: 122
+		Facings: 8
+	idle1:
+		Filename: vamp.shp
+		Start: 190
+		Length: 8
+		Facings: 8
+		Tick: 80
+	run:
+		Filename: vamp.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 80
+	move:
+		Filename: vamp.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 80
+	falling:
+		Filename: vamp.shp
+		Start: 384
+		Length: 32
+		Tick: 20
+	attackgranged:
+		Filename: vamp.shp
+		Start: 66
+		Length: 7
+		Facings: 8
+		Tick: 80
+	attackgclose:
+		Filename: vamp.shp
+		Start: 417
+		Length: 7
+		Facings: 8
+		Tick: 80
+	attackair:
+		Filename: vamp.shp
+		Start: 320
+		Length: 8
+		Facings: 8
+		Tick: 80
+	die1:
+		Filename: vamp.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: vamp.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: vamp.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: vampicon.shp
+grim:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: grim.shp
+		Start: 122
+		Length: 8
+		Facings: 8
+		Tick: 80
+	stand:
+		Filename: grim.shp
+		Start: 122
+		Length: 8
+		Facings: 8
+		Tick: 80
+	run:
+		Filename: grim.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 80
+	move:
+		Filename: grim.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 80
+	attackharvest:
+		Filename: grim.shp
+		Tick: 80
+		Start: 66
+		Length: 7
+		Facings: 8
+	attacksummon:
+		Filename: grim.shp
+		Tick: 80
+		Start: 186
+		Length: 8
+		Facings: 8
+	attacksummon:
+		Filename: grim.shp
+		Tick: 80
+		Start: 186
+		Length: 8
+		Facings: 8
+	attackthrow:
+		Filename: grim.shp
+		Tick: 80
+		Start: 293
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: grim.shp
+		Start: 250
+		Length: 20
+		Tick: 80
+	icon:
+		Filename: grimicon.shp
+        
+		
+
+lichk:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: lichk.shp
+		Start: 122
+		Facings: 8
+		Offset: 0,5
+	stand:
+		Filename: lichk.shp
+		Start: 122
+		Facings: 8
+		Offset: 0,5
+	run:
+		Filename: lichk.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+		Offset: 0,5
+	move:
+		Filename: lichk.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+		Offset: 0,5
+	summon:
+		Filename: lichk.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+		Offset: 0,5
+	attack:
+		Filename: lichk.shp
+		Tick: 100
+		Start: 169
+		Length: 7
+		Facings: 8
+		Offset: 0,5
+	die1:
+		Filename: lichk.shp
+		Start: 133
+		Length: 22
+		Tick: 100
+		Offset: 0,5
+	icon:
+		Filename: lichkicon.shp
+		

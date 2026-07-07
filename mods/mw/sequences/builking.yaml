@@ -1,0 +1,533 @@
+nukenew:
+	Inherits: ^scaffold
+	idle:
+		Filename: nukenew.shp
+		Start: 0
+	damaged-idle:
+		Filename: nukenew.shp
+		Start: 1
+	dead:
+		Filename: nukenew.shp
+		Start: 2
+		Tick: 800
+	make:
+		Filename: nukenewmake.shp
+		Length: *
+		Tick: 80
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib3.tem
+			WINTER: bib3.win
+			SNOW: bib3.sno
+			DESERT: bib3.des
+			JUNGLE: bib3.jun
+			INTERIOR: bib3.tem
+		Length: *
+	icon:
+		Filename: nukenewicon.shp
+	make1:
+		Filename: nukenewmake.shp
+		Start: 0
+		ZOffset: -25
+	make2:
+		Filename: nukenewmake.shp
+		Start: 1
+		ZOffset: -25
+	make3:
+		Filename: nukenewmake.shp
+		Start: 2
+		ZOffset: -25
+	make4:
+		Filename: nukenewmake.shp
+		Start: 3
+		ZOffset: -25
+	make5:
+		Filename: nukenewmake.shp
+		Start: 4
+		ZOffset: -25
+	make6:
+		Filename: nukenewmake.shp
+		Start: 5
+		ZOffset: -25
+		
+nuk2new:
+	Inherits: ^scaffold
+	idle:
+		Filename: nuk2new.shp
+		Start: 0
+	damaged-idle:
+		Filename: nuk2new.shp
+		Start: 1
+	dead:
+		Filename: nuk2new.shp
+		Start: 2
+		Tick: 800
+	make:
+		Filename: nuk2newmake.shp
+		Length: *
+		Tick: 80
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib3.tem
+			WINTER: mwbib3.win
+			SNOW: mwbib3.sno
+			DESERT: mwbib3.des
+			JUNGLE: mwbib3.jun
+			INTERIOR: mwbib3.tem
+		Length: *
+	icon:
+		Filename: nuk2newicon.shp
+	make1:
+		Filename: nuk2newmake.shp
+		Start: 2
+		ZOffset: -25
+	make2:
+		Filename: nuk2newmake.shp
+		Start: 3
+		ZOffset: -25
+	make3:
+		Filename: nuk2newmake.shp
+		Start: 4
+		ZOffset: -25
+	make4:
+		Filename: nuk2newmake.shp
+		Start: 5
+		ZOffset: -25
+		
+nukxl:
+	Inherits: ^scaffold
+	idle:
+		Filename: nukxl.shp
+		Start: 6
+		Offset: 0,-12
+	damaged-idle:
+		Filename: nukxl.shp
+		Start: 7
+		Offset: 0,-12
+	dead:
+		Filename: nukxl.shp
+		Start: 8
+		Tick: 800
+		Offset: 0,-12
+	make:
+		Filename: nukxl.shp
+		Length: 6
+		Tick: 80
+		Offset: 0,-12
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: nukxlicon.shp
+	make1:
+		Filename: nukxl.shp
+		Start: 0
+		ZOffset: -25
+		Offset: 0,-12
+	make2:
+		Filename: nukxl.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 0,-12
+	make3:
+		Filename: nukxl.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 0,-12
+	make4:
+		Filename: nukxl.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-12
+	make5:
+		Filename: nukxl.shp
+		Start: 4
+		ZOffset: -25
+		Offset: 0,-12
+	make6:
+		Filename: nukxl.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 0,-12
+	   
+		
+windmill:
+	Inherits: ^scaffold
+	idle:
+		Filename: windmill.shp
+		Length: 20
+		Tick: 100
+		Offset: 0,-5
+	damaged-idle:
+		Filename: windmilld.shp
+		Length: 20
+		Tick: 100
+		Offset: 0,-5
+	dead:
+		Filename: windmill.shp
+		Tick: 800
+		Start: 21
+		Offset: 0,-5
+	make:
+		Filename: windmillmake.shp
+		Length: *
+		Tick: 80
+		Offset: 0,-5
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib3.tem
+			WINTER: bib3.win
+			SNOW: bib3.sno
+			DESERT: bib3.des
+			JUNGLE: bib3.jun
+			INTERIOR: bib3.tem
+		Length: *
+	icon:
+		Filename: winmillicon.shp
+	make1:
+		Filename: windmillmake.shp
+		Start: 0
+		ZOffset: -25
+		Offset: 0,-5
+	make2:
+		Filename: windmillmake.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 0,-5
+	make3:
+		Filename: windmillmake.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 0,-5
+	make4:
+		Filename: windmillmake.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-5
+	make5:
+		Filename: windmillmake.shp
+		Start: 4
+		ZOffset: -25
+		Offset: 0,-5
+	make6:
+		Filename: windmillmake.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 0,-5
+		
+barrnew:
+	Inherits: ^scaffold
+	idle:
+		Filename: barrnew.shp
+		Length: 30
+		Tick: 100
+	damaged-idle:
+		Filename: barrnew.shp
+		Start: 30
+	dead:
+		Filename: barrnew.shp
+		Start: 31
+		Tick: 800
+	make:
+		Filename: barrnewmake.shp
+		Length: *
+		Tick: 80
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib3.tem
+			WINTER: mwbib3.win
+			SNOW: mwbib3.sno
+			DESERT: mwbib3.des
+			JUNGLE: mwbib3.jun
+			INTERIOR: mwbib3.tem
+		Length: *
+	icon:
+		Filename: barracksicon.shp
+	make1:
+		Filename: barrnewmake.shp
+		Start: 5
+		ZOffset: -25
+	make2:
+		Filename: barrnewmake.shp
+		Start: 10
+		ZOffset: -25
+	make3:
+		Filename: barrnewmake.shp
+		Start: 15
+		ZOffset: -25
+	make4:
+		Filename: barrnewmake.shp
+		Start: 20
+		ZOffset: -25
+	make5:
+		Filename: barrnewmake.shp
+		Start: 25
+		ZOffset: -25
+		
+stall:
+	Inherits: ^scaffold
+	idle:
+		Filename: stall.shp
+	damaged-idle:
+		Filename: stall.shp
+		Start: 1
+	dead:
+		Filename: stall.shp
+		Start: 2
+		Tick: 800
+	make:
+		Filename: stallmake.shp
+		Length: *
+		Tick: 80
+	build-top:
+		Filename: stalldoor.shp
+		Length: 9
+		ZOffset: -1024
+	damaged-build-top:
+		Filename: stalldoor.shp
+		Start: 9
+		Length: 9
+		ZOffset: -1024
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: stallicon.shp
+	make1:
+		Filename: stallmake.shp
+		Start: 5
+		ZOffset: -25
+	make2:
+		Filename: stallmake.shp
+		Start: 10
+		ZOffset: -25
+	make3:
+		Filename: stallmake.shp
+		Start: 15
+		ZOffset: -25
+	make4:
+		Filename: stallmake.shp
+		Start: 20
+		ZOffset: -25
+	make5:
+		Filename: stallmake.shp
+		Start: 25
+		ZOffset: -25
+	make6:
+		Filename: stallmake.shp
+		Start: 28
+		ZOffset: -25
+
+gdifix:
+	Inherits: ^scaffold
+	idle:
+		Filename: gdifix.shp
+		Start: 31
+		Length: 7
+		Tick: 300
+		Offset: 0, -12
+	damaged-idle:
+		Filename: gdifix.shp
+		Start: 38
+		Length: 7
+		Tick: 300
+		Offset: 0, -12
+	dead:
+		Filename: gdifix.shp
+		Tick: 800
+		Start: 45
+		Offset: 0, -12
+	make:
+		Filename: gdifix.shp
+		Length: 32
+		Tick: 80
+		Offset: 0, -12
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib2.tem
+			WINTER: bib2.win
+			SNOW: bib2.sno
+			DESERT: bib2.des
+			JUNGLE: bib2.jun
+			INTERIOR: bib2.tem
+		Length: *
+	icon:
+		Filename: workshopicon.shp
+	make1:
+		Filename: gdifix.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 0, -12
+	make2:
+		Filename: gdifix.shp
+		Start: 10
+		ZOffset: -25
+		Offset: 0, -12
+	make3:
+		Filename: gdifix.shp
+		Start: 15
+		ZOffset: -25
+		Offset: 0, -12
+	make4:
+		Filename: gdifix.shp
+		Start: 20 
+		ZOffset: -25 
+		Offset: 0, -12  
+	make5:
+		Filename: gdifix.shp
+		Start: 25
+		ZOffset: -25
+		Offset: 0, -12
+	make6:
+		Filename: gdifix.shp
+		Start: 30
+		ZOffset: -25
+		Offset: 0, -12
+		
+obs:
+	Inherits: ^scaffold
+	idle:
+		Filename: obs.shp
+		Tick: 100
+	active:
+		Filename: obs.shp
+		Length: *
+		Tick: 100
+	damaged-active:
+		Filename: obsd.shp
+		Length: 36
+		Tick: 100
+	damaged-idle:
+		Filename: obsd.shp
+		Tick: 100
+	dead:
+		Filename: obsd.shp
+		Start: 36
+		Tick: 800
+	make:
+		Filename: obsmake.shp
+		Length: *
+		Tick: 80
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib3.tem
+			WINTER: mwbib3.win
+			SNOW: mwbib3.sno
+			DESERT: mwbib3.des
+			JUNGLE: mwbib3.jun
+			INTERIOR: mwbib3.tem
+		Length: *
+	icon:
+		Filename: obsicon.shp
+	make1:
+		Filename: obsmake.shp
+		Start: 0
+		ZOffset: -25
+	make2:
+		Filename: obsmake.shp
+		Start: 1
+		ZOffset: -25
+	make3:
+		Filename: obsmake.shp
+		Start: 2
+		ZOffset: -25
+	make4:
+		Filename: obsmake.shp
+		Start: 3
+		ZOffset: -25
+	make5:
+		Filename: obsmake.shp
+		Start: 4
+		ZOffset: -25
+	make6:
+		Filename: obsmake.shp
+		Start: 5
+		ZOffset: -25
+	make7:
+		Filename: obsmake.shp
+		Start: 6
+		ZOffset: -25
+		
+castle2:
+	Inherits: ^scaffold
+	idle:
+		Filename: castle2.shp
+		Offset: 0,-12,0
+	damaged-idle:
+		Filename: castle2.shp
+		Offset: 0,-12,0
+		Start: 1
+	dead:
+		Filename: castle2.shp
+		Offset: 0,-12,0
+		Start: 2
+		Tick: 800
+	make:
+		Filename: castle2make.shp
+		Offset: 0,-12,0
+		Length: *
+		Tick: 80
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mwbib2.tem
+			WINTER: mwbib2.win
+			SNOW: mwbib2.sno
+			DESERT: mwbib2.des
+			JUNGLE: mwbib2.jun
+			INTERIOR: mwbib2.tem
+		Length: *
+	icon:
+		Filename: castle2icon.shp
+	active:
+		Filename: castle2anim.shp
+		Offset: 0,-12,0
+		Length: *
+		Tick: 80
+	damaged-active:
+		Filename: castle2animdamaged.shp
+		Offset: 0,-12,0
+		Length: *
+		Tick: 80
+	make1:
+		Filename: castle2make.shp
+		Offset: 0,-12,0
+		Start: 0
+		ZOffset: -25
+	make2:
+		Filename: castle2make.shp
+		Offset: 0,-12,0
+		Start: 1
+		ZOffset: -25
+	make3:
+		Filename: castle2make.shp
+		Offset: 0,-12,0
+		Start: 2
+		ZOffset: -25
+	make4:
+		Filename: castle2make.shp
+		Offset: 0,-12,0
+		Start: 3
+		ZOffset: -25
+	make5:
+		Filename: castle2make.shp
+		Offset: 0,-12,0
+		Start: 4
+		ZOffset: -25
+	make6:
+		Filename: castle2make.shp
+		Offset: 0,-12,0
+		Start: 5
+		ZOffset: -25
+

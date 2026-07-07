@@ -1,0 +1,119 @@
+eharvnewxl:
+	dock:
+		Filename: eharvnewxl.shp
+		Start: 238
+		Length: 10
+		Tick: 80
+	dock-loop:
+		Filename: eharvnewxl.shp
+		Start: 248
+		Length: 1
+		Tick: 80
+	move:
+		Filename: eharvnewxl.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 80
+	stand:
+		Filename: eharvnewxl.shp
+		Start: 149
+		Facings: 8
+		Tick: 80
+	idle:
+		Filename: eharvnewxl.shp
+		Start: 149
+		Facings: 8
+		Tick: 80
+	empty-move:
+		Filename: eharvnewxl.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 80
+	empty-idle:
+		Filename: eharvnewxl.shp
+		Start: 149
+		Facings: 8
+		Tick: 80
+	empty-harvest:
+		Filename: eharvnewxl.shp
+		Start: 66
+		Facings: 8
+		Length: 10
+		Tick: 80
+	half-move:
+		Filename: eharvnewxl.shp
+		Start: 173
+		Length: 8
+		Facings: 8
+		Tick: 80
+	half-idle:
+		Filename: eharvnewxl.shp
+		Frames: 173, 184, 191, 199, 207, 215, 223, 231
+		Facings: 8
+		Tick: 80
+	half-harvest:
+		Filename: eharvnewxl.shp
+		Start: 249
+		Facings: 8
+		Length: 10
+		Tick: 80
+	full-move:
+		Filename: eharvnewxl.shp
+		Start: 173
+		Length: 8
+		Facings: 8
+		Tick: 80
+	full-idle:
+		Filename: eharvnewxl.shp
+		Frames: 173, 184, 191, 199, 207, 215, 223, 231
+		Facings: 8
+		Tick: 80
+	full-harvest:
+		Filename: eharvnewxl.shp
+		Start: 249
+		Facings: 8
+		Length: 10
+		Tick: 80  
+	die1:
+		Filename: eharvnewxl.shp
+		Start: 157
+		Length: 15
+		Tick: 80
+	icon:
+		Filename: nharvicon.shp
+medimcv2:
+	idle:
+		Filename: medimcv2.shp
+		Start: 64
+		Facings: 32
+	stand:
+		Filename: medimcv2.shp
+		Start: 64
+		Facings: 32
+	run:
+		Filename: medimcv2.shp
+		Tick: 100
+		Facings: 8
+		Length: 8
+	icon:
+		Filename: mcvnewicon.shp
+		
+planewagenhusk:
+	idle:
+		Filename: planewagenhusk.shp
+		Start: 64
+		Facings: 32
+	stand:
+		Filename: planewagenhusk.shp
+		Start: 64
+		Facings: 32
+
+mcvnew2.destroyed:
+	idle:
+		Filename: mcvnewhusk.shp
+		Facings: 32
+		UseClassicFacingFudge: True
+		ZOffset: -512
+		

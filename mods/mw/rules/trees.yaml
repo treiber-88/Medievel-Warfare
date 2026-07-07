@@ -1,0 +1,785 @@
+SPLIT2:
+	Inherits: ^TibTree
+	SeedsResource:
+		ResourceType: Iron
+		Interval: 55
+	WithIdleAnimation:
+	Tooltip:
+		Name: Iron Mine
+	RenderSprites:
+		Image: ironmine
+		PlayerPalette: raplayer
+		Palette: ra
+	DockManager:
+		ExternalDocks: true
+		#DeadlockDetectionEnabled: false
+	Dock@up: 
+		DockOffset: 0,-2
+		WOffset: 383,170,0
+		DockAngle: 32
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@right: 
+		DockOffset: 2,0
+		WOffset: 425,0,0
+		DockAngle: 223
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@down: 
+		DockOffset: 0,2
+		WOffset: 340,-170,0
+		DockAngle: 159
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftdown: 
+		DockOffset: -2,2
+		WOffset: -425,-510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftup: 
+		DockOffset: -2,-2
+		WOffset: -425,510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+
+
+SPLIT3:
+	Inherits: ^TibTree
+	RenderSprites:
+		Image: split2
+	WithIdleAnimation:
+	RenderSprites:
+		Image: coppermine
+		PlayerPalette: raplayer
+		Palette: ra
+	Tooltip:
+		Name: Scarecrow (Crops)
+	SeedsResource:
+		ResourceType: Crops
+		Interval: 35
+		RequiresCondition: !SpawnCorruption
+	WithIdleAnimation:
+		Interval: 200
+	DockManager:
+		ExternalDocks: true
+		#DeadlockDetectionEnabled: false
+	Dock@up: 
+		DockOffset: 0,-2
+		WOffset: 383,170,0
+		DockAngle: 32
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@right: 
+		DockOffset: 2,0
+		WOffset: 425,0,0
+		DockAngle: 223
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@down: 
+		DockOffset: 0,2
+		WOffset: 340,-170,0
+		DockAngle: 159
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftdown: 
+		DockOffset: -2,2
+		WOffset: -425,-510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftup: 
+		DockOffset: -2,-2
+		WOffset: -425,510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	ExternalCondition@SpawnCorruption:
+		Condition: SpawnCorruption
+	SeedsResource@SpawnCorruption:
+		RequiresCondition: SpawnCorruption
+		ResourceType: Corruption
+		Interval: 45
+	WithColoredOverlay@SpawnCorruption:
+		Palette: disabled
+		RequiresCondition: SpawnCorruption
+
+SPLITBLUE:
+	Inherits: ^TibTree
+	RenderSprites:
+		Image: split3
+	SeedsResource:
+		ResourceType: Gold
+		Interval: 110
+	WithIdleAnimation:
+	RadarColorFromTerrain:
+		Terrain: BlueTiberium
+	Tooltip:
+		Name: Gold Mine
+	RenderSprites:
+		Image: goldmine
+		PlayerPalette: raplayer
+		Palette: ra
+	DockManager:
+		ExternalDocks: true
+		#DeadlockDetectionEnabled: false
+	Dock@up: 
+		DockOffset: 0,-2
+		WOffset: 383,170,0
+		DockAngle: 32
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@right: 
+		DockOffset: 2,0
+		WOffset: 425,0,0
+		DockAngle: 223
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@down: 
+		DockOffset: 0,2
+		WOffset: 340,-170,0
+		DockAngle: 159
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftdown: 
+		DockOffset: -2,2
+		WOffset: -425,-510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftup: 
+		DockOffset: -2,-2
+		WOffset: -425,510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+		
+SPLIT4:
+	Inherits: SPLIT3
+	Tooltip:
+		Name: Scarecrow (Grain)
+	SeedsResource:
+		ResourceType: Grains
+		Interval: 35
+		RequiresCondition: !SpawnCorruption
+	DockManager:
+		ExternalDocks: true
+		#DeadlockDetectionEnabled: false
+	Dock@up: 
+		DockOffset: 0,-2
+		WOffset: 383,170,0
+		DockAngle: 32
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@right: 
+		DockOffset: 2,0
+		WOffset: 425,0,0
+		DockAngle: 223
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@down: 
+		DockOffset: 0,2
+		WOffset: 340,-170,0
+		DockAngle: 159
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftdown: 
+		DockOffset: -2,2
+		WOffset: -425,-510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftup: 
+		DockOffset: -2,-2
+		WOffset: -425,510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	ExternalCondition@SpawnCorruption:
+		Condition: SpawnCorruption
+	SeedsResource@SpawnCorruption:
+		RequiresCondition: SpawnCorruption
+		ResourceType: Corruption
+		Interval: 45
+	WithColoredOverlay@SpawnCorruption:
+		Palette: disabled
+		RequiresCondition: SpawnCorruption
+		
+SPLIT4B:
+	Inherits: SPLIT3
+	Tooltip:
+		Name: Scarecrow (Corn)
+	SeedsResource:
+		ResourceType: Corn
+		Interval: 35
+		RequiresCondition: !SpawnCorruption
+	DockManager:
+		ExternalDocks: true
+		#DeadlockDetectionEnabled: false
+	Dock@up: 
+		DockOffset: 0,-2
+		WOffset: 383,170,0
+		DockAngle: 32
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@right: 
+		DockOffset: 2,0
+		WOffset: 425,0,0
+		DockAngle: 223
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@down: 
+		DockOffset: 0,2
+		WOffset: 340,-170,0
+		DockAngle: 159
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftdown: 
+		DockOffset: -2,2
+		WOffset: -425,-510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftup: 
+		DockOffset: -2,-2
+		WOffset: -425,510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	ExternalCondition@SpawnCorruption:
+		Condition: SpawnCorruption
+	SeedsResource@SpawnCorruption:
+		RequiresCondition: SpawnCorruption
+		ResourceType: Corruption
+		Interval: 45
+	WithColoredOverlay@SpawnCorruption:
+		Palette: disabled
+		RequiresCondition: SpawnCorruption
+		
+SPLIT5:
+	Inherits: SPLIT3
+	HitShape:
+	WithFreeSpawnableActor@Lumberer:
+		TrainingActors:
+		SpawnActor: mwlumberer
+		UseConverting: false
+		Offset: 0,512, 0
+		MoveOffset: 0,1
+		FindRadius: 100
+		Lasso: 15c0
+		ForceLasso: 20c0
+		Sticky: true
+	WithRangeCircle:
+		Type: HunterLodge
+		UsePlayerColor: true
+		Range: 15c0
+	LodgeActor:
+	RenderSprites:
+		Image: mwlumbershack
+		PlayerPalette: 
+		Palette: mwcivilian
+	Tooltip:
+		Name: Lumber Shack
+	-SeedsResource:
+	-WithIdleAnimation:
+	ExternalCondition@BuildingLoot:
+		Condition: BuildingLoot
+	Targetable:
+		TargetTypes: LumberShack
+	SeedsResource:
+		RequiresCondition: BuildingLoot
+		ResourceType: Lumber
+		Interval: 50
+		MaxRange: 4
+	DockManager:
+		ExternalDocks: true
+		#DeadlockDetectionEnabled: false
+	Dock@up: 
+		DockOffset: 0,-2
+		WOffset: 383,170,0
+		DockAngle: 32
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@right: 
+		DockOffset: 2,0
+		WOffset: 425,0,0
+		DockAngle: 223
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@down: 
+		DockOffset: 0,2
+		WOffset: 340,-170,0
+		DockAngle: 159
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftdown: 
+		DockOffset: -2,2
+		WOffset: -425,-510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftup: 
+		DockOffset: -2,-2
+		WOffset: -425,510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+		
+SPLIT7:
+	Inherits: SPLIT3
+	RenderSprites:
+		Image: deerstand
+		PlayerPalette: 
+		Palette: ra
+	Tooltip:
+		Name: Deerstand
+	-WithIdleAnimation:
+	WithSpriteBody:
+		Sequence: empty
+	WithIdleOverlay@corrupted:
+		Sequence: idle
+		RequiresCondition: !SpawnCorruption
+	WithIdleOverlay@normal:
+		Sequence: corputed1
+		RequiresCondition: SpawnCorruption
+	ExternalCondition@Corruption:
+		Condition: SpawnCorruption
+	CritterSpawner:
+		RequiresCondition: !SpawnCorruption
+		CheckReachability: false
+		Actors: deer01, deer02, deer03, deer03a
+		AliveMax: 5
+		TicksMin: 1000
+		TicksMax: 2000
+		RadiusMin: 5
+		RadiusMax: 8
+	SeedsResource:
+		RequiresCondition: SpawnCorruption == 1
+		ResourceType: Corruption
+		Interval: 110
+	SeedsResource@2:
+		RequiresCondition: SpawnCorruption == 2
+		ResourceType: Corruption
+		Interval: 90
+	SeedsResource@3:
+		RequiresCondition: SpawnCorruption == 3
+		ResourceType: Corruption
+		Interval: 75
+	SeedsResource@4:
+		RequiresCondition: SpawnCorruption >= 4
+		ResourceType: Corruption
+		Interval: 55
+	Targetable:
+		TargetTypes: Trees, Corrupt
+	DockManager:
+		ExternalDocks: true
+		RequiresCondition: SpawnCorruption
+		#DeadlockDetectionEnabled: false
+	Dock@up: 
+		DockOffset: 0,-2
+		WOffset: 383,170,0
+		DockAngle: 32
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@right: 
+		DockOffset: 2,0
+		WOffset: 425,0,0
+		DockAngle: 223
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@down: 
+		DockOffset: 0,2
+		WOffset: 340,-170,0
+		DockAngle: 159
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftdown: 
+		DockOffset: -2,2
+		WOffset: -425,-510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftup: 
+		DockOffset: -2,-2
+		WOffset: -425,510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	ExternalCondition@SpawnCorruption:
+		Condition: SpawnCorruption
+		
+SPLIT8:
+	Inherits: SPLIT7
+	RenderSprites:
+		Image: deerstand
+		PlayerPalette: 
+		Palette: ra
+	Tooltip:
+		Name: Deerstand
+	WithSpriteBody:
+		Sequence: empty
+	WithIdleOverlay@corrupted:
+		Sequence: idle2
+		RequiresCondition: !SpawnCorruption
+	WithIdleOverlay@normal:
+		Sequence: corputed2
+		RequiresCondition: SpawnCorruption
+	ExternalCondition@Corruption:
+		Condition: SpawnCorruption
+		SourceCap: 1
+	CritterSpawner:
+		RequiresCondition: !SpawnCorruption
+		CheckReachability: false
+		Actors: deer01, deer02, deer03, deer03a
+		AliveMax: 10
+		TicksMin: 500
+		TicksMax: 1500
+		RadiusMin: 5
+		RadiusMax: 10
+	SeedsResource:
+		RequiresCondition: SpawnCorruption == 1
+		ResourceType: Corruption
+		Interval: 90
+	SeedsResource@2:
+		RequiresCondition: SpawnCorruption == 2
+		ResourceType: Corruption
+		Interval: 75
+	SeedsResource@3:
+		RequiresCondition: SpawnCorruption == 3
+		ResourceType: Corruption
+		Interval: 55
+	SeedsResource@4:
+		RequiresCondition: SpawnCorruption >= 4
+		ResourceType: Corruption
+		Interval: 35
+	Targetable:
+		TargetTypes: Trees, Corrupt
+	DockManager:
+		ExternalDocks: true
+		RequiresCondition: SpawnCorruption
+		#DeadlockDetectionEnabled: false
+	Dock@up: 
+		DockOffset: 0,-2
+		WOffset: 383,170,0
+		DockAngle: 32
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@right: 
+		DockOffset: 2,0
+		WOffset: 425,0,0
+		DockAngle: 223
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@down: 
+		DockOffset: 0,2
+		WOffset: 340,-170,0
+		DockAngle: 159
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftdown: 
+		DockOffset: -2,2
+		WOffset: -425,-510,0
+		DockAngle: 96
+		IsDragRequired: false
+		FaceTowardsCenter: true
+	Dock@leftup: 
+		DockOffset: -2,-2
+		WOffset: -425,510,0
+		DockAngle: 96
+		FaceTowardsCenter: true
+		IsDragRequired: false
+
+
+ROCK1:
+	Inherits: ^Rock
+	Building:
+		Footprint: __ xx
+
+ROCK2:
+	Inherits: ^Rock
+	Building:
+		Footprint: xx_
+		Dimensions: 3,1
+
+ROCK3:
+	Inherits: ^Rock
+
+ROCK4:
+	Inherits: ^Rock
+	Building:
+		Footprint: x
+		Dimensions: 1,1
+
+ROCK5:
+	Inherits: ^Rock
+	Building:
+		Footprint: x_
+		Dimensions: 2,1
+
+ROCK6:
+	Inherits: ^Rock
+	Building:
+		Footprint: ___ xxx
+		Dimensions: 3,2
+
+ROCK7:
+	Inherits: ^Rock
+	Building:
+		Footprint: xxxx
+		Dimensions: 4,1
+
+T01:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN4
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+T02:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN4
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+		
+
+
+T03:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN4
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+
+T04:
+	Inherits: ^Tree
+
+
+T05:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN4
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+T06:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN4
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+		
+T06A:
+	Inherits: ^Tree
+T06B:
+	Inherits: ^Tree
+
+T07:
+	Inherits: ^Tree
+
+T08:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN1
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+
+T09:
+	Inherits: ^Tree
+
+
+T10:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN1
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+		
+T11:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN1
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+T12:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN1
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+T13:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN1
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+
+T14:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN1
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+T15:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN1
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+
+T16:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN2
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+T17:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN2
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+T17A:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN2
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+T18:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN2
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+T18A:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN4
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+T18B:
+	Inherits: ^Tree
+T18C:
+	Inherits: ^Tree
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN3A
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+
+
+TC01:
+	Inherits: ^Tree
+	Building:
+		Footprint: ___ xx_
+		Dimensions: 3,2
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN3
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+TC02:
+	Inherits: ^Tree
+	Building:
+		Footprint: _x_ xx_
+		Dimensions: 3,2
+	HuntableDeer@LootableTree:
+		Actor: ChoppedtreeN3
+		OwnerType: Killer
+		SkipMakeAnimations: False
+		HuntTypes: TreeToChop
+	Targetable@Choppable:
+		TargetTypes: ChoppableTree
+
+TC03:
+	Inherits: ^Tree
+	Building:
+		Footprint: _x_ xx_
+		Dimensions: 3,2
+	FireWarheadsOnDeath@Tib:
+		Weapon: LeaveWoodXL
+		EmptyWeapon: LeaveWoodXL
+
+TC04:
+	Inherits: ^Tree
+	Building:
+		Footprint: ___xx xxxxx __xx_
+		Dimensions: 5,3
+	FireWarheadsOnDeath@Tib:
+		Weapon: LeaveWoodXL
+		EmptyWeapon: LeaveWoodXL
+
+TC05:
+	Inherits: ^Tree
+	Building:
+		Footprint: __x_ xxx_ __x_
+		Dimensions: 4,3
+	FireWarheadsOnDeath@Tib:
+		Weapon: LeaveWoodXL
+		EmptyWeapon: LeaveWoodXL

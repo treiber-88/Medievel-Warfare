@@ -1,0 +1,306 @@
+sulm1:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulm1.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: sulm1.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: sulm1.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: sulm1.shp
+		Tick: 800
+		Start: 190
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: sulm1.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulm1.shp
+		Start: 163
+		Length: 14
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulm1.shp
+		Start: 179
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: sulm1icon.shp
+		
+sulm1skelet:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulm1skelet.shp
+		Start: 122
+		Facings: 8
+	idle:
+		Filename: sulm1skelet.shp
+		Start: 122
+		Facings: 8
+	move:
+		Filename: sulm1skelet.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	make:
+		Filename: sulm1skelet.shp
+		Start: 190
+		Length: 12
+		Tick: 100
+	shoot:
+		Filename: sulm1skelet.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: sulm1skelet.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	# large hit
+	die2:
+		Filename: sulm1skelet.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulm1skelet.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulm1skelet.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+		
+sulm2:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulm2.shp
+		Start: 219
+		Facings: 8
+		Length: 8
+		Tick: 100
+	run:
+		Filename: sulm2.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: sulm2.shp
+		Tick: 100
+		Start: 64
+		Length: 8
+		Facings: 8
+	die1:
+		Filename: sulm2.shp
+		Start: 155
+		Length: 40
+		Tick: 60
+	idle:
+		Filename: sulm2.shp
+		Start: 219
+		Facings: 8
+		Length: 8
+		Tick: 100
+	# large hit
+	die2:
+		Filename: sulm2.shp
+		Start: 155
+		Length: 40
+		Tick: 60
+	# poision
+	die3:
+		Filename: sulm2.shp
+		Start: 155
+		Length: 40
+		Tick: 60
+	# ballista
+	die4:
+		Filename: sulm2.shp
+		Start: 155
+		Length: 40
+		Tick: 60
+	die-crushed:
+		Filename: sulm2.shp
+		Start: 155
+		Length: 40
+		Tick: 60
+	die5:
+		Filename: sulm2.shp
+		Start: 155
+		Length: 40
+		Tick: 60
+	icon:
+		Filename: sulm2icon.shp
+		
+sulm3:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: sulm3.shp
+		Start: 257
+		Facings: 32
+	run:
+		Filename: sulm3.shp
+		Start: 289
+		Facings: 32
+	attack:
+		Filename: sulm3.shp
+		Tick: 80
+		Start: 32
+		Length: 7
+		Facings: 32
+	icon:
+		Filename: sulm3icon.shp
+		
+sulm4:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulm4.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: sulm4.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: sulm4.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: sulm4.shp
+		Tick: 80
+		Start: 190
+		Length: 21
+	idle2:
+		Filename: sulm4.shp
+		Tick: 80
+		Start: 211
+		Length: 21
+	die1:
+		Filename: sulm4.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulm4.shp
+		Start: 163
+		Length: 14
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulm4.shp
+		Start: 179
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: sulm4icon.shp
+		
+sulm3.husk:
+	idle:
+		Filename: sulm3.shp
+		Start: 0
+		Facings: 32
+
+sulm3.manhusk:
+	idle:
+		Filename: sulm3.shp
+		Start: 322
+		Facings: 32
+		
+sulm3grenade: 
+	idle:
+		Filename: sulm3.shp
+		Start: 353
+		Length: 18

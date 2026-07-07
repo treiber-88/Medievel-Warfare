@@ -1,0 +1,421 @@
+e2new:
+
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: e2new.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: e2new.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: e2new.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: e2new.shp
+		Tick: 100
+		Start: 195
+		Length: 12
+	idle2:
+		Filename: e2new.shp
+		Tick: 100
+		Start: 206
+		Length: 16
+	die1:
+		Filename: e2new.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: e2new.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: e2new.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne3icon.shp
+		Offset: 0,0,0
+		
+
+
+
+e3new:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: e3new.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: e3new.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: e3news.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: e3new.shp
+		Tick: 100
+		Start: 190
+		Length: 22
+	idle2:
+		Filename: e3new.shp
+		Tick: 100
+		Start: 210
+		Length: 17
+	die1:
+		Filename: e3new.shp
+		Start: 132
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: e3new.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: e3new.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icona.shp
+        
+e4newv2:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: e4newv2.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: e4newv2.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: e4newv2.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: e4newv2.shp
+		Tick: 100
+		Start: 190
+		Length: 35
+	idle2:
+		Filename: e4newv2.shp
+		Tick: 100
+		Start: 224
+		Length: 21
+	die1:
+		Filename: e4newv2.shp
+		Start: 132
+		Length: 15
+		Tick: 80
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: e4newv2.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: e4newv2.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne2icon.shp
+newcomm:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: newcomm.shp
+		Start: 122
+		Facings: 8
+	move:
+		Filename: newcomm.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: newcomm.shp
+		Tick: 40
+		Start: 66
+		Length: 56
+	idle:
+		Filename: newcomm.shp
+		Start: 122
+		Facings: 8
+	die1:
+		Filename: newcomm.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: newcomm.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: newcomm.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: juggicon.shp
+		Offset: 0,0,0
+	empty:
+		Filename: sulm4.shp
+		Tick: 1000
+		Start: 0
+
+rmbonew:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: rmbonew.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: rmbonew.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: rmbonew.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: rmbonew.shp
+		Tick: 100
+		Start: 190
+		Length: 13
+	idle2:
+		Filename: rmbonew.shp
+		Tick: 100
+		Start: 203
+		Length: 13
+	die1:
+		Filename: rmbonew.shp
+		Start: 132
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: rmbonew.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: rmbonew.shp
+		Start: 179
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: nemboicon.shp
+	muzzle:
+		Filename: rmbonew.shp
+		Start: 242
+		Offset: 0,6
+		Facings: 8
+		Length: 7
+		Tick: 100
+		ZOffset: 512
+		
+
+        
+koenig:
+	make:
+		Filename: koenig.shp
+		Start: 176
+		Length: 13
+		Tick: 80
+	stand-dead:
+		Filename: koenig.shp
+		Start: 172
+	idle:
+		Filename: koenig.shp
+		Start: 122
+		Facings: 8
+	stand:
+		Filename: koenig.shp
+		Start: 122
+		Facings: 8
+	move:
+		Filename: koenig.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: koenig.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: koenig.shp
+		Tick: 100
+		Start: 190
+		Length: 22
+	idle2:
+		Filename: koenig.shp
+		Tick: 100
+		Start: 210
+		Length: 17
+	die1:
+		Filename: koenig.shp
+		Start: 132
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: koenig.shp
+		Start: 132
+		Length: 16
+		Tick: 80
+	# poision
+	die3:
+		Filename: koenig.shp
+		Start: 132
+		Length: 16
+		Tick: 80
+	# ballista
+	die4:
+		Filename: koenig.shp
+		Start: 132
+		Length: 16
+		Tick: 80
+	die-crushed:
+		Filename: koenig.shp
+		Start: 132
+		Length: 16
+		Tick: 80
+	icon:
+		Filename: koenigicon.shp
+ 

@@ -1,0 +1,210 @@
+cofspawn1:
+	idle:
+		Filename: cofspawn1.shp
+		Start: 20
+	make:
+		Filename: cofspawn1.shp
+		Length: *
+		Tick: 80
+		
+cofspawn2:
+	idle:
+		Filename: cofspawn2.shp
+		Start: 20
+	make:
+		Filename: cofspawn2.shp
+		Length: *
+		Tick: 80		
+cofspawn3:
+	idle:
+		Filename: cofspawn3.shp
+		Start: 20
+	make:
+		Filename: cofspawn3.shp
+		Length: *
+		Tick: 80
+		
+cofspawn4:
+	idle:
+		Filename: cofspawn4.shp
+		Start: 20
+	make:
+		Filename: cofspawn4.shp
+		Length: *
+		Tick: 80
+		
+coffin:
+	empty:
+		Filename: coffin1.shp
+		Start: 0
+	idle:
+		Filename: coffin1.shp
+		Start: 0
+	idlea:
+		Filename: coffin1.shp
+		Start: 22
+	makea:
+		Filename: coffin1.shp
+		Length: 22
+		Tick: 200
+	deada:
+		Filename: coffin1.shp
+		Start: 23
+	idleb:
+		Filename: coffin2.shp
+		Start: 22
+	makeb:
+		Filename: coffin2.shp
+		Length: 22
+		Tick: 200
+	deadb:
+		Filename: coffin2.shp
+		Start: 23
+	idlec:
+		Filename: coffin3.shp
+		Start: 22
+	makec:
+		Filename: coffin3.shp
+		Length: 22
+		Tick: 200
+	deadc:
+		Filename: coffin3.shp
+		Start: 23
+
+		
+gstone1: 
+	empty:
+		Filename: gstone1.shp
+		Start: 0
+	idle:
+		Filename: gstone1.shp
+		Start: 0 
+	idlea:
+		Filename: gstone1.shp
+		Start: 10
+	makea:
+		Filename: gstone1.shp
+		Length: 10
+		Tick: 80
+	idleb:
+		Filename: gstone2.shp
+		Start: 10
+	makeb:
+		Filename: gstone2.shp
+		Length: 10
+		Tick: 80
+	idlec:
+		Filename: gstone3.shp
+		Start: 10
+	makec:
+		Filename: gstone3.shp
+		Length: 10
+		Tick: 80
+	dead:
+		Filename: coffin1.shp
+		Start: 11
+
+gstone2: 
+	empty:
+		Filename: gstone4.shp
+		Start: 0
+	idle:
+		Filename: gstone4.shp
+		Start: 0
+	idlea:
+		Filename: gstone4.shp
+		Start: 10
+	makea:
+		Filename: gstone4.shp
+		Length: 10
+		Tick: 80
+	idleb:
+		Filename: gstone5.shp
+		Start: 10
+	makeb:
+		Filename: gstone5.shp
+		Length: 10
+		Tick: 80
+	idlec:
+		Filename: gstone6.shp
+		Start: 10
+	makec:
+		Filename: gstone6.shp
+		Length: 10
+		Tick: 80
+	dead:
+		Filename: gstone4.shp
+		Start: 11		
+	
+gstone3: 
+	empty:
+		Filename: gstone7.shp
+		Start: 0
+	idle:
+		Filename: gstone7.shp
+		Start: 0
+	idlea:
+		Filename: gstone7.shp
+		Start: 10
+	makea:
+		Filename: gstone7.shp
+		Length: 10
+		Tick: 80
+	idleb:
+		Filename: gstone8.shp
+		Start: 10
+	makeb:
+		Filename: gstone8.shp
+		Length: 10
+		Tick: 80
+	idlec:
+		Filename: gstone9.shp
+		Start: 10
+	makec:
+		Filename: gstone9.shp
+		Length: 10
+		Tick: 80
+	dead:
+		Filename: gstone7.shp
+		Start: 11   
+	
+gstonexl1: 
+	idle:
+		Filename: coffin1.shp
+		Start: 10
+	make:
+		Filename: coffin1.shp
+		Length: 10
+		Tick: 80
+	dead:
+		Filename: coffin1.shp
+		Start: 11		
+gstonexl2: 
+	idle:
+		Filename: coffin1.shp
+		Start: 10
+	make:
+		Filename: coffin1.shp
+		Length: 10
+		Tick: 80
+	dead:
+		Filename: coffin1.shp
+		Start: 11
+gravespawner:
+	idle:
+		Filename: gravespawner.shp
+		Length: *
+		
+
+gravespawnera:
+	idle:
+		Filename: gravespawnera.shp
+		Length: *
+		
+
+gravespawnerb:
+	idle:
+		Filename: gravespawnerb.shp
+		Length: *
+
+

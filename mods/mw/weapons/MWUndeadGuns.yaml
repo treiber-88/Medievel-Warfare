@@ -1,0 +1,1182 @@
+SkeletonPike:
+	ReloadDelay: 50
+	Range: 2c800
+	Report: Sword02.aud, Sword03.aud, Sword04.aud, Sword06.aud, Sword07.aud
+	ValidTargets: Ground, Trees
+	InvalidTargets: Air
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@1Dam: SpreadDamage
+		Spread: 15
+		Damage: 3000
+		ValidTargets: Ground, Trees
+		InvalidTargets: Air
+		Versus:
+			Leather: 20
+			Light: 20
+			Heavy: 30
+			Concrete: 85
+			HeavyBuilding: 100
+			Knight: 30
+			LightCavalry: 135
+			MediumCavalry: 125
+			HeavyCavalry: 120
+			Spectral: 10
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+
+SkeletonBroadSword:
+	ReloadDelay: 35
+	Range: 1c800
+	Report: Sword02.aud, Sword03.aud, Sword04.aud, Sword06.aud, Sword07.aud
+	ValidTargets: Ground, Trees
+	InvalidTargets: Air
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@1Dam: SpreadDamage
+		Spread: 25
+		Damage: 1150
+		ValidTargets: Ground, Trees
+		InvalidTargets: Air
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			HeavyBuilding: 10
+			Concrete: 25
+			Knight: 30
+			LightCavalry: 25
+			MediumCavalry: 10
+			HeavyCavalry: 10
+			Spectral: 10
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+		
+SkeletonClub:
+	ReloadDelay: 35
+	Range: 1c800
+	Report: Sword02.aud, Sword03.aud, Sword04.aud, Sword06.aud, Sword07.aud
+	ValidTargets: Ground, Trees
+	InvalidTargets: Air
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@1Dam: SpreadDamage
+		Spread: 25
+		Damage: 1400
+		ValidTargets: Ground, Trees
+		InvalidTargets: Air
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			HeavyBuilding: 10
+			Concrete: 25
+			Knight: 30
+			LightCavalry: 25
+			MediumCavalry: 10
+			HeavyCavalry: 10
+			Spectral: 10
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+		
+SkeletonGiant:
+	ReloadDelay: 55
+	Range: 1c800
+	Report: battering01.aud
+	ValidTargets: Ground, Trees
+	InvalidTargets: Air
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@1Dam: SpreadDamage
+		Delay: 5
+		Spread: 256
+		Damage: 8000
+		ValidTargets: Ground, Trees
+		InvalidTargets: Air
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			HeavyBuilding: 100
+			Concrete: 100
+			Knight: 100
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			Spectral: 55
+		DamageTypes: Prone50Percent, TriggerProne, RippedApartDeath, SpawnSoul
+		
+SkeletonAxe:
+	ReloadDelay: 45
+	Range: 1c800
+	Report: Sword02.aud, Sword03.aud, Sword04.aud, Sword06.aud, Sword07.aud
+	ValidTargets: Ground, Trees
+	InvalidTargets: Air
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@1Dam: SpreadDamage
+		Spread: 25
+		Damage: 3000
+		ValidTargets: Ground, Trees
+		InvalidTargets: Air
+		Versus:
+			Leather: 100
+			Light: 90
+			Heavy: 75
+			HeavyBuilding: 50
+			Concrete: 40
+			Knight: 50
+			LightCavalry: 60
+			MediumCavalry: 50
+			HeavyCavalry: 35
+			Spectral: 25
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+	
+SkeletonBowNArrow:
+	ReloadDelay: 45
+	Range: 5c0
+	MinRange: 0c512
+	Report: arrow01.aud, arrow02.aud, arrow02.aud
+	InvalidTargets: Wall, Air
+	ValidTargets: Ground
+	Projectile: Missile
+		HorizontalRateOfTurn: 60
+		RangeLimit: 8c204
+		Arm: 0
+		Speed: 200
+		LaunchAngle: 46
+		Palette: ra
+	Warhead@1Dam: SpreadDamage
+		Spread: 25
+		InvalidTargets: Wall, Air
+		ValidTargets: Ground
+		Damage: 1700
+		Versus:
+			Leather: 100
+			Light: 75
+			Heavy: 55
+			Concrete: 15
+			Knight: 15
+			LightCavalry: 80
+			MediumCavalry: 35
+			HeavyCavalry: 15
+			HeavyBuilding: 45
+			Spectral: 10
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+
+SkeletonBowNArrowDUMMY:
+	ReloadDelay: 45
+	Range: 5c0
+	MinRange: 0c512
+	InvalidTargets: Wall, Air
+	ValidTargets: Ground
+	Projectile: Bullet
+		RangeLimit: 9c204
+		LaunchAngle: 130
+		Speed: 250
+		Inaccuracy: 0c0
+		ContrailLength: 20
+		ContrailWidth: 10
+		ContrailDelay: 0
+		ContrailUsePlayerColor : true
+		Image: e4arrow
+		Palette: ra
+	Warhead@1Dam: SpreadDamage
+		Spread: 25
+		InvalidTargets: Wall, Air
+		ValidTargets: Ground
+		Damage: 0
+		Versus:
+			Leather: 0
+			Light: 0
+			Heavy: 0
+			Concrete: 0
+			Knight: 0
+			LightCavalry: 0
+			MediumCavalry: 0
+			HeavyCavalry: 0
+			HeavyBuilding: 0
+			Spectral: 0
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+		
+SkeletonBowNArrowAir:
+	ReloadDelay: 45
+	Range: 8c512
+	MinRange: 0c0
+	Report: arrow01.aud, arrow02.aud, arrow02.aud
+	InvalidTargets: Wall, Ground
+	ValidTargets: Air
+	Projectile: Missile
+		HorizontalRateOfTurn: 60
+		RangeLimit: 12c204
+		Arm: 0
+		Speed: 350
+		LaunchAngle: 46
+		Inaccuracy: 0c0
+		ContrailLength: 20
+		ContrailWidth: 10
+		ContrailDelay: 0
+		ContrailUsePlayerColor : true
+		Image: e4arrow
+		Palette: ra
+	Warhead@1Dam: SpreadDamage
+		Spread: 141
+		InvalidTargets: Wall, Ground
+		ValidTargets: Air
+		Damage: 1900
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 90
+			Concrete: 15
+			Knight: 15
+			LightCavalry: 80
+			MediumCavalry: 55
+			HeavyCavalry: 35
+			HeavyBuilding: 45
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+		
+SkeletonRock:
+	ReloadDelay: 80
+	Range: 12c0
+	MinRange: 0c512
+	Report: throw01.aud
+	InvalidTargets: Wall, Air
+	TargetActorCenter: true
+	ValidTargets: Ground
+	Projectile: Bullet
+		RangeLimit: 9c204
+		LaunchAngle: 180
+		Speed: 150
+		Inaccuracy: 0c0
+		Image: giantrock
+		Palette: ra
+	Warhead@1Dam: SpreadDamage
+		Spread: 512
+		Damage: 10000
+		ValidTargets: Ground
+		InvalidTargets: Air
+		Versus:
+			None: 100
+			Leather: 100
+			Light: 80
+			Heavy: 80
+			Concrete: 80
+			Knight: 65
+			LightCavalry: 120
+			MediumCavalry: 90
+			HeavyCavalry: 85
+			HeavyBuilding: 100
+			Spectral: 45
+		DamageTypes: Prone50Percent, TriggerProne, BallistaDeath, SpawnSoul
+	Warhead@2Eff: CreateEffect
+		ImpactSounds: dirtexplosion.aud
+		ExplosionPalette : ra
+		Explosions: rockimpact 
+	Warhead@2Smu: LeaveSmudge
+		SmudgeType: Crater
+		InvalidTargets: Vehicle, Structure, Wall, Husk, Trees, Creep
+
+ObeliskGraveCleaner:
+	ReloadDelay: 80
+	Range: 10c0
+	MinRange: 0c0
+	Burst: 3
+	BurstDelay: 15
+	Report: lightning1.aud, lightning2.aud
+	ValidTargets: Ground, Air
+	Projectile: TeslaZap
+		Image: zombspark   
+		Palette: raicon
+	Warhead@2Smu: LeaveSmudge
+		SmudgeType: Scorch
+		InvalidTargets: Vehicle, Structure, Wall
+	Warhead@1Dam: SpreadDamage
+		Spread: 65
+		ValidTargets: Ground, Air
+		Damage: 2000
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 100
+			Knight: 100
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 100
+		DamageTypes: Prone50Percent, TriggerProne, RippedApartDeath, SpawnSoul
+		
+AcolytePrey:
+	ValidTargets: Preyable
+	ReloadDelay: 20
+	Range: 1c0
+	Projectile: Bullet
+		Speed: 1c682
+	Warhead@Talking: GrantSingletonCondition
+		Range: 1c0
+		Duration: 20
+		Condition: ChargeObelisk
+		ValidRelationships: Ally
+		
+AcolyteGiantHand:
+	ReloadDelay: 150
+	Range: 6c512
+	MinRange: 0
+	InvalidTargets: Air
+	ValidTargets: Ground
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@1Dam: SpreadDamage
+		Delay: 30
+		Spread: 1024
+		Damage: 8000
+		ValidTargets: Ground
+		InvalidTargets: Air
+		Versus:
+			None: 100
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 100
+			Knight: 100
+			LightCavalry: 120
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 100
+			Spectral: 100
+		DamageTypes: Prone50Percent, TriggerProne, RippedApartDeath, SpawnSoul
+	Warhead@5hand: CreateEffect
+		Explosions: gianthand 
+		ExplosionPalette : ra
+		Delay: 10
+	Warhead@2Eff: CreateEffect
+		ImpactSounds: dirtexplosion.aud
+		Delay: 30
+	Warhead@2Rubble: CreateEffect
+		ImpactSounds: rubble.aud
+		
+AcolyteSpawnHelper:
+	ReloadDelay: 150
+	Range: 8c0
+	MinRange: 0
+	InvalidTargets: Air
+	ValidTargets: Ground
+	Projectile: GravityBomb
+		Velocity: 10,0,0
+	Warhead@1Snakes: FireShrapnel
+		Weapon: AcolyteSpawnSkeletonA
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 1
+	Warhead@2Snakes: FireShrapnel
+		Delay: 3
+		Weapon: AcolyteSpawnSkeletonB
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 1
+	Warhead@3Snakes: FireShrapnel
+		Delay: 6
+		Weapon: AcolyteSpawnSkeletonC
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 1
+	Warhead@4Snakes: FireShrapnel
+		Delay: 9
+		Weapon: AcolyteSpawnSkeletonD
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 1
+	Warhead@2Dam: SpreadDamage
+		Spread: 20
+		InvalidTargets: Air
+		ValidTargets: Ground
+		Damage: 0
+		DamageTypes: Prone50Percent, TriggerProne, RippedApartDeath, SpawnSoul
+	
+AcolyteSpawnSkeletonA:
+	ValidTargets: Ground
+	InvalidTargets: Air, Structure, Infantry, Siege, Cavalry, Wall
+	ReloadDelay: 200
+	MinRange: 2c0
+	Range: 2c0
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@SpawnEffect: CreateEffect
+		Explosions: summoning
+		ExplosionPalette : grimspawnalpha
+	Warhead@Talking: SpawnActor
+		Actors: ressurect1
+		Delay: 3
+		ValidTargets: Ground
+		InvalidTargets: Air
+		
+AcolyteSpawnSkeletonB:
+	ValidTargets: Ground
+	InvalidTargets: Air, Structure, Infantry, Siege, Cavalry, Wall
+	ReloadDelay: 200
+	MinRange: 2c0
+	Range: 2c0
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@SpawnEffect: CreateEffect
+		Explosions: summoning
+		ExplosionPalette : grimspawnalpha
+	Warhead@Talking: SpawnActor
+		Actors: ressurect2
+		Delay: 3
+		ValidTargets: Ground
+		InvalidTargets: Air
+		
+AcolyteSpawnSkeletonC:
+	ValidTargets: Ground
+	InvalidTargets: Air, Structure, Infantry, Siege, Cavalry, Wall
+	ReloadDelay: 200
+	MinRange: 2c0
+	Range: 2c0
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@SpawnEffect: CreateEffect
+		Explosions: summoning
+		ExplosionPalette : grimspawnalpha
+	Warhead@Talking: SpawnActor
+		Delay: 3
+		Actors: ressurect3
+		ValidTargets: Ground
+		InvalidTargets: Air
+
+AcolyteSpawnSkeletonD:
+	ValidTargets: Ground
+	InvalidTargets: Air, Structure, Infantry, Siege, Cavalry, Wall
+	ReloadDelay: 200
+	MinRange: 2c0
+	Range: 2c0
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@SpawnEffect: CreateEffect
+		Explosions: summoning
+		ExplosionPalette : grimspawnalpha
+	Warhead@Talking: SpawnActor
+		Delay: 3
+		Actors: ressurect4
+		ValidTargets: Ground
+		InvalidTargets: Air
+		
+AcolyteAttackCleaner:
+	ReloadDelay: 65
+	Range: 5c512
+	Report: lightning1.aud, lightning2.aud
+	ValidTargets: Ground
+	InvalidTargets: Air
+	Projectile: TeslaZap
+		Image: zombspark   
+		Palette: raicon
+		DimZaps: 1
+		BrightZaps: 1
+	Warhead@2Smu: LeaveSmudge
+		SmudgeType: Scorch
+		InvalidTargets: Vehicle, Structure, Wall
+	Warhead@1Dam: SpreadDamage
+		Spread: 141
+		ValidTargets: Ground
+		InvalidTargets: Air
+		Damage: 1850
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 335
+			Knight: 45
+			LightCavalry: 100
+			MediumCavalry: 70
+			HeavyCavalry: 50
+			HeavyBuilding: 50
+			Spectral: 80
+		DamageTypes: Prone50Percent, TriggerProne, RippedApartDeath, SpawnSoul
+		
+AcolyteAttackCleanerAIR:
+	ReloadDelay: 65
+	Range: 8c0
+	Report: lightning1.aud, lightning2.aud
+	ValidTargets: Air
+	InvalidTargets: Ground
+	Projectile: TeslaZap
+		Image: zombspark   
+		Palette: raicon
+		DimZaps: 1
+		BrightZaps: 1
+	Warhead@2Smu: LeaveSmudge
+		SmudgeType: Scorch
+		InvalidTargets: Vehicle, Structure, Wall
+	Warhead@1Dam: SpreadDamage
+		Spread: 265
+		ValidTargets: Air
+		InvalidTargets: Ground
+		Damage: 2800
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 35
+			Knight: 45
+			LightCavalry: 100
+			MediumCavalry: 70
+			HeavyCavalry: 50
+			HeavyBuilding: 50
+		DamageTypes: Prone50Percent, TriggerProne, RippedApartDeath, SpawnSoul
+		
+		
+GrimSkytheThrow:
+	ReloadDelay: 35
+	Range: 6c0
+	MinRange: 1c512
+	Report: throw01.aud
+	ValidTargets: Ground
+	InvalidTargets: Air
+	Projectile: Missile
+		HorizontalRateOfTurn: 60
+		RangeLimit: 10c0
+		Arm: 0
+		Speed: 200
+		Inaccuracy: 0c0
+		Image: skytheproj
+		Palette: grimprojalpha
+	Warhead@1Dam: SpreadDamage
+		Spread: 65
+		Damage: 4000
+		ValidTargets: Ground
+		InvalidTargets: Air
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Knight: 50
+			Concrete: 25
+			LightCavalry: 90
+			MediumCavalry: 75
+			HeavyCavalry: 65
+			HeavyBuilding: 45
+			Spectral: 70
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+	Warhead@1Eff: CreateEffect
+		ImpactSounds: Sword02.aud, Sword03.aud, Sword04.aud, Sword06.aud, Sword07.aud
+		
+VampAttackGG:
+	ReloadDelay: 45
+	Range: 4c0
+	ValidTargets: Infantry, Cavalry, Siege
+	InvalidTargets: Air
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@1Dam: SpreadDamage
+		Spread: 141
+		ValidTargets: Ground
+		InvalidTargets: Air
+		Damage: 2200
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 35
+			Knight: 100
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 45
+			Spectral: 80
+		DamageTypes: Prone50Percent, TriggerProne, RippedApartDeath, SpawnSoul
+	Warhead@2Backfire: BackFireShrapnel
+		Weapon: BackFlyingBlood
+		ValidTargets: Ground
+		InvalidTargets: Air
+		
+VampAttackGBuilding:
+	ReloadDelay: 35
+	Range: 1c800
+	Report: Sword02.aud, Sword03.aud, Sword04.aud, Sword06.aud, Sword07.aud
+	ValidTargets: Structure, Trees
+	InvalidTargets: Air
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@1Dam: SpreadDamage
+		Spread: 25
+		Damage: 2000
+		ValidTargets: Structure, Trees
+		InvalidTargets: Air
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 35
+			Knight: 100
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 45
+			Spectral: 25
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+		
+VampAttackAA:
+	ReloadDelay: 45
+	Range: 7c0
+	ValidTargets: Air
+	InvalidTargets: Ground
+	Projectile: Missile
+		HorizontalRateOfTurn: 255
+		RangeLimit: 10c0
+		Arm: 0
+		Speed: 1c0
+	Warhead@1Dam: SpreadDamage
+		Spread: 215
+		ValidTargets: Air
+		InvalidTargets: Ground
+		Damage: 3300
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 35
+			Knight: 100
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 45
+			Spectral: 70
+		DamageTypes: Prone50Percent, TriggerProne, RippedApartDeath, SpawnSoul
+	Warhead@2Backfire: BackFireShrapnel
+		Weapon: BackFlyingBlood
+		ValidTargets: Air
+		InvalidTargets: Ground
+		
+		
+BackFlyingBlood:
+	ReloadDelay: 45
+	Range: 8c512
+	MinRange: 0c0
+	ValidTargets: Air, Ground
+	Projectile: Missile
+		HorizontalRateOfTurn: 60
+		RangeLimit: 15c204
+		Arm: 0
+		Speed: 150
+		LaunchAngle: 46
+		Inaccuracy: 0c0
+		Image: bloodparticle
+		Palette: vamprojalpha
+	Warhead@1Dam: SpreadDamage
+		Spread: 141
+		ValidTargets:  Air, Ground
+		Damage: -600
+		AffectsParent: true
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 100
+			Knight: 100
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 100
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+		
+SuperiorPikeCavalry:
+	ReloadDelay: 35
+	Range: 1c800
+	Report: Sword02.aud, Sword03.aud, Sword04.aud, Sword06.aud, Sword07.aud
+	ValidTargets: Ground, Trees
+	InvalidTargets: Air
+	Projectile: Bullet
+		Speed: 1c382
+	Warhead@1Dam: SpreadDamage
+		Spread: 75
+		Damage: 2500
+		ValidTargets: Ground, Trees
+		InvalidTargets: Air
+		Versus:
+			Leather: 25
+			Light: 25
+			Heavy: 25
+			HeavyBuilding: 100
+			Concrete: 75
+			Knight: 55
+			LightCavalry: 175
+			MediumCavalry: 150
+			HeavyCavalry: 100
+			Spectral: 15
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+		
+FromBelow:
+	ReloadDelay: 4
+	Range: 3c200
+	Burst: 4
+	BurstDelay: 1
+	MinRange: 0c0
+	ValidTargets: Ground
+	InvalidTargets: Wall
+	Projectile: Bullet
+		Speed: 250
+		Blockable: false
+		LaunchAngle: 96
+		Inaccuracy: 2c0
+	Warhead@1Dam: SpreadDamage
+		Spread: 752
+		InvalidTargets: Wall
+		Damage: 2500
+		ValidTargets: Ground
+		Versus:
+			None: 100
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 50
+			Knight: 250
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 150
+			Spectral: 100
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+	Warhead@2Dam: SpreadDamage
+		Spread: 712
+		ValidTargets: Ground
+		InvalidTargets: Wall
+		Delay: 20
+		Damage: 2500
+		Versus:
+			None: 100
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 50
+			Knight: 250
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 150
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+	Warhead@3Dam: SpreadDamage
+		Spread: 450
+		ValidTargets: Ground
+		InvalidTargets: Wall
+		Delay: 40
+		Damage: 2500
+		Versus:
+			None: 100
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 50
+			Knight: 250
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 150
+			Spectral: 100
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+	Warhead@1Eff: CreateEffect
+		Explosions: handa1, handa2, handa3, handa4
+		ExplosionPalette : ra
+		ImpactSounds: skeletondie.aud
+	Warhead@2Eff: CreateEffect
+		Explosions: handa1, handa2, handa3, handa4
+		ExplosionPalette : ra
+		ImpactSounds: skeletondie.aud
+		Delay: 20
+	Warhead@3Eff: CreateEffect
+		Explosions: handa1, handa2, handa3, handa4
+		ExplosionPalette : ra
+		ImpactSounds: skeletondie.aud
+		Delay: 40
+		
+GargAttack:
+	ReloadDelay: 35
+	Range: 7c0
+	Burst: 5
+	BurstDelay: 3
+	MinRange: 0c512
+	Report: flamer2.aud
+	ValidTargets: Ground
+	InvalidTargets: Air
+	Projectile: Bullet
+		Speed: 350
+		Blockable: false
+		LaunchAngle: 46
+		Inaccuracy: 0c788
+		Image: flamespit
+		Palette: ra
+	Warhead@1Dam: SpreadDamage
+		Spread: 210
+		ValidTargets: Ground
+		InvalidTargets: Air
+		Damage: 800
+		Falloff: 100, 70, 60, 50, 18, 7, 0
+		Versus:
+			None: 100
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 100
+			Knight: 85
+			LightCavalry: 100
+			MediumCavalry: 45
+			HeavyCavalry: 35
+			HeavyBuilding: 125
+			Spectral: 120
+		DamageTypes: Prone50Percent, TriggerProne, BurnToDeath, SpawnSoul
+	Warhead@2Smu: LeaveSmudge
+		SmudgeType: Scorch
+		InvalidTargets: Vehicle, Structure, Wall
+	Warhead@5Eff: CreateEffect
+		Explosions: small_napalm
+		ImpactSounds: xplos.aud
+		
+GrimSpawn:
+	ReloadDelay: 55
+	Range: 7c0
+	Burst: 5
+	BurstDelay: 3
+	MinRange: 0c512
+	ValidTargets: Ground
+	Projectile: InstantExplode
+	Warhead@1Spawneffect: CreateEffect
+		Explosions: grimsummon
+
+ObeliskLight:
+	ReloadDelay: 65
+	Range: 8c512
+	Burst: 4
+	BurstDelay: 10
+	Report: lightning1.aud, lightning2.aud
+	ValidTargets: Ground, Air
+	Projectile: TeslaZap
+		Image: zombspark   
+		Palette: raicon
+		DimZaps: 1
+		BrightZaps: 1
+	Warhead@2Smu: LeaveSmudge
+		SmudgeType: Scorch
+		InvalidTargets: Vehicle, Structure, Wall
+	Warhead@1Dam: SpreadDamage
+		Spread: 141
+		ValidTargets: Ground, Air
+		Damage: 2000
+		Versus:
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 100
+			Knight: 100
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 100
+		DamageTypes: Prone50Percent, TriggerProne, RippedApartDeath, SpawnSoul
+		
+RealDeath:
+	ValidTargets: Ground, Air
+	Warhead@1Eff_impact: CreateEffect
+		Delay: 15
+		Explosions: giantskull
+		ImpactSounds: horror3.aud
+		ExplosionPalette : alphaeight
+	Warhead@1Snakes: FireShrapnel
+		Delay: 0
+		Weapon: RDHand
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 25
+	Warhead@2Snakes: FireShrapnel
+		Delay: 40
+		Weapon: RDHand
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 25
+	Warhead@3Snakes: FireShrapnel
+		Delay: 80
+		Weapon: RDHand
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 25
+	Warhead@4Snakes: FireShrapnel
+		Delay: 120
+		Weapon: SpawnBLocker1
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 5
+	Warhead@5Snakes: FireShrapnel
+		Delay: 140
+		Weapon: SpawnBLocker2
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 5
+	Warhead@6Snakes: FireShrapnel
+		Delay: 160
+		Weapon: SpawnBLocker3
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 5
+		
+		
+RDHand:
+	ReloadDelay: 3
+	Range: 5c0
+	MinRange: 0c0
+	ValidTargets: Ground
+	InvalidTargets: Wall
+	Projectile: Bullet
+		Speed: 250
+		Blockable: false
+		LaunchAngle: 96
+		Inaccuracy: 2c0
+	Warhead@1Dam: SpreadDamage
+		Spread: 452
+		InvalidTargets: Wall
+		Damage: 2500
+		ValidTargets: Ground
+		Versus:
+			None: 100
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 50
+			Knight: 250
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 150
+			Spectral: 100
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+	Warhead@2Dam: SpreadDamage
+		Spread: 452
+		ValidTargets: Ground
+		InvalidTargets: Wall
+		Delay: 20
+		Damage: 2500
+		Versus:
+			None: 100
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 50
+			Knight: 250
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 150
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+	Warhead@3Dam: SpreadDamage
+		Spread: 452
+		ValidTargets: Ground
+		InvalidTargets: Wall
+		Delay: 40
+		Damage: 2500
+		Versus:
+			None: 100
+			Leather: 100
+			Light: 100
+			Heavy: 100
+			Concrete: 50
+			Knight: 250
+			LightCavalry: 100
+			MediumCavalry: 100
+			HeavyCavalry: 100
+			HeavyBuilding: 150
+			Spectral: 100
+		DamageTypes: Prone50Percent, TriggerProne, DefaultDeath, SpawnSoul
+	Warhead@1Eff: CreateEffect
+		Explosions: handa1, handa2, handa3, handa4
+		ExplosionPalette : ra
+		ImpactSounds: skeletondie.aud
+	Warhead@2Eff: CreateEffect
+		Explosions: handa1, handa2, handa3, handa4
+		ExplosionPalette : ra
+		ImpactSounds: skeletondie.aud
+		Delay: 20
+	Warhead@3Eff: CreateEffect
+		Explosions: handa1, handa2, handa3, handa4
+		ExplosionPalette : ra
+		ImpactSounds: skeletondie.aud
+		Delay: 40
+		
+SpawnBLocker1:
+	ValidTargets: Ground
+	InvalidTargets: Air, Structure, Infantry, Siege, Cavalry, Wall
+	ReloadDelay: 200
+	MinRange: 1c0
+	Range: 5c0
+	Projectile: Bullet
+		Speed: 0c112
+	Warhead@Talking: SpawnActor
+		Actors: blocker1
+		Delay: 10
+		ValidTargets: Ground
+		InvalidTargets: Air
+		
+SpawnBLocker2:
+	ValidTargets: Ground
+	InvalidTargets: Air, Structure, Infantry, Siege, Cavalry, Wall
+	ReloadDelay: 200
+	MinRange: 1c0
+	Range: 5c0
+	Projectile: Bullet
+		Speed: 0c112
+	Warhead@Talking: SpawnActor
+		Actors: blocker2
+		Delay: 10
+		ValidTargets: Ground
+		InvalidTargets: Air
+		
+SpawnBLocker3:
+	ValidTargets: Ground
+	InvalidTargets: Air, Structure, Infantry, Siege, Cavalry, Wall
+	ReloadDelay: 200
+	MinRange: 1c0
+	Range: 5c0
+	Projectile: Bullet
+		Speed: 0c112
+	Warhead@Talking: SpawnActor
+		Actors: blocker3
+		Delay: 10
+		ValidTargets: Ground
+		InvalidTargets: Air
+		
+CoffinAmbush:
+	ReloadDelay: 1000
+	Range: 1c0
+	MinRange: 0c0
+	ValidTargets: Ground
+	Projectile: Bullet
+		Speed: 1c512
+		Blockable: false
+		LaunchAngle: 96
+		Inaccuracy: 2c0
+	Warhead@Coffins1: FireShrapnel
+		Weapon: CoffinsSpawn1
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 1
+	Warhead@Coffins2: FireShrapnel
+		Weapon: CoffinsSpawn2
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 1
+	Warhead@Coffins3: FireShrapnel
+		Weapon: CoffinsSpawn3
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 1
+	Warhead@Coffins4: FireShrapnel
+		Weapon: CoffinsSpawn4
+		InvalidTargets: Air
+		ValidTargets: Ground
+		AimChance: 100
+		AllowDirectHit: true
+		AimTargetStances: Enemy, Neutral
+		Amount: 1
+		
+CoffinsSpawn1:
+	ValidTargets: Ground
+	InvalidTargets: Air, Structure, Infantry, Siege, Cavalry, Wall
+	ReloadDelay: 200
+	MinRange: 2c0
+	Range: 4c0
+	Projectile: Bullet
+		Speed: 0c112
+	Warhead@Talking: SpawnActor
+		Actors: cofspawn1
+		ValidTargets: Ground
+		
+CoffinsSpawn2:
+	ValidTargets: Ground
+	InvalidTargets: Air, Structure, Infantry, Siege, Cavalry, Wall
+	ReloadDelay: 200
+	MinRange: 1c0
+	Range: 2c0
+	Projectile: Bullet
+		Speed: 0c112
+	Warhead@Talking: SpawnActor
+		Actors: cofspawn2
+		ValidTargets: Ground
+		
+CoffinsSpawn3:
+	ValidTargets: Ground
+	InvalidTargets: Air, Structure, Infantry, Siege, Cavalry, Wall
+	ReloadDelay: 200
+	MinRange: 1c0
+	Range: 2c0
+	Projectile: Bullet
+		Speed: 0c112
+	Warhead@Talking: SpawnActor
+		Actors: cofspawn3
+		ValidTargets: Ground
+		
+CoffinsSpawn4:
+	ValidTargets: Ground
+	InvalidTargets: Air, Structure, Infantry, Siege, Cavalry, Wall
+	ReloadDelay: 200
+	MinRange: 1c0
+	Range: 2c0
+	Projectile: Bullet
+		Speed: 0c112
+	Warhead@Talking: SpawnActor
+		Actors: cofspawn4
+		ValidTargets: Ground
+		
+CorruptionSpawner:
+	ReloadDelay: 35
+	Range: 3c512
+	ValidTargets: Corrupt
+	Projectile: TeslaZap
+		Image: zombspark   
+		Palette: raicon
+		DimZaps: 1
+		BrightZaps: 0
+		Duration: 15
+	Warhead@Loot: GrantExternalCondition
+		Range: 2c0
+		Duration: 35
+		ValidTargets: Corrupt
+		ValidRelationships: Enemy, Neutral, Ally
+		Condition: SpawnCorruption
+        
+SummonEffect:
+	Warhead@SpawnEffect: CreateEffect
+		Explosions: summoning
+		ExplosionPalette : grimspawnalpha

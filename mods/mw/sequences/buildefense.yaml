@@ -1,0 +1,667 @@
+gtwnew:
+	Inherits: ^scaffold
+	idle:
+		Filename: gtwnew.shp
+		Start: 11
+		Offset: 0,-12
+	damaged-idle:
+		Filename: gtwnew.shp
+		Start: 12
+		Offset: 0,-12
+	dead:
+		Filename: gtwnew.shp
+		Start: 15
+		Offset: 0,-12
+	make:
+		Filename: gtwnew.shp
+		Length: 10
+		Tick: 80
+		Offset: 0,-12
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbGTWR.tem
+			WINTER: mbGTWR.tem
+			SNOW: mbGTWR.sno
+			DESERT: mbGTWR.des
+			JUNGLE: mbGTWR.tem
+			INTERIOR: mbGTWR.tem
+		Length: *
+		Offset: 0,-2
+	icon:
+		Filename: gtwnewicon.shp
+	turretidle:
+		Filename: e4new.shp
+		Start: 122
+		Facings: 8
+	turretanim:
+		Filename: e4new.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8 
+	idle-overlay:
+		Filename: gtwnew.shp
+		ZOffset: 1024
+		Start: 13
+		Offset: 0,-12
+	damaged-idle-overlay:
+		Filename: gtwnew.shp
+		ZOffset: 1024
+		Start: 14
+		Offset: 0,-12
+	make1:
+		Filename: gtwnew.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 0,-12
+	make2:
+		Filename: gtwnew.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-12
+	make3:
+		Filename: gtwnew.shp
+		Start: 4
+		ZOffset: -25
+		Offset: 0,-12
+	make4:
+		Filename: gtwnew.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 0,-12
+	make5:
+		Filename: gtwnew.shp
+		Start: 6
+		ZOffset: -25
+		Offset: 0,-12
+	make6:
+		Filename: gtwnew.shp
+		Start: 7
+		ZOffset: -25
+		Offset: 0,-12
+		
+sulgtw:
+	Inherits: ^scaffold
+	idle:
+		Filename: sulgtw.shp
+		Start: 11
+		Offset: 0,-12
+	damaged-idle:
+		Filename: sulgtw.shp
+		Start: 12
+		Offset: 0,-12
+	idleupped:
+		Filename: sulgtwbase2.shp
+		Start: 0
+		Offset: 0,-8
+	damaged-idleupped:
+		Filename: sulgtwbase2.shp
+		Start: 1
+		Offset: 0,-8
+	dead:
+		Filename: sulgtw.shp
+		Start: 15
+		Offset: 0,-12
+	make:
+		Filename: sulgtw.shp
+		Length: 10
+		Tick: 80
+		Offset: 0,-12
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbGTWR.tem
+			WINTER: mbGTWR.tem
+			SNOW: mbGTWR.tem
+			DESERT: mbGTWR.des
+			JUNGLE: mbGTWR.tem
+			INTERIOR: mbGTWR.tem
+		Length: *
+		Offset: 0,-2
+	icon:
+		Filename: sulgtwicon.shp
+	turretidle:
+		Filename: sule3.shp
+		Start: 122
+		Facings: 8
+	turretanim:
+		Filename: sule3.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8 
+	turretstatidle:
+		Filename: sule2.shp
+		Start: 122
+		Facings: 8
+	turretstatanim:
+		Filename: sule2.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8 
+	idle-overlay:
+		Filename: sulgtw.shp
+		ZOffset: 125
+		Start: 13
+		Offset: 0,-12
+	damaged-idle-overlay:
+		Filename: sulgtw.shp
+		ZOffset: 125
+		Start: 14
+		Offset: 0,-12
+	archgtw:
+		Filename: sulgtw.shp
+		Start: 13
+		Offset: 0, -25
+		ZOffset: 325
+	damaged-archgtw:
+		Filename: sulgtw.shp
+		Start: 14
+		Offset: 0, -25
+		ZOffset: 325
+	djingtw:
+		Filename: sulgtwplugs.shp
+		Start: 0
+		Offset: 0, -25
+		ZOffset: 325
+	damaged-djingtw:
+		Filename: sulgtwplugs.shp
+		Start: 1
+		Offset: 0, -25
+		ZOffset: 325
+	dturretidle:
+		Filename: sulm2.shp
+		Start: 219
+		Facings: 8
+		Length: 8
+		Tick: 100
+		ZOffset: 225
+	dturretanim:
+		Filename: sulm2.shp
+		Tick: 100
+		Start: 64
+		Length: 8
+		Facings: 8
+		ZOffset: 225
+	turretidle2:
+		Filename: sule3.shp
+		Start: 122
+		Facings: 8
+		ZOffset: 225
+	turretanim2:
+		Filename: sule3.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8 
+		ZOffset: 225
+	make1:
+		Filename: sulgtw.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 0,-12
+	make2:
+		Filename: sulgtw.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 0,-12
+	make3:
+		Filename: sulgtw.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-12
+	make4:
+		Filename: sulgtw.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 0,-12
+	make5:
+		Filename: sulgtw.shp
+		Start: 6
+		ZOffset: -25
+		Offset: 0,-12
+	make6:
+		Filename: sulgtw.shp
+		Start: 8
+		ZOffset: -25
+		Offset: 0,-12
+		
+gunnew:
+	Inherits: ^scaffold
+	idle:
+		Filename: cannontower.shp
+		Facings: 32
+	damaged-idle:
+		Filename: cannontower.shp
+		Start: 33
+		Facings: 32
+	make:
+		Filename: cannontowermake.shp
+		Length: 10
+		Tick: 80
+	muzzle:
+		Filename: gunfire2.shp
+		Length: *
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbGUN.tem
+			WINTER: mbGUN.tem
+			SNOW: mbGUN.sno
+			DESERT: mbGUN.des
+			JUNGLE: mbGUN.tem
+			INTERIOR: mbGUN.tem
+		Length: *
+		Offset: -1,-1
+	icon:
+		Filename: cannontowericon.shp
+	make1:
+		Filename: cannontowermake.shp
+		Start: 2
+		ZOffset: -25
+	make2:
+		Filename: cannontowermake.shp
+		Start: 3
+		ZOffset: -25
+	make3:
+		Filename: cannontowermake.shp
+		Start: 5
+		ZOffset: -25
+	make4:
+		Filename: cannontowermake.shp
+		Start: 6
+		ZOffset: -25
+	make5:
+		Filename: cannontowermake.shp
+		Start: 8
+		ZOffset: -25
+	make6:
+		Filename: cannontowermake.shp
+		Start: 9
+		ZOffset: -25
+		
+tribu:
+	Inherits: ^scaffold
+	turretanim:
+		Filename: tribu.shp
+		Facings: 32
+		Length: 9
+		Start: 32
+		Tick: 80
+		Offset: 0,-18,0
+	damaged-idle:
+		Filename: tribu.shp
+		Facings: 32
+		Offset: 0,-18,0
+	idle:
+		Filename: tribu.shp
+		Facings: 32
+		Offset: 0,-18,0
+	dead:
+		Filename: tribudead.shp
+		Tick: 800
+	make:
+		Filename: tribumake.shp
+		Length: *
+		Tick: 80
+		Offset: 0,-18,0
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbGTWR.tem
+			WINTER: mbGTWR.tem
+			SNOW: mbGTWR.sno
+			DESERT: mbGTWR.des
+			JUNGLE: mbGTWR.tem
+			INTERIOR: mbGTWR.tem
+		Length: *
+		Offset: 0,-2
+	icon:
+		Filename: tribuicon.shp
+	make1:
+		Filename: tribumake.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 0,-18,0
+	make2:
+		Filename: tribumake.shp
+		Start: 2
+		ZOffset: -25
+		Offset: 0,-18,0
+	make3:
+		Filename: tribumake.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-18,0
+	make4:
+		Filename: tribumake.shp
+		Start: 4
+		ZOffset: -25
+		Offset: 0,-18,0
+	make5:
+		Filename: tribumake.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 0,-18,0
+	make6:
+		Filename: tribumake.shp
+		Start: 7
+		ZOffset: -25
+		Offset: 0,-18,0
+	make7:
+		Filename: tribumake.shp
+		Start: 8
+		ZOffset: -25
+		Offset: 0,-18,0
+		
+batowgun:
+	Inherits: ^scaffold
+	turretanim:
+		Filename: batowgun.shp
+		Facings: 32
+		ZOffset: 512
+		Length: 7
+		Start: 32
+		Tick: 80
+		Offset: 0,-16,0
+	damaged-idle:
+		Filename: batowgun.shp
+		Offset: 0,-16,0
+		Facings: 32
+		ZOffset: 512
+	idle:
+		Filename: batowgun.shp
+		Offset: 0,-16,0
+		Facings: 32
+		ZOffset: 512
+	overlay:
+		Filename: batowbase.shp
+		Offset: 0,-12,0
+	damaged-overlay:
+		Filename: batowbase.shp
+		Start: 1
+		Offset: 0,-12,0
+	dead:
+		Filename: batowbase.shp
+		Start: 2
+		Tick: 800
+		Offset: 0,-12,0
+	make:
+		Filename: batowbasemake.shp
+		Length: *
+		Tick: 80
+		Offset: 0,-12,0
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbGTWR.tem
+			WINTER: mbGTWR.tem
+			SNOW: mbGTWR.tem
+			DESERT: mbGTWR.des
+			JUNGLE: mbGTWR.tem
+			INTERIOR: mbGTWR.tem
+		Length: *
+		Offset: 0,-2
+	icon:
+		Filename: batoicon.shp
+	make1:
+		Filename: batowbasemake.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 0,-12,0
+	make2:
+		Filename: batowbasemake.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-12,0
+	make3:
+		Filename: batowbasemake.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 0,-12,0
+	make4:
+		Filename: batowbasemake.shp
+		Start: 7
+		ZOffset: -25
+		Offset: 0,-12,0
+	make5:
+		Filename: batowbasemake.shp
+		Start: 9
+		ZOffset: -25
+		Offset: 0,-12,0
+	make6:
+		Filename: batowbasemake.shp
+		Start: 10
+		ZOffset: -25
+		Offset: 0,-12,0
+gtairwnew:
+	Inherits: ^scaffold
+	idle:
+		Filename: gtairwnew.shp
+		Start: 23
+		Offset: 0,-12,0
+	damaged-idle:
+		Filename: gtairwnew.shp
+		Start: 24
+		Offset: 0,-12,0
+	dead:
+		Filename: gtairwnew.shp
+		Start: 25
+		Offset: 0,-12,0
+	make:
+		Filename: gtairwnew.shp
+		Length: 23
+		Tick: 80
+		Offset: 0,-12,0
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbSILO.tem
+			WINTER: mbSILO.tem
+			SNOW: mbSILO.sno
+			DESERT: mbSILO.des
+			JUNGLE: mbSILO.tem
+			INTERIOR: mbSILO.tem
+		Length: *
+	icon:
+		Filename: aaballicon.shp
+	turretidle:
+		Filename: smallaaball.shp
+		Start: 0
+		Facings: 32
+	make1:
+		Filename: gtairwnew.shp
+		Start: 1
+		ZOffset: -25
+		Offset: 0,-12,0
+	make2:
+		Filename: gtairwnew.shp
+		Start: 3
+		ZOffset: -25
+		Offset: 0,-12,0
+	make3:
+		Filename: gtairwnew.shp
+		Start: 5
+		ZOffset: -25
+		Offset: 0,-12,0
+	make4:
+		Filename: gtairwnew.shp
+		Start: 10
+		ZOffset: -25
+		Offset: 0,-12,0
+	make5:
+		Filename: gtairwnew.shp
+		Start: 20
+		ZOffset: -25
+		Offset: 0,-12,0
+		
+cstlwll:
+	Inherits: ^scaffold
+	idle:
+		Filename: cstlwll.shp
+		Length: 16
+		Offset: 0,-12,0
+	scratched-idle:
+		Filename: cstlwll.shp
+		Start: 17
+		Length: 16
+		Offset: 0,-12,0
+	damaged-idle:
+		Filename: cstlwll.shp
+		Start: 34
+		Length: 16
+		Offset: 0,-12,0
+	icon:
+		Filename: cstlwllicon.shp
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbGTWR.tem
+			WINTER: mbGTWR.tem
+			SNOW: mbGTWR.sno
+			DESERT: mbGTWR.des
+			JUNGLE: mbGTWR.tem
+			INTERIOR: mbGTWR.tem
+		Length: *
+		Offset: 0,-2
+	
+		
+wdwll:
+	idle:
+		Filename: wdwll.shp
+		Length: 16
+	scratched-idle:
+		Filename: wdwll.shp
+		Start: 17
+		Length: 16
+	damaged-idle:
+		Filename: wdwll.shp
+		Start: 34
+		Length: 16
+	icon:
+		Filename: wdwllicon.shp
+		
+sulplug1:
+	idle:
+		Filename: sulgtw.shp
+		Start: 13
+		Offset: 0, -24
+	damaged-idle:
+		Filename: sulgtw.shp
+		Start: 14
+		Offset: 0, -24
+	icon:
+		Filename: sulgtwplugsicon.shp
+		Start: 0
+		
+sulplug2:
+	idle:
+		Filename: sulgtwplugs.shp
+		Start: 0
+		Offset: 0, -24
+	damaged-idle:
+		Filename: sulgtwplugs.shp
+		Start: 1
+		Offset: 0, -24
+	icon:
+		Filename: sulgtwplugsicon.shp
+		Start: 1
+		
+sulplug3:
+	idle:
+		Filename: sulgtwplugs.shp
+		Start: 2
+		Offset: 0, -24
+	damaged-idle:
+		Filename: sulgtwplugs.shp
+		Start: 3
+		Offset: 0, -24
+	icon:
+		Filename: sulgtwplugsicon.shp
+		Start: 2
+		
+sulplug4:
+	idle:
+		Filename: sulgtwbase2.shp
+		Start: 0
+	damaged-idle:
+		Filename: sulgtwbase2.shp
+		Start: 1
+	icon:
+		Filename: sulgtwplugsicon.shp
+		Start: 3
+		
+
+garg:
+	Inherits: ^pentagram
+	damaged-idle:
+		Filename: garg.shp
+		Offset: 0,-12,0
+		Facings: 32
+		ZOffset: 512
+		Start: 28
+	idle:
+		Filename: garg.shp
+		Offset: 0,-12,0
+		Facings: 32
+		ZOffset: 512
+		Start: 28
+	overlay:
+		Filename: garg.shp
+		Offset: 0,-12,0
+		Start: 26
+	damaged-overlay:
+		Filename: garg.shp
+		Start: 27
+		Offset: 0,-12,0
+	dead:
+		Filename: garg.shp
+		Start: 61
+		Tick: 800
+		Offset: 0,-12,0
+	make:
+		Filename: garg.shp
+		Length: 25
+		Tick: 80
+		Offset: 0,-12,0
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbGTWR.tem
+			WINTER: mbGTWR.tem
+			SNOW: mbGTWR.tem
+			DESERT: mbGTWR.des
+			JUNGLE: mbGTWR.tem
+			INTERIOR: mbGTWR.tem
+		Length: *
+		Offset: 0,-2
+	icon:
+		Filename: gargicon.shp
+		
+grafence:
+	idle:
+		Filename: grafence.shp
+		Length: 16
+		Offset: 0,-12,0
+	damaged-idle:
+		Filename: grafence.shp
+		Start: 16
+		Length: 16
+		Offset: 0,-12,0
+	icon:
+		Filename: grafenceicon.shp
+obelisk: 
+	Inherits: ^pentagram
+	idle:
+		Filename: grafence.shp
+		Offset: 0,-5
+		Start: 0
+	damaged-idle:
+		Filename: grafence.shp
+		Offset: 0,-5
+		Length: 1
+	dead:
+		Filename: grafence.shp
+		Offset: 0,-5
+		Start: 2
+		Tick: 800
+	make:
+		Filename: obeliskmake.shp
+		Length: *
+		Tick: 200
+	icon:
+		Filename: obeliskicon.shp

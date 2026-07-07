@@ -1,0 +1,601 @@
+sule1:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sule1.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: sule1.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: sule1s.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: sule1.shp
+		Tick: 100
+		Start: 190
+		Length: 12
+	idle2:
+		Filename: sule1.shp
+		Tick: 100
+		Start: 202
+		Length: 12
+	idle3:
+		Filename: sule1.shp
+		Tick: 100
+		Start: 214
+		Length: 19
+	idle4:
+		Filename: sule1.shp
+		Tick: 100
+		Start: 233
+		Length: 12
+	die1:
+		Filename: sule1.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sule1.shp
+		Start: 163
+		Length: 14
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sule1.shp
+		Start: 179
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: sule1icon.shp
+		
+sule2:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sule2.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: sule2.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: sule2.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	shootae:
+		Filename: sule2.shp
+		Tick: 100
+		Start: 222
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: sule2.shp
+		Tick: 100
+		Start: 205
+		Length: 17
+	idle2:
+		Filename: sule2.shp
+		Tick: 100
+		Start: 195
+		Length: 11
+	die1:
+		Filename: sule2.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sule2.shp
+		Start: 163
+		Length: 14
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sule2.shp
+		Start: 179
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: sule2icon.shp
+		
+sule3:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sule3.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: sule3.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: sule3.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: sule3.shp
+		Tick: 100
+		Start: 190
+		Length: 35
+	idle2:
+		Filename: sule3.shp
+		Tick: 100
+		Start: 224
+		Length: 21
+	die1:
+		Filename: sule3.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sule3.shp
+		Start: 163
+		Length: 14
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sule3.shp
+		Start: 179
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: sule3icon.shp
+		
+sule4:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sule4.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: sule4.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: sule4.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: sule4.shp
+		Tick: 250
+		Start: 195
+		Length: 17
+		Facings: 4
+	die1:
+		Filename: sule4.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sule4.shp
+		Start: 163
+		Length: 14
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sule4.shp
+		Start: 179
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: sule4icon.shp
+		
+sule5:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sule5.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: sule5.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: sule5.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: sule5.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sule5.shp
+		Start: 163
+		Length: 14
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sule5.shp
+		Start: 179
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: sule5icon.shp
+		
+sule6:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: sule6.shp
+		Start: 122
+		Facings: 8
+	stand:
+		Filename: sule6.shp
+		Start: 122
+		Facings: 8
+	move:
+		Filename: sule6.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	harvest:
+		Filename: sule6.shp
+		Tick: 130
+		Start: 66
+		Length: 7
+		Facings: 8
+	dock:
+		Filename: sule6.shp
+		Start: 320
+		Length: 21
+		Tick: 80
+	dock-loop:
+		Filename: sule6.shp
+		Start: 341
+	empty-move:
+		Filename: sule6.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	empty-idle:
+		Filename: sule6.shp
+		Start: 122
+		Facings: 8
+	empty-harvest:
+		Filename: sule6.shp
+		Tick: 130
+		Start: 66
+		Length: 7
+		Facings: 8
+	full-move:
+		Filename: sule6.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	full-idle:
+		Filename: sule6.shp
+		Start: 312
+		Facings: 8
+	full-harvest:
+		Filename: sule6.shp
+		Start: 256
+		Facings: 8
+		Length: 7
+		Tick: 130  
+	die1:
+		Filename: sule6.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sule6.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sule6.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: farmericon.shp
+		Offset: 0,0,0
+		
+sulengi:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulengi.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: sulengi.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	runfast:
+		Filename: sulengi.shp
+		Start: 254
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: sulengi.shp
+		Tick: 150
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: sulengi.shp
+		Tick: 100
+		Start: 190
+		Length: 35
+	idle2:
+		Filename: sulengi.shp
+		Tick: 100
+		Start: 222
+		Length: 32
+	die1:
+		Filename: sulengi.shp
+		Start: 130
+		Length: 17
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulengi.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulengi.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne5icon.shp
+
+	idle:
+		Filename: sulm4.shp
+		Start: 0
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv9sul.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv9sul.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv9sul.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv9sul.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	standempty:
+		Filename: sulengi.shp
+		Start: 146
+		Facings: 8
+	runempty:
+		Filename: sulengi.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-standempty:
+		Filename: sulengi.shp
+		Start: 135
+		Facings: 8
+	panic-runempty:
+		Filename: sulengi.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: sulengi.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulengi.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulengi.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+

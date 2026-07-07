@@ -1,0 +1,370 @@
+GTWNEW:
+	Inherits: ^MWDefense
+	Inherits@AUTOTARGET: ^AutoTargetGround
+	Inherits@Hitshape: ^1x1Shape
+	WithDeathAnimation:
+		DeathSequencePalette: raplayer
+	RenderSprites:
+		PlayerPalette: raplayer
+	Valued:
+		Cost: 600
+	CustomSellValue:
+		Value: 300
+	Tooltip:
+		Name: Guard Tower
+	Building:
+		Footprint: x
+		Dimensions: 1,1
+	Health:
+		HP: 40000
+		Shape: Rectangle
+			TopLeft: -456, -456
+			BottomRight: 456, 456
+	RevealsShroud:
+		Range: 7c0
+	WithBuildingBib:
+		HasMinibib: True
+	WithIdleOverlay:
+	AttackTurreted:
+	BodyOrientation:
+		QuantizedFacings: 8
+	DetectCloaked:
+		Range: 3c0
+	Armament@ARMONE:
+		Weapon: bownarrowtower
+		LocalOffset: 0,0,427
+		Turret: primary
+	Armament@ONEDUMMY:
+		Weapon: BowNArrowTowerDUMMY
+		LocalOffset: 0,0,427
+		Turret: primary
+	WithSpriteTurret@SPRITURRONE: 
+		Sequence: turretidle
+		AimSequence: turretanim
+		Turret: primary
+	Turreted@TURRONE:
+		Turret: primary
+		TurnSpeed: 100
+		Offset: -170,-170,500
+	Armament@ARMTWO:
+		Weapon: bownarrowtower
+		LocalOffset: 0,0,427
+		Turret: secondary
+		FireDelay: 12
+	Armament@TWODUMMY:
+		Weapon: BowNArrowTowerDUMMY
+		LocalOffset: 0,0,427
+		Turret: secondary
+		FireDelay: 12
+	WithSpriteTurret@SPRITURRTWO: 
+		Sequence: turretidle
+		AimSequence: turretanim
+		Turret: secondary
+	Turreted@TURRTWO:
+		Turret: secondary
+		TurnSpeed: 100
+		Offset: 170,170,500
+	Armor:
+		Type: HeavyBuilding 
+	Selectable:
+		Bounds: 1024, 2048, 0, -427
+	SelectionDecorations:
+		VisualBounds: 939, 2048, 0, -427
+	Targetable@CombatRole:
+		TargetTypes: Defenses
+	AutoTargetPriority@Counter1:
+		ValidTargets: Light, Heavy, LightCavalry, Support, Ranged
+		Priority: 4
+
+
+SAMNEW:
+	Inherits: ^MWDefense
+	Inherits@AUTOTARGET: ^AutoTargetAir
+	Inherits@Hitshape: ^2x1Shape
+	-RenderDetectionCircle:
+	WithDeathAnimation:
+		DeathSequencePalette: raplayer
+	RenderSprites:
+		Image: gtairwnew
+		PlayerPalette: raplayer
+	Valued:
+		Cost: 650
+	CustomSellValue:
+		Value: 325
+	Tooltip:
+		Name: Anti-Aircraft Ballista
+	Building:
+		Footprint: xx
+		Dimensions: 2,1
+	Health:
+		HP: 40000
+		Shape: Rectangle
+			TopLeft: -724,-656
+			BottomRight: 724, 412
+	RevealsShroud:
+		Range: 8c0
+	WithBuildingBib:
+		HasMinibib: True
+	Armament@1:
+		Weapon: samballista
+		LocalOffset: 200,0,227
+		Turret: primary
+	AttackTurreted:
+	BodyOrientation:
+		QuantizedFacings: 8
+	WithSpriteTurret@1: 
+		Sequence: turretidle
+		AimSequence: turretanim
+		Turret: primary
+	Turreted@1:
+		Turret: primary
+		TurnSpeed: 100
+		Offset: 0,0,932
+	Armor:
+		Type: Concrete 
+	SelectionDecorations:
+		VisualBounds: 2133, 2133, 0, -427
+	Selectable:
+		Bounds: 2133, 2133, 0, -427
+	PersonValued:
+		ActorCount: 2
+		ConvertingActors: mwwand1, mwwand2, mwwand3, mwwand4, mwwand5, mwwand6, mwwand10, mwwand11, mwwand12, noble1, noble2, noble3, noble4
+
+TRIBU:
+	Inherits: ^MWDefense
+	Inherits@AUTOTARGET: ^AutoTargetGround
+	Inherits@Hitshape: ^1x1Shape
+	Valued:
+		Cost: 1100
+	CustomSellValue:
+		Value: 550
+	Tooltip:
+		Name: Counterweight Trebuchet
+	Building:
+		Footprint: x
+		Dimensions: 1,1
+	Health:
+		HP: 60000
+		Shape: Rectangle
+			TopLeft: -456, -656
+			BottomRight: 456, 456
+	Armor:
+		Type: Concrete
+	RevealsShroud:
+		Range: 8c0
+	WithBuildingBib:
+		HasMinibib: True
+	Armament:
+		Weapon: tribuchetboulder
+		LocalOffset: 0,0,2124
+	DetectCloaked:
+		Range: 3c0
+	Selectable:
+		Bounds: 1280, 2219, 0, -512
+	SelectionDecorations:
+		VisualBounds: 1280, 2219, 0, -512
+	RenderSprites:
+		Image: tribu
+		PlayerPalette: raplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithAttackAnimation:
+		AttackSequence: turretanim
+	WithEmbeddedTurretSpriteBody:
+	-WithSpriteBody:
+	AttackTurreted:
+	Turreted:
+		TurnSpeed: 2
+	WithDeathAnimation:
+		DeathSequencePalette: raplayer 
+	PersonValued:
+		ActorCount: 3
+		ConvertingActors: mwwand1, mwwand2, mwwand3, mwwand4, mwwand5, mwwand6, mwwand10, mwwand11, mwwand12, noble1, noble2, noble3, noble4 
+	Targetable@CombatRole:
+		TargetTypes: Defenses
+	AutoTargetPriority@Counter1:
+		ValidTargets: LightCavalry, RegularCavalry, HeavyCavalry, Support
+		Priority: 4
+		
+BATO:
+	Inherits: ^MWDefense
+	Inherits@AUTOTARGET: ^AutoTargetAll
+	Inherits@Hitshape: ^1x1Shape
+	Valued:
+		Cost: 1400
+	CustomSellValue:
+		Value: 700
+	Tooltip:
+		Name: Tower with Ballista
+	Building:
+		Footprint: x
+		Dimensions: 1,1
+	Health:
+		HP: 60000
+		Shape: Rectangle
+			TopLeft: -456, -412
+			BottomRight: 456, 524
+	RevealsShroud:
+		Range: 8c0
+	WithBuildingBib:
+		HasMinibib: True
+	Armament@1:
+		Weapon: stationbalistaag
+		LocalOffset: 356,0,809
+		Name: secondary
+	Armament@2:
+		Weapon: stationbalistaaa
+		LocalOffset: 356,0,809
+		Name: primary
+	DetectCloaked:
+		Range: 3c0
+	Armor:
+		Type: Concrete
+	Selectable:
+		Bounds: 1280, 1707, 0, -512
+	SelectionDecorations:
+		VisualBounds: 1280, 1707, 0, -512
+	WithIdleOverlay:
+		Sequence: overlay
+	RenderSprites:
+		Image: batowgun
+		PlayerPalette: raplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithAttackAnimation@1:
+		AttackSequence: turretanim
+		Armament: primary
+	WithAttackAnimation@2:
+		AttackSequence: turretanim
+		Armament: secondary
+	WithEmbeddedTurretSpriteBody:
+	-WithSpriteBody:
+	AttackTurreted:
+	Turreted:
+		TurnSpeed: 2
+	WithDeathAnimation:
+		DeathSequencePalette: raplayer 
+	PersonValued:
+		ActorCount: 3
+		ConvertingActors: mwwand1, mwwand2, mwwand3, mwwand4, mwwand5, mwwand6, mwwand10, mwwand11, mwwand12, noble1, noble2, noble3, noble4
+	Targetable@CombatRole:
+		TargetTypes: Defenses
+	WithRangeCircle:
+		Type: AGCircle
+		Range: 8c0
+		Color: FFFF0080
+	AutoTargetPriority@Counter1:
+		ValidTargets: LightCavalry, RegularCavalry, HeavyCavalry, Support
+		Priority: 4
+		
+GUNNEW:
+	Inherits: ^MWDefense
+	Inherits@AUTOTARGET: ^AutoTargetGround
+	Inherits@Hitshape: ^1x1Shape
+	Valued:
+		Cost: 700
+	CustomSellValue:
+		Value: 350
+	Tooltip:
+		Name: Gunpowder Cannon
+	Building:
+	Health:
+		HP: 40000
+	Armor:
+		Type: HeavyBuilding
+	RevealsShroud:
+		Range: 6c0
+	WithBuildingBib:
+		HasMinibib: True
+	Turreted:
+		TurnSpeed: 12
+		InitialFacing: 56
+	-WithSpriteBody:
+	WithEmbeddedTurretSpriteBody:
+	Armament:
+		Weapon: cannonboulder
+		LocalOffset: 512,0,212
+		MuzzleSequence: muzzle
+	AttackTurreted:
+	WithMuzzleOverlay:
+	-WithDeathAnimation:
+	RenderSprites:
+		Image: gunnew
+		PlayerPalette: raplayer
+	DetectCloaked:
+		Range: 3c0
+	BodyOrientation:
+		QuantizedFacings: 32
+	Selectable:
+		Bounds: 1067, 1067, 0, 0
+	SelectionDecorations:
+		VisualBounds: 1067, 1067, 0, 0
+	Targetable@CombatRole:
+		TargetTypes: Defenses
+	AutoTargetPriority@Counter1:
+		ValidTargets: LightCavalry, RegularCavalry, HeavyCavalry, Support
+		Priority: 4
+		
+CSTLWLL:
+	Inherits: ^Wall
+	Inherits@Hitshape: ^1x1Shape
+	Valued:
+		Cost: 350
+	CustomSellValue:
+		Value: 0
+	Tooltip:
+		Name: Castle Wall
+	Health:
+		HP: 65000
+	Armor:
+		Type: Concrete
+	BlocksProjectiles:
+	Building:
+	RenderSprites:
+		PlayerPalette: raplayer
+		-Palette:
+	SoundOnDamageTransition:
+		DestroyedSounds: crumble.aud
+	LineBuild:
+		NodeTypes: concrete
+	LineBuildNode:
+		Types: concrete
+	WithWallSpriteBody:
+		Type: concrete
+	Crushable:
+		CrushClasses: heavywall
+		
+WDWLL:
+	Inherits: ^Wall
+	Inherits@Hitshape: ^1x1Shape
+	Valued:
+		Cost: 150
+	CustomSellValue:
+		Value: 0
+	Tooltip:
+		Name: Palisades 
+	Buildable:
+		Description: Palisades. Nothing else.\n\n\n
+		BuildPaletteOrder: 40
+		Queue: MMilitary.GDI, MMilitary.Nod, MMilitary.SUL
+		BuildDurationModifier: 40
+		IconPalette: raicon
+	Health:
+		HP: 30000
+	Armor:
+		Type: HeavyBuilding
+	RenderSprites:
+		Palette: ra
+		PlayerPalette: raplayer
+	LineBuild:
+		Range: 11
+		NodeTypes: Wood
+	LineBuildNode:
+		Types: Wood
+	WithWallSpriteBody:
+		Type: wood
+	Crushable:
+		CrushClasses: wall
+	Building:
+		Adjacent: 12
+		BuildSounds: shovel.aud

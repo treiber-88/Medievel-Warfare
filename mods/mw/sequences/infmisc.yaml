@@ -1,0 +1,828 @@
+e8farmer:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: e8farmer.shp
+		Start: 122
+		Facings: 8
+	stand:
+		Filename: e8farmer.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: e8farmer.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	harvest:
+		Filename: e8farmer.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	dock:
+		Filename: e8farmer.shp
+		Start: 320
+		Length: 21
+		Tick: 80
+	dock-loop:
+		Filename: e8farmer.shp
+		Start: 341
+	empty-move:
+		Filename: e8farmer.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	empty-idle:
+		Filename: e8farmer.shp
+		Start: 122
+		Facings: 8
+	empty-harvest:
+		Filename: e8farmer.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	full-run:
+		Filename: e8farmer.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	full-idle:
+		Filename: e8farmer.shp
+		Start: 312
+		Facings: 8
+	full-harvest:
+		Filename: e8farmer.shp
+		Start: 256
+		Facings: 8
+		Length: 7
+		Tick: 100  
+	die1:
+		Filename: e8farmer.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: e8farmer.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: e8farmer.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: farmericon.shp
+		Offset: 0,0,0
+		
+
+hunter:
+	Defaults:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		TilesetFilenames:
+			TEMPERAT: hunter.tem
+			WINTER: hunter.win
+			SNOW: hunter.sno
+			DESERT: hunter.des
+			JUNGLE: hunter.tem
+			INTERIOR: hunter.tem
+		Start: 122
+		Facings: 8
+	run:
+		TilesetFilenames:
+			TEMPERAT: hunter.tem
+			WINTER: hunter.win
+			SNOW: hunter.sno
+			DESERT: hunter.des
+			JUNGLE: hunter.tem
+			INTERIOR: hunter.tem
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		TilesetFilenames:
+			TEMPERAT: hunter.tem
+			WINTER: hunter.win
+			SNOW: hunter.sno
+			DESERT: hunter.des
+			JUNGLE: hunter.tem
+			INTERIOR: hunter.tem
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	shoot2:
+		TilesetFilenames:
+			TEMPERAT: hunter.tem
+			WINTER: hunter.win
+			SNOW: hunter.sno
+			DESERT: hunter.des
+			JUNGLE: hunter.tem
+			INTERIOR: hunter.tem
+		Tick: 150
+		Start: 190
+		Length: 8
+		Facings: 8
+	die1:
+		TilesetFilenames:
+			TEMPERAT: hunter.tem
+			WINTER: hunter.win
+			SNOW: hunter.sno
+			DESERT: hunter.des
+			JUNGLE: hunter.tem
+			INTERIOR: hunter.tem
+		Start: 132
+		Length: 15
+		Tick: 80
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		TilesetFilenames:
+			TEMPERAT: hunter.tem
+			WINTER: hunter.win
+			SNOW: hunter.sno
+			DESERT: hunter.des
+			JUNGLE: hunter.tem
+			INTERIOR: hunter.tem
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		TilesetFilenames:
+			TEMPERAT: hunter.tem
+			WINTER: hunter.win
+			SNOW: hunter.sno
+			DESERT: hunter.des
+			JUNGLE: hunter.tem
+			INTERIOR: hunter.tem
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+
+
+
+mwlumber:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwlumber.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwlumber.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwlumber.shp
+		Start: 135
+		Facings: 8
+	attack:
+		Filename: mwlumber.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 80
+	die1:
+		Filename: mwlumber.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwlumber.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwlumber.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	standwood:
+		Filename: mwlumbersaw.shp
+		Start: 146
+		Facings: 8
+	runwood:
+		Filename: mwlumbersaw.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	attackwood:
+		Filename: mwlumbersaw.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 120
+	idle:
+		Filename: sulm4.shp
+		Start: 0 
+        
+        
+bummler:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: bummler.shp
+		Start: 122
+		Facings: 8
+	stand:
+		Filename: bummler.shp
+		Start: 122
+		Facings: 8
+	move:
+		Filename: bummler.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	harvest:
+		Filename: bummler.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	dock:
+		Filename: bummler.shp
+		Start: 195
+		Length: 15
+		Tick: 80
+	dock-loop:
+		Filename: bummler.shp
+		Start: 211
+	die1:
+		Filename: bummler.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: bummler.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: bummler.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: bummlericon.shp
+		Offset: 0,0,0
+		
+baumei:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: baumei.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: baumei.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	runfast:
+		Filename: baumei.shp
+		Start: 254
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: baumei.shp
+		Tick: 150
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: baumei.shp
+		Tick: 100
+		Start: 190
+		Length: 35
+	idle2:
+		Filename: baumei.shp
+		Tick: 100
+		Start: 222
+		Length: 32
+	die1:
+		Filename: baumei.shp
+		Start: 130
+		Length: 17
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: baumei.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: baumei.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne5icon.shp
+		
+
+newe1:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: newe1.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: newe1.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: newe1.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: newe1.shp
+		Tick: 100
+		Start: 211
+		Length: 21
+	idle2:
+		Filename: newe1.shp
+		Tick: 100
+		Start: 190
+		Length: 22
+	die1:
+		Filename: newe1.shp
+		Start: 130
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: newe1.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: newe1.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+		
+mwcivcom:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	panic-stand:
+		Filename: mwcivcom.shp
+		Start: 122
+		Facings: 8
+	panic-run:
+		Filename: mwcivcom.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	stand:
+		Filename: mwcivcom.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: mwcivcom.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: mwcivcom.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	idle:
+		Filename: mwcivcom.shp
+		Start: 122
+		Facings: 8
+	die1:
+		Filename: mwcivcom.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwcivcom.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwcivcom.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	idle1:
+		Filename: mwcivcom.shp
+		Start: 190
+		Length: 18
+		Tick: 100
+	idle2:
+		Filename: mwcivcom.shp
+		Start: 209
+		Length: 18
+		Tick: 100
+	idle3:
+		Filename: mwcivcom.shp
+		Start: 228
+		Length: 38
+		Tick: 100
+	idle4:
+		Filename: mwcivcom.shp
+		Start: 267
+		Length: 38
+		Tick: 100
+	idle5:
+		Filename: mwcivcom.shp
+		Start: 306
+		Length: 38
+		Tick: 100
+	idle6:
+		Filename: mwcivcom.shp
+		Start: 345
+		Length: 38
+		Tick: 100
+           
+shopworker:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: shopworker.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: shopworker.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	repair:
+		Filename: shopworker.shp
+		Start: 573
+		Length: 7
+		Facings: 8
+		Tick: 150
+	idle1:
+		Filename: shopworker.shp
+		Start: 219
+		Length: 59
+		Tick: 60
+	idle2:
+		Filename: shopworker.shp
+		Start: 278
+		Length: 59
+		Tick: 60
+	idle3:
+		Filename: shopworker.shp
+		Start: 337
+		Length: 59
+		Tick: 60
+	idle4:
+		Filename: shopworker.shp
+		Start: 396
+		Length: 59
+		Tick: 60
+	idle5:
+		Filename: shopworker.shp
+		Start: 455
+		Length: 59
+		Tick: 60
+	idle6:
+		Filename: shopworker.shp
+		Start: 514
+		Length: 59
+		Tick: 60
+	die1:
+		Filename: shopworker.shp
+		Start: 155
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: shopworker.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: shopworker.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+		
+sulshopworker:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulshopworker.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: sulshopworker.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	repair:
+		Filename: sulshopworker.shp
+		Start: 573
+		Length: 7
+		Facings: 8
+		Tick: 150
+	idle1:
+		Filename: sulshopworker.shp
+		Start: 219
+		Length: 59
+		Tick: 60
+	idle2:
+		Filename: sulshopworker.shp
+		Start: 278
+		Length: 59
+		Tick: 60
+	idle3:
+		Filename: sulshopworker.shp
+		Start: 337
+		Length: 59
+		Tick: 60
+	idle4:
+		Filename: sulshopworker.shp
+		Start: 396
+		Length: 59
+		Tick: 60
+	idle5:
+		Filename: sulshopworker.shp
+		Start: 455
+		Length: 59
+		Tick: 60
+	idle6:
+		Filename: sulshopworker.shp
+		Start: 514
+		Length: 59
+		Tick: 60
+	die1:
+		Filename: sulshopworker.shp
+		Start: 155
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulshopworker.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulshopworker.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+		
+deathdealer:
+	stand:
+		Filename: deathdealer.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: deathdealer.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	idle1:
+		Filename: deathdealer.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: deathdealer.shp
+		Start: 130
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: deathdealer.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: deathdealer.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+ 

@@ -1,0 +1,496 @@
+﻿^BaseWorld:
+	Inherits: ^Palettes
+	ScreenMap:
+	ActorMap:
+	Selection:
+	ControlGroups:
+	MusicPlaylist:
+		VictoryMusic: win1
+		DefeatMusic: nod_map1
+	DebugVisualizations:
+	TerrainRenderer:
+	TerrainGeometryOverlay:
+	ShroudRenderer:
+		ShroudVariants: typea, typeb, typec, typed
+		FogVariants: typea, typeb, typec, typed
+		OverrideFullShroud: full
+		OverrideFullFog: full
+	Locomotor@MWFOOT:
+		Name: mw-foot
+		Crushes: crate
+		SharesCell: true
+		TerrainSpeeds:
+			Clear: 90
+			Rough: 80
+			Road: 100
+			Tiberium: 60
+				PathingCost: 350
+			BlueTiberium: 60
+				PathingCost: 350
+			Crops: 75
+				PathingCost: 300
+			Wood: 75
+				PathingCost: 300
+			Loot: 75
+			Beach: 80
+			Corruption: 80
+	Locomotor@MWMEDIEVAL:
+		Name: mw-medieval
+		Crushes: crate
+		SharesCell: true
+		TerrainSpeeds:
+			Clear: 90
+			Rough: 80
+			Road: 100
+			Tiberium: 60
+				PathingCost: 150
+			BlueTiberium: 60
+				PathingCost: 150
+			Crops: 75
+				PathingCost: 150
+			Wood: 75
+				PathingCost: 150
+			Loot: 75
+			Beach: 80
+			Corruption: 75
+	Locomotor@MWCIVILIANFOOT:
+		Name: mw-civilian
+		SharesCell: true
+		TerrainSpeeds:
+			Clear: 90
+			Rough: 80
+			Road: 100
+			Tiberium: 60
+				PathingCost: 350
+			BlueTiberium: 60
+				PathingCost: 350
+			Crops: 75
+				PathingCost: 300
+			Wood: 75
+				PathingCost: 300
+			Loot: 75
+			Beach: 80
+			Corruption: 80
+	Locomotor@MWMEDIEVALNC:
+		Name: mw-medieval-nc
+		SharesCell: true
+		TerrainSpeeds:
+			Clear: 90
+			Rough: 80
+			Road: 100
+			Tiberium: 60
+				PathingCost: 150
+			BlueTiberium: 60
+				PathingCost: 150
+			Crops: 75
+				PathingCost: 150
+			Wood: 75
+				PathingCost: 150
+			Loot: 75
+			Beach: 80
+			Corruption: 75
+	Locomotor@MWSIEGE:
+		Name: mw-siege
+		Crushes: crate
+		TerrainSpeeds:
+			Clear: 90
+			Rough: 80
+			Road: 100
+			Tiberium: 60
+				PathingCost: 150
+			BlueTiberium: 60
+				PathingCost: 150
+			Crops: 75
+				PathingCost: 150
+			Wood: 75
+				PathingCost: 150
+			Loot: 75
+			Beach: 80
+			Corruption: 75
+	Locomotor@MWCAVALRY:
+		Name: mw-cavalry
+		Crushes: crate, infantry
+		TerrainSpeeds:
+			Clear: 90
+			Rough: 80
+			Road: 100
+			Tiberium: 60
+				PathingCost: 150
+			BlueTiberium: 60
+				PathingCost: 150
+			Crops: 75
+				PathingCost: 150
+			Wood: 75
+				PathingCost: 150
+			Loot: 75
+			Beach: 80
+			Corruption: 75
+	Locomotor@MWCAVALRYNC:
+		Name: mw-cavalry-nc
+		TerrainSpeeds:
+			Clear: 90
+			Rough: 80
+			Road: 100
+			Tiberium: 60
+				PathingCost: 150
+			BlueTiberium: 60
+				PathingCost: 150
+			Crops: 75
+				PathingCost: 150
+			Wood: 75
+				PathingCost: 150
+			Loot: 75
+			Beach: 80
+			Corruption: 75
+	Locomotor@MWCAVALRYFAST:
+		Name: mw-cavalry-fast
+		TerrainSpeeds:
+			Clear: 70
+			Rough: 35
+			Road: 100
+			Tiberium: 35
+			BlueTiberium: 35
+			Beach: 35
+	Locomotor@MWBATTERINGRAM:
+		Name: mw-battering-ram
+		Crushes: wall, heavywall, crate, infantry
+		TerrainSpeeds:
+			Clear: 90
+			Rough: 80
+			Road: 100
+			Tiberium: 60
+				PathingCost: 150
+			BlueTiberium: 60
+				PathingCost: 150
+			Crops: 75
+				PathingCost: 150
+			Wood: 75
+				PathingCost: 150
+			Loot: 75
+			Beach: 80
+			Corruption: 75
+	Locomotor@MWRAMCAVALRY:
+		Name: mw-ram-cavalry
+		Crushes: wall, heavywall, crate, infantry, cavalry
+		TerrainSpeeds:
+			Clear: 90
+			Rough: 80
+			Road: 100
+			Tiberium: 60
+				PathingCost: 150
+			BlueTiberium: 60
+				PathingCost: 150
+			Crops: 75
+				PathingCost: 150
+			Wood: 75
+				PathingCost: 150
+			Loot: 75
+			Beach: 80
+			Corruption: 75
+	Locomotor@MWSTATIC:
+		Name: mw-static
+		Crushes: crate
+		SharesCell: true
+		TerrainSpeeds:
+			Clear: 1
+			Rough: 1
+			Road: 1
+			Tiberium: 1
+			BlueTiberium: 1
+			Beach: 1
+	Locomotor@MWFARMER:
+		Name: mw-farmer
+		Crushes: crate
+		SharesCell: true
+		TerrainSpeeds:
+			Clear: 90
+			Rough: 80
+			Road: 100
+			Tiberium: 60
+				PathingCost: 150
+			BlueTiberium: 60
+				PathingCost: 150
+			Crops: 100
+			Wood: 100
+			Loot: 75
+			Beach: 80
+			Corruption: 75
+	Locomotor@MWHARVESTER:
+		Name: mw-harvester
+		Crushes: crate
+		TerrainSpeeds:
+			Clear: 90
+			Rough: 80
+			Road: 100
+			Tiberium: 100
+			BlueTiberium: 100
+			Crops: 75
+				PathingCost: 150
+			Wood: 75
+				PathingCost: 150
+			Loot: 75
+			Beach: 80
+			Corruption: 75
+	Locomotor@MWGHOST:
+		Name: mw-ghost
+		SharesCell: true
+		TerrainSpeeds:
+			Clear: 100
+			Rough: 100
+			Road: 100
+			Tiberium: 100
+			BlueTiberium: 100
+			Crops: 100
+			Wood: 100
+			Loot: 100
+			Beach: 100
+			Rock: 100
+			River: 100
+			Water: 100
+			Corruption: 100
+	Faction@Random:
+		Name: Any
+		InternalName: Random
+		RandomFactionMembers: gdi, nod, sul, ded
+		Description: Select a random faction.
+	Faction@gdi:
+		Name: King
+		InternalName: gdi
+		Description: Gabriel Dardanus the first (GDI)
+	Faction@nod:
+		Name: Baron
+		InternalName: nod
+		Description: Baron Hodsworth Noddingen (Nod)
+	Faction@sul:
+		Name: Sultan
+		InternalName: sul
+		Description: Sultan Cem Rashid il-Nuredin (Scrin)
+	Faction@ded:
+		Name: Undead
+		InternalName: ded
+		Description: They were forgotton
+	ResourceRenderer:
+		ResourceTypes:
+			Iron:
+				Sequences: iron1, iron2, iron3, iron4, iron5, iron6, iron7, iron8, iron9, iron10, iron11, iron12
+				Palette: ra
+				Name: Iron
+			Gold:
+				Sequences: gold1, gold2, gold3, gold4, gold5, gold6, gold7, gold8, gold9, gold10
+				Palette: ra
+				Name: Gold
+			Crops:
+				Sequences: crop1, crop2, crop3, crop4, crop5, crop6, crop7, crop8, crop9, crop10, crop11
+				Palette: grain
+				Name: Crops
+			Grains:
+				Sequences: grain1, grain2, grain3, grain4, grain5, grain6, grain7
+				Palette: grain
+				Name: Grain
+			Corn:
+				Sequences: corn1, corn2, corn3, corn4, corn5, corn6, corn7, corn8, corn9, corn10, corn11
+				Palette: grain
+				Name: Corn
+			Guns:
+				Sequences: guns1, guns2, guns3, guns4, guns5, guns6
+				Palette: mwcivilian
+				Name: Loot
+			Wood:
+				Sequences: wood1, wood2, wood3, wood4, wood5, wood6, wood7
+				Palette: ra
+				Name: Chopped Wood
+			Goods:
+				Sequences: goods1, goods2, goods3, goods4, goods5
+				Palette: mwcivilian
+				Name: Goods
+			Lumber:
+				Sequences: reslumb1, reslumb2, reslumb3, reslumb4, reslumb5, reslumb6
+				Palette: mwcivilian
+				Name: Lumber
+	ResourceRenderer@Corruption:
+		ResourceTypes:
+			Corruption:
+				Sequences: corrupt1, corrupt2, corrupt3, corrupt4, corrupt5, corrupt6, corrupt7, corrupt8, corrupt9
+				Palette: alphagrey
+				Name: Corruption
+   
+
+World:
+	Inherits: ^BaseWorld
+	ChatCommands:
+	DevCommands:
+	PlayerCommands:
+	HelpCommand:
+	ScreenShaker:
+	BuildingInfluence:
+
+	ProductionQueueFromSelection:
+		ProductionTabsWidget: PRODUCTION_TABS
+	SmudgeLayer@SCORCH:
+		Type: Scorch
+		Sequence: scorches
+		SmokeChance: 50
+	SmudgeLayer@CRATER:
+		Type: Crater
+		Sequence: craters
+	ResourceLayer:
+		ResourceTypes:
+			Iron:
+				ResourceIndex: 1
+				TerrainType: Tiberium
+				AllowedTerrainTypes: Clear, Road
+				MaxDensity: 12
+			Gold:
+				ResourceIndex: 2
+				TerrainType: BlueTiberium
+				AllowedTerrainTypes: Clear, Road
+				MaxDensity: 12
+			Crops:
+				ResourceIndex: 3
+				TerrainType: Crops
+				AllowedTerrainTypes: Clear, Road
+				MaxDensity: 12
+			Grains:
+				ResourceIndex: 4
+				TerrainType: Crops
+				AllowedTerrainTypes: Clear, Road
+				MaxDensity: 12
+			Corn:
+				ResourceIndex: 9
+				TerrainType: Crops
+				AllowedTerrainTypes: Clear, Road
+				MaxDensity: 12
+			Guns:
+				ResourceIndex: 5
+				TerrainType: Loot
+				AllowedTerrainTypes: Clear, Road
+				MaxDensity: 6
+			Wood:
+				ResourceIndex: 6
+				TerrainType: Wood
+				AllowedTerrainTypes: Clear, Road
+				MaxDensity: 7
+			Goods:
+				ResourceIndex: 7
+				TerrainType: Loot
+				AllowedTerrainTypes: Clear, Road
+				MaxDensity: 5
+			Lumber:
+				ResourceIndex: 8
+				TerrainType: Wood
+				AllowedTerrainTypes: Clear, Road
+				MaxDensity: 6
+			Corruption:
+				ResourceIndex: 10
+				TerrainType: Corruption
+				AllowedTerrainTypes: Clear, Road
+				MaxDensity: 1
+	ResourceClaimLayer:
+	WarheadDebugOverlay:
+	CustomTerrainDebugOverlay:
+	MapCreeps:
+	SpawnMapActors:
+	MapStartingLocations:
+	CreateMapPlayers:
+	MapBuildRadius:
+		AllyBuildRadiusCheckboxDisplayOrder: 4
+		BuildRadiusCheckboxDisplayOrder: 5
+		BuildRadiusCheckboxEnabled: True
+		BuildRadiusCheckboxLocked: True
+		BuildRadiusCheckboxVisible: False
+	MapOptions:
+		ShortGameCheckboxDisplayOrder: 2
+		TechLevelDropdownDisplayOrder: 2
+		GameSpeedDropdownDisplayOrder: 3
+		ShortGameCheckboxEnabled: True
+		ShortGameCheckboxVisible: True
+		TechLevelDropdownLocked: True
+		TechLevelDropdownVisible: False
+	#LuaScript:
+	#	Scripts: Peasants.lua
+	StartingUnits@minimum:
+		Class: medieval
+		ClassName: Supply Wagon Only
+		Factions: gdi, nod, sul
+		BaseActor: factnew
+	StartingUnits@minimumdead:
+		Class: medieval
+		ClassName: Supply Wagon Only
+		Factions: ded
+		SupportActors: preycolyte,preycolyte, preycolyte
+		BaseActor: ziggurat1
+	StartingUnits@dead:
+		Class: medieval2
+		ClassName: Normal Start
+		Factions: ded
+		BaseActor: ziggurat1
+		SupportActors: preycolyte,preycolyte, preycolyte, preycolyte
+		InnerSupportRadius: 4
+		OuterSupportRadius: 5
+	StartingUnits@2:
+		Class: medieval3
+		ClassName: Well Populated
+		Factions: ded
+		BaseActor: ziggurat1
+		SupportActors: preycolyte,preycolyte, preycolyte ,preycolyte, preycolyte
+		InnerSupportRadius: 4
+		OuterSupportRadius: 5
+	StartingUnits@3:
+		Class: medieval4
+		ClassName: Over Populated
+		Factions: ded
+		BaseActor: ziggurat1
+		SupportActors: preycolyte,preycolyte, preycolyte ,preycolyte, preycolyte ,preycolyte, preycolyte
+		InnerSupportRadius: 4
+		OuterSupportRadius: 5
+	StartingUnits@medium:
+		Class: medieval2
+		ClassName: Quick Start
+		Factions: gdi, nod, sul
+		BaseActor: factnew
+		SupportActors: mwwand1,mwwand2,mwwand3,mwwand4,mwwand5
+		InnerSupportRadius: 4
+		OuterSupportRadius: 5
+	StartingUnits@bunch:
+		Class: medieval3
+		ClassName: Well Populated
+		Factions: gdi, nod, sul
+		BaseActor: factnew
+		SupportActors: mwwand1,mwwand2,mwwand3,mwwand4, mwwand5, mwwand6, mwwand10, mwwand11, mwwand12,mwwand1,mwwand2,mwwand3
+		InnerSupportRadius: 4
+		OuterSupportRadius: 5
+	StartingUnits@maximum:
+		Class: medieval4
+		ClassName: Over Populated
+		Factions: gdi, nod, sul
+		BaseActor: factnew
+		SupportActors: mwwand1,mwwand2,mwwand3,mwwand4, mwwand5, mwwand6, mwwand10, mwwand11, mwwand12,mwwand1,mwwand2,mwwand3, mwwand5, mwwand6, mwwand10, mwwand11
+		InnerSupportRadius: 4
+		OuterSupportRadius: 5
+	SpawnStartingUnits:
+		StartingUnitsClass: medieval2
+	CrateSpawner:
+		Minimum: 0
+		Maximum: 2
+		SpawnInterval: 3000
+		WaterChance: 0
+		InitialSpawnDelay: 1000
+		CrateActors: fireplace
+	PathFinder:
+	ValidateOrder:
+	DebugPauseState:
+	ColorPickerManager:
+		PreviewActor: fact.colorpicker
+		PresetColors: F21818, FF7A22, F2BC18, F8D3B3, CDF291, DAF218, 18F26F, 12B572, F279E6, 502048, 391D1D, BA18F2, F218BC, 1821F2, 328DFF, 78DBF8
+	ObjectivesPanel:
+		PanelName: SKIRMISH_STATS
+	RadarPings:
+	LoadWidgetAtGameStart:
+		ShellmapRoot: MENU_BACKGROUND
+
+EditorWorld:
+	Inherits: ^BaseWorld
+	EditorActorLayer:
+	EditorResourceLayer:
+	EditorCursorLayer:
+	LoadWidgetAtGameStart:

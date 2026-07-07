@@ -1,0 +1,2871 @@
+		
+mwcivll:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwcivll.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwcivll.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwcivll.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwcivll.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwcivll.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwcivll.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwcivll.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	idle1:
+		Filename: mwcivll.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+		Facings: 8
+	talking:
+		Filename: mwcivll.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+mwciv1:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv1.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv1.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv1.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv1.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwciv1.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwciv1.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwciv1.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: mwciv1.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: mwciv1.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: mwciv1.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: mwciv1.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: mwciv1.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: mwciv1.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: mwciv1.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: mwciv1.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: mwciv1.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+mwciv2:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv2.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv2.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv2.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv2.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwciv2.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwciv2.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwciv2.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: mwciv2.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: mwciv2.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: mwciv2.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: mwciv2.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: mwciv2.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: mwciv2.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: mwciv2.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: mwciv2.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: mwciv2.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+mwciv3:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv3.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv3.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv3.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv3.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwciv3.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwciv3.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwciv3.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: mwciv3.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: mwciv3.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: mwciv3.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: mwciv3.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: mwciv3.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: mwciv3.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: mwciv3.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: mwciv3.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: mwciv3.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+		
+mwciv4:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv4.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv4.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv4.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv4.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwciv4.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwciv4.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwciv4.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: mwciv4.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: mwciv4.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: mwciv4.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: mwciv4.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: mwciv4.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: mwciv4.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: mwciv4.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: mwciv4.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: mwciv4.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+mwciv5:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv5.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv5.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv5.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv5.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwciv5.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwciv5.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwciv5.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: mwciv5.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: mwciv5.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: mwciv5.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: mwciv5.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: mwciv5.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: mwciv5.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: mwciv5.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: mwciv5.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: mwciv5.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+mwciv6:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv6.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv6.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv6.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv6.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwciv6.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwciv6.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwciv6.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: mwciv6.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: mwciv6.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: mwciv6.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: mwciv6.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: mwciv6.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: mwciv6.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: mwciv6.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: mwciv6.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: mwciv6.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+nobl1:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: nobl1.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: nobl1.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: nobl1.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: nobl1.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: nobl1.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: nobl1.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: nobl1.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	idle1:
+		Filename: nobl1.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: nobl1.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: nobl1.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: nobl1.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: nobl1.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: nobl1.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: nobl1.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: nobl1.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: nobl1.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+nobl2:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: nobl2.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: nobl2.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: nobl2.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: nobl2.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: nobl2.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: nobl2.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: nobl2.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	idle1:
+		Filename: nobl2.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: nobl2.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: nobl2.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: nobl2.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: nobl2.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: nobl2.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: nobl2.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: nobl2.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: nobl2.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+nobl3:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: nobl3.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: nobl3.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: nobl3.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: nobl3.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: nobl3.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: nobl3.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: nobl3.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	idle1:
+		Filename: nobl3.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: nobl3.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: nobl3.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: nobl3.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: nobl3.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: nobl3.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: nobl3.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: nobl3.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: nobl3.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+nobl4:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: nobl4.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: nobl4.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: nobl4.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: nobl4.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: nobl4.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: nobl4.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: nobl4.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	idle1:
+		Filename: nobl4.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: nobl4.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: nobl4.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: nobl4.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: nobl4.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: nobl4.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: nobl4.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: nobl4.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: nobl4.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+mwciv7:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv7.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv7.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv7.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv7.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwciv7.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwciv7.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwciv7.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: mwciv7.shp
+		Start: 220
+		Length: 31
+		Tick: 100
+	idle2:
+		Filename: mwciv7.shp
+		Start: 252
+		Length: 31
+		Tick: 100
+	idle3:
+		Filename: mwciv7.shp
+		Start: 284
+		Length: 16
+		Facings: 8
+		Tick: 100
+		
+mwciv8:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv8.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv8.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv8.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv8.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwciv8.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwciv8.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwciv8.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idlestand:
+		Filename: mwciv8.shp
+		Start: 219
+		Facings: 8
+		Length: 14
+		Tick: 100
+	idle1:
+		Filename: mwciv8.shp
+		Start: 332
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: mwciv8.shp
+		Start: 349
+		Length: 15
+		Tick: 100
+		
+mwciv9:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv9.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv9.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv9.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv9.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwciv9.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwciv9.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwciv9.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: mwciv9.shp
+		Start: 219
+		Length: 58
+		Tick: 60
+	idle2:
+		Filename: mwciv9.shp
+		Start: 278
+		Length: 58
+		Tick: 60
+	idle3:
+		Filename: mwciv9.shp
+		Start: 337
+		Length: 58
+		Tick: 60
+	idle4:
+		Filename: mwciv9.shp
+		Start: 396
+		Length: 58
+		Tick: 60
+	idle5:
+		Filename: mwciv9.shp
+		Start: 455
+		Length: 58
+		Tick: 60
+	idle6:
+		Filename: mwciv9.shp
+		Start: 514
+		Length: 58
+		Tick: 60
+		
+mwciv10:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv10.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv10.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv10.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv10.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwciv10.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwciv10.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwciv10.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	idle1:
+		Filename: mwciv10.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: mwciv10.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: mwciv10.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: mwciv10.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: mwciv10.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: mwciv10.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: mwciv10.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: mwciv10.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: mwciv10.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+mwciv11:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv11.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv11.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv11.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv11.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwciv11.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwciv11.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwciv11.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	idle1:
+		Filename: mwciv11.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: mwciv11.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: mwciv11.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: mwciv11.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: mwciv11.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: mwciv11.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: mwciv11.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: mwciv11.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: mwciv11.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+mwciv12:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: mwciv12.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: mwciv12.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: mwciv12.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: mwciv12.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: mwciv12.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: mwciv12.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: mwciv12.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	idle1:
+		Filename: mwciv12.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: mwciv12.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: mwciv12.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: mwciv12.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: mwciv12.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: mwciv12.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: mwciv12.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: mwciv12.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: mwciv12.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+
+sulciv1:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulciv1.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: sulciv1.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: sulciv1.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: sulciv1.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: sulciv1.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulciv1.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulciv1.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: sulciv1.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: sulciv1.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: sulciv1.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: sulciv1.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: sulciv1.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: sulciv1.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: sulciv1.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: sulciv1.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: sulciv1.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+sulciv2:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulciv2.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: sulciv2.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: sulciv2.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: sulciv2.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: sulciv2.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulciv2.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulciv2.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: sulciv2.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: sulciv2.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: sulciv2.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: sulciv2.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: sulciv2.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: sulciv2.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: sulciv2.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: sulciv2.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: sulciv2.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+sulciv3:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulciv3.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: sulciv3.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: sulciv3.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: sulciv3.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: sulciv3.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulciv3.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulciv3.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: sulciv3.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: sulciv3.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: sulciv3.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: sulciv3.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: sulciv3.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: sulciv3.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: sulciv3.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: sulciv3.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: sulciv3.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+sulciv4:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulciv4.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: sulciv4.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: sulciv4.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: sulciv4.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: sulciv4.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulciv4.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulciv4.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: sulciv4.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: sulciv4.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: sulciv4.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: sulciv4.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: sulciv4.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: sulciv4.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: sulciv4.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: sulciv4.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: sulciv4.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+sulciv5:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulciv5.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: sulciv5.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: sulciv5.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: sulciv5.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: sulciv5.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulciv5.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulciv5.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: sulciv5.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: sulciv5.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: sulciv5.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: sulciv5.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: sulciv5.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: sulciv5.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: sulciv5.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: sulciv5.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: sulciv5.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+sulciv6:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulciv6.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: sulciv6.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: sulciv6.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: sulciv6.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: sulciv6.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulciv6.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulciv6.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: sulciv6.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: sulciv6.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: sulciv6.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: sulciv6.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: sulciv6.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: sulciv6.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: sulciv6.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: sulciv6.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: sulciv6.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+sulciv7:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulciv7.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: sulciv7.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: sulciv7.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: sulciv7.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: sulciv7.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulciv7.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulciv7.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: sulciv7.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: sulciv7.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: sulciv7.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: sulciv7.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: sulciv7.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: sulciv7.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: sulciv7.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: sulciv7.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: sulciv7.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+sulciv8:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulciv8.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: sulciv8.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: sulciv8.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: sulciv8.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: sulciv8.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulciv8.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulciv8.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: sulciv8.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: sulciv8.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: sulciv8.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: sulciv8.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: sulciv8.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: sulciv8.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: sulciv8.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: sulciv8.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: sulciv8.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+sulciv9:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulciv9.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: sulciv9.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: sulciv9.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: sulciv9.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: sulciv9.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulciv9.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulciv9.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: sulciv9.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: sulciv9.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: sulciv9.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: sulciv9.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: sulciv9.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: sulciv9.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: sulciv9.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: sulciv9.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: sulciv9.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+sulciv10:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulciv10.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: sulciv10.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: sulciv10.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: sulciv10.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: sulciv10.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulciv10.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulciv10.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: sulciv10.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: sulciv10.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: sulciv10.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: sulciv10.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: sulciv10.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: sulciv10.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: sulciv10.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: sulciv10.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: sulciv10.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8
+		
+sulciv11:
+	stunned:
+		Filename: sulm4.shp
+		Start: 312
+		Length: 2
+		Tick: 200
+	stand:
+		Filename: sulciv11.shp
+		Start: 146
+		Facings: 8
+	run:
+		Filename: sulciv11.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	panic-stand:
+		Filename: sulciv11.shp
+		Start: 135
+		Facings: 8
+	panic-run:
+		Filename: sulciv11.shp
+		Start: 65
+		Length: 8
+		Facings: 8
+		Tick: 100
+	die1:
+		Filename: sulciv11.shp
+		Start: 156
+		Length: 15
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: sulciv11.shp
+		Start: 187
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: sulciv11.shp
+		Start: 203
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: ne1icon.shp
+	idle1:
+		Filename: sulciv11.shp
+		Start: 219
+		Length: 17
+		Tick: 100
+	idle2:
+		Filename: sulciv11.shp
+		Start: 237
+		Length: 16
+		Tick: 100
+	idle3:
+		Filename: sulciv11.shp
+		Start: 254
+		Length: 16
+		Tick: 100
+	idle4:
+		Filename: sulciv11.shp
+		Start: 271
+		Length: 16
+		Tick: 100
+	idle5:
+		Filename: sulciv11.shp
+		Start: 288
+		Length: 26
+		Tick: 100
+	idle6:
+		Filename: sulciv11.shp
+		Start: 315
+		Length: 26
+		Tick: 100
+	idle7:
+		Filename: sulciv11.shp
+		Start: 315
+		Length: 15
+		Tick: 100
+	idle8:
+		Filename: sulciv11.shp
+		Start: 258
+		Length: 15
+		Tick: 100
+	talking:
+		Filename: sulciv11.shp
+		Start: 374
+		Length: 34
+		Tick: 100
+		Facings: 8

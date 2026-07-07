@@ -1,0 +1,443 @@
+prioarrow:
+	Left:
+		Filename: prioarrow.shp
+		Start: 1
+	Right:
+		Filename: prioarrow.shp
+		Start: 0
+
+hospnew:
+	idle:
+		Filename: hospnew.shp
+	damaged-idle:
+		Filename: hospnew.shp
+	make:
+		Filename: hospmake.shp
+		Length: *
+		Tick: 80
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbHOSP.tem
+			WINTER: mbHOSP.tem
+			SNOW: mbHOSP.sno
+			DESERT: mbHOSP.des
+			JUNGLE: mbHOSP.tem
+			INTERIOR: mbHOSP.tem
+		Length: *
+hospnew.husk:
+	idle:
+		Filename: hospnew.shp
+		Start: 2
+	bib:
+		TilesetFilenames:
+			TEMPERAT: mbHOSP.tem
+			WINTER: mbHOSP.tem
+			SNOW: mbHOSP.sno
+			DESERT: mbHOSP.des
+			JUNGLE: mbHOSP.tem
+			INTERIOR: mbHOSP.tem
+		Length: *
+	
+v19new:
+	idle:
+		Filename: oilnew.shp
+		Length: 28
+		Tick: 120
+	damaged-idle:
+		Filename: oilnew.shp
+		Start: 28
+		Length: 26
+		Tick: 120
+
+v19new.husk:
+	idle:
+		Filename: oilnew.shp
+		Start: 54
+		Length: 7
+		Tick: 170
+		
+explosion:
+	cannonsboulder:
+		Filename: cannonstrikeboulder.shp
+		Offset: 0,-60,0
+		Tick: 50
+	smokey:
+		Filename: smokey.shp
+	deadk1:
+		Filename: deadbody01.shp
+		Length: 26
+		Offset: 0,-120,0
+		ZOffset: 2048
+	rottk1:
+		Filename: deadbody01.shp
+		Length: 5
+		Tick: 3000
+		Start: 25
+		ZOffset: 0
+		Offset: 0,-120,0
+	deadk2:
+		Filename: deadbody02.shp
+		Length: 26
+		Offset: 0,-120,0
+		ZOffset: 2048
+	rottk2:
+		Filename: deadbody02.shp
+		Length: 5
+		Tick: 3000
+		Start: 25
+		ZOffset: 0
+		Offset: 0,-120,0
+	deadk3:
+		Filename: deadbody03.shp
+		Length: 26
+		Offset: 0,-120,0
+		ZOffset: 2048
+	rottk3:
+		Filename: deadbody03.shp
+		Length: 5
+		Tick: 3000
+		Start: 25
+		ZOffset: 0
+		Offset: 0,-120,0
+	kadavsmoke1:
+		Filename: smokey.shp
+	smalllight1:
+		Filename: lightningstrikes.shp
+		Start: 5
+		Length: 2
+		Tick: 100
+		Offset: 31,-114,0
+	smalllight2:
+		Filename: lightningstrikes.shp
+		Start: 8
+		Length: 2
+		Tick: 100
+		Offset: -31,-124,0
+	smalllight3:
+		Filename: lightningstrikes.shp
+		Start: 7
+		Tick: 100
+		Length: 2
+		Offset: -22,-58,0
+	largelight1:
+		Filename: lightningstrikes.shp
+		Length: 4
+		Tick: 150
+		Offset: 0,-84,0
+	fire1:
+		Filename: fire1.shp
+		Length: *
+		Offset: 0,-3
+		ZOffset: 1023
+	fire2:
+		Filename: fire2.shp
+		Length: *
+		Offset: 0,-3
+		ZOffset: 1023
+	fire3:
+		Filename: fire3.shp
+		Length: *
+		Offset: 0,-3
+		ZOffset: 1023
+	fire4:
+		Filename: fire4.shp
+		Length: *
+		Offset: 0,-3
+		ZOffset: 1023
+	dragonrot:
+		Filename: dragonrot.shp
+		Length: *
+		Offset: 0,-3
+		Tick: 800
+		ZOffset: 1023
+	balloonpop:
+		Filename: warballoonpop.shp
+		Length: *
+		Offset: 0,-24,0
+		Tick: 20
+		ZOffset: 1023
+	burninglarge:
+		Filename: burn-m.shp
+		idle:
+			Length: *
+			ZOffset: 512
+	giantskull:
+		Filename: giantskull.shp
+		BlendMode: Additive
+		Length: *
+		ZOffset: 10240
+		Tick: 50
+	summoning:
+		Filename: grim.shp
+		Length: 23
+		Start: 270
+		Tick: 40
+
+spear:	  
+	idle:
+		Filename: ross4.shp
+		Start: 150
+		Facings: 32
+  
+flamespit:	  
+	idle:
+		Filename: spitflame.shp
+		Facings: 32
+		
+siegearrow:	 
+	idle:
+		Filename: siege1.shp
+		Start: 313
+		Facings: 32
+	
+siegeboulder:	  
+	idle:
+		Filename: boulder.shp
+
+cantowboulder:	  
+	idle:
+		Filename: cannonboulder.shp
+	
+tribuboulder:	  
+	idle:
+		Filename: largeboulder.shp
+	
+smbllbolt:	 
+	idle:
+		Filename: smallaaballarrow.shp
+		Facings: 32
+
+e4arrow:	  
+	idle:
+		Filename: arrow.shp
+		Facings: 32
+
+firearrow:	  
+	idle:
+		Filename: arrow.shp
+		Start: 33
+		Facings: 32		
+		
+assassarrow:	  
+	idle:
+		Filename: thief.shp
+		Start: 267
+		Facings: 32
+		
+pips:
+	pip-crown:
+		Filename: pip-crown.shp
+		Length: *
+
+beacon:
+	cadaver:
+		Filename: corpseiconsmall.shp
+		Length: 9
+		Tick: 50
+		Offset: 0,-42  
+	cannonbeacon:
+		Filename: cannonstriceiconsmall.shp
+		Offset: 0,-42
+	lightbeacon:
+		Filename: lightniniconsmall.shp
+		Offset: 0,-42
+	trojanbeacon:
+		Filename: trojaniconsmall.shp
+		Offset: 0,-42
+	firestormbeacon:
+		Filename: firestormiconsmall.shp
+		Offset: 0,-42
+	strange:
+		Filename: davinciiconsmall.shp
+		Offset: 0,-42
+	gravebeacon:
+		Filename: gravebeacon.shp
+		Offset: 0,-42
+	coffinbeacon:
+		Filename: coffinbeacon.shp
+		Offset: 0,-42
+icon:
+	ddicon:
+		Filename: ddicon.shp
+	cadaver:
+		Filename: corpseicon.shp
+		Start:6
+	cannonstrike:
+		Filename: cannonstriceicon.shp
+	lightning:
+		Filename: lightninicon.shp
+	trojan:
+		Filename: trojanicon.shp
+	firestorm:
+		Filename: firestormicon.shp
+	strangedavinci:
+		Filename: davinciiconpower.shp
+	graveicon:
+		Filename: graveicon.shp
+	coffinicon:
+		Filename: coffinicon.shp
+	handaicon:
+		Filename: handaicon.shp
+	sulb2iconsmall:
+		Filename: sulb2iconsmall.shp
+	sulspballiconsmall:
+		Filename: sulspballiconsmall.shp
+	sulturnxlicon:
+		Filename: sulturnxlicon.shp
+	    
+placeholder:
+	idle:
+		Filename: ironore4.shp
+		Start: 9 
+	up:
+		Filename: ironore4.shp
+		Start: 9 
+	down:
+		Filename: ironore4.shp
+		Start: 9 
+		
+cannonstrike:
+	up:
+		Filename: ironore4.shp
+		Start: 9
+	down:
+		Filename: ironore4.shp
+		Start: 9
+
+lightningstrike:
+	up:
+		Filename: ironore4.shp
+		Start: 9
+	down:
+		Filename: ironore4.shp
+		Start: 9
+
+realdeath:
+	up:
+		Filename: ironore4.shp
+		Start: 9
+	down:
+		Filename: ironore4.shp
+		Start: 9
+
+selectioncircle:
+	active:
+		Filename: selectioncircle.shp
+		ZOffset: 1
+	idle:
+		Filename: selectioncircle.shp
+		Start: 1
+
+litning:
+	bright:
+		Filename: litning.shp
+		Length: 4
+		ZOffset: 1023
+	dim:
+		Filename: litning.shp
+		Start: 4
+		Length: 4
+		ZOffset: 1023
+        
+		
+trmr1: 
+	idle:
+		Filename: trmrwood.shp
+		Length: 20
+		Tick: 20
+trmr2: 
+	idle:
+		Filename: trmrwood.shp
+		Start: 20
+		Length: 20
+		Tick: 20
+trmr3: 
+	idle:
+		Filename: trmrwood.shp
+		Length: 20
+		Start: 40
+		Tick: 20
+trmr4: 
+	idle:
+		Filename: trmrstone.shp
+		Length: 20
+		Tick: 20
+trmr5: 
+	idle:
+		Filename: trmrstone.shp
+		Length: 20
+		Start: 20
+		Tick: 20
+trmr6: 
+	idle:
+		Filename: trmrlarge.shp
+		Length: 20
+		Tick: 20
+trmr7: 
+	idle:
+		Filename: trmrlarge.shp
+		Length: 20
+		Start: 20
+		Tick: 20
+trmr8: 
+	idle:
+		Filename: trmrfurnl.shp
+		Length: 20
+		Tick: 20
+trmr9: 
+	idle:
+		Filename: trmrfurnl.shp
+		Length: 20
+		Start: 20
+		Tick: 20
+trmr10: 
+	idle:
+		Filename: trmrfurnl.shp
+		Length: 20
+		Start: 40
+		Tick: 20
+trmr11: 
+	idle:
+		Filename: trmrfurnl.shp
+		Length: 20
+		Start: 60
+		Tick: 20
+trmr12: 
+	idle:
+		Filename: trmranvil.shp
+		Length: *
+		Tick: 20
+trmr13: 
+	idle:
+		Filename: trmrutils.shp
+		Length: 20
+		Tick: 20
+trmr14: 
+	idle:
+		Filename: trmrutils.shp
+		Length: 20
+		Start: 20
+		Tick: 20
+trmr15: 
+	idle:
+		Filename: trmrutils.shp
+		Length: 20
+		Start: 40
+		Tick: 20
+trmr16: 
+	idle:
+		Filename: trmrweapons.shp
+		Length: 20
+		Tick: 20
+trmr17: 
+	idle:
+		Filename: trmrweapons.shp
+		Length: 20
+		Start: 20
+		Tick: 20
+trmr18: 
+	idle:
+		Filename: trmrweapons.shp
+		Length: 20
+		Start: 40
+		Tick: 20

@@ -1,0 +1,14 @@
+WARNING: This command will automatically rewrite your mod rules.
+
+We strongly recommend that you have a backup of your mod rules, and 
+for best results, to use a Git client to review the line-by-line 
+changes and discard any unwanted side effects.
+
+Press y to continue, or any other key to cancel: Error: Utility application crashed. See utility.log for details
+Unhandled exception. System.InvalidOperationException: Cannot read keys when either application does not have a console or when console input has been redirected. Try Console.Read.
+   at System.ConsolePal.ReadKey(Boolean intercept)
+   at OpenRA.Mods.Common.UtilityCommands.UpdateModCommand.OpenRA.IUtilityCommand.Run(Utility utility, String[] args)
+   at OpenRA.Program.Run(String[] args)
+   at OpenRA.Program.Main(String[] args)
+
+Exit code: -532462766

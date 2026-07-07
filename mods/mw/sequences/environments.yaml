@@ -1,0 +1,239 @@
+treechopped1: #hybrid
+	Defaults:
+		ZOffset: -2024
+	make:
+		TilesetFilenames:
+			TEMPERAT: tree1anim.tem
+			WINTER: tree1anim.win
+			SNOW: tree1anim.sno
+			DESERT: tree1anim.des
+			JUNGLE: tree1anim.tem
+			INTERIOR: tree1anim.tem
+		Length: *
+		Tick: 80
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree1shop.tem
+			WINTER: tree1shop.win
+			SNOW: tree1shop.sno
+			DESERT: tree1shop.des
+			JUNGLE: tree1shop.tem
+			INTERIOR: tree1shop.tem
+		Start: 0
+	damaged-idle:
+		TilesetFilenames:
+			TEMPERAT: tree1shop.tem
+			WINTER: tree1shop.win
+			SNOW: tree1shop.sno
+			DESERT: tree1shop.des
+			JUNGLE: tree1shop.tem
+			INTERIOR: tree1shop.tem
+		Start: 1
+	crippled-idle:
+		TilesetFilenames:
+			TEMPERAT: tree1shop.tem
+			WINTER: tree1shop.win
+			SNOW: tree1shop.sno
+			DESERT: tree1shop.des
+			JUNGLE: tree1shop.tem
+			INTERIOR: tree1shop.tem
+		Start: 2
+
+treechopped2:
+	Defaults:
+		ZOffset: -2024
+	make:
+		TilesetFilenames:
+			TEMPERAT: tree2anim.tem
+			WINTER: tree2anim.win
+			SNOW: tree2anim.sno
+			DESERT: tree2anim.des
+			JUNGLE: tree2anim.tem
+			INTERIOR: tree2anim.tem
+		Length: *
+		Tick: 80
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree2shop.tem
+			WINTER: tree2shop.win
+			SNOW: tree2shop.sno
+			DESERT: tree2shop.des
+			JUNGLE: tree2shop.tem
+			INTERIOR: tree2shop.tem
+		Start: 0
+	damaged-idle:
+		TilesetFilenames:
+			TEMPERAT: tree2shop.tem
+			WINTER: tree2shop.win
+			SNOW: tree2shop.sno
+			DESERT: tree2shop.des
+			JUNGLE: tree2shop.tem
+			INTERIOR: tree2shop.tem
+		Start: 1
+	crippled-idle:
+		TilesetFilenames:
+			TEMPERAT: tree2shop.tem
+			WINTER: tree2shop.win
+			SNOW: tree2shop.sno
+			DESERT: tree2shop.des
+			JUNGLE: tree2shop.tem
+			INTERIOR: tree2shop.tem
+		Start: 2
+	
+treechopped3:
+	Defaults:
+		ZOffset: -2024
+	make:
+		TilesetFilenames:
+			TEMPERAT: tree3anim.tem
+			WINTER: tree3anim.win
+			SNOW: tree3anim.sno
+			DESERT: tree3anim.des
+			JUNGLE: tree3anim.tem
+			INTERIOR: tree3anim.tem
+		Length: *
+		Tick: 80
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree3shop.tem
+			WINTER: tree3shop.win
+			SNOW: tree3shop.sno
+			DESERT: tree3shop.des
+			JUNGLE: tree3shop.tem
+			INTERIOR: tree3shop.tem
+		Start: 0
+	damaged-idle:
+		TilesetFilenames:
+			TEMPERAT: tree3shop.tem
+			WINTER: tree3shop.win
+			SNOW: tree3shop.sno
+			DESERT: tree3shop.des
+			JUNGLE: tree3shop.tem
+			INTERIOR: tree3shop.tem
+		Start: 1
+	crippled-idle:
+		TilesetFilenames:
+			TEMPERAT: tree3shop.tem
+			WINTER: tree3shop.win
+			SNOW: tree3shop.sno
+			DESERT: tree3shop.des
+			JUNGLE: tree3shop.tem
+			INTERIOR: tree3shop.tem
+		Start: 2
+		
+treechopped4:
+	Defaults:
+		ZOffset: -2024
+	make:
+		TilesetFilenames:
+			TEMPERAT: tree4anim.tem
+			WINTER: tree4anim.win
+			SNOW: tree4anim.sno
+			DESERT: tree4anim.des
+			JUNGLE: tree4anim.tem
+			INTERIOR: tree4anim.tem
+		Length: *
+		Tick: 80
+	idle:
+		TilesetFilenames:
+			TEMPERAT: tree4shop.tem
+			WINTER: tree4shop.win
+			SNOW: tree4shop.sno
+			DESERT: tree4shop.des
+			JUNGLE: tree4shop.tem
+			INTERIOR: tree4shop.tem
+		Start: 0
+	damaged-idle:
+		TilesetFilenames:
+			TEMPERAT: tree4shop.tem
+			WINTER: tree4shop.win
+			SNOW: tree4shop.sno
+			DESERT: tree4shop.des
+			JUNGLE: tree4shop.tem
+			INTERIOR: tree4shop.tem
+		Start: 1
+	crippled-idle:
+		TilesetFilenames:
+			TEMPERAT: tree4shop.tem
+			WINTER: tree4shop.win
+			SNOW: tree4shop.sno
+			DESERT: tree4shop.des
+			JUNGLE: tree4shop.tem
+			INTERIOR: tree4shop.tem
+		Start: 2
+
+deerstand:
+	Defaults:
+		Offset: 0,-12
+		TilesetOverrides:
+			DESERT: TEMPERAT
+			WINTER: TEMPERAT
+			JUNGLE: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: deerstand.shp
+		Start: 0
+	idle2:
+		Filename: deerstand.shp
+		Start: 1
+	corputed1:
+		Filename: deerstand.shp
+		Start: 2
+	corputed2:
+		Filename: deerstand.shp
+		Start: 3
+	empty:
+		Filename: deerstand.shp
+		Start: 0
+		
+coppermine:
+	Defaults:
+		Offset: 0,-5
+		TilesetOverrides:
+			DESERT: TEMPERAT
+			INTERIOR: TEMPERAT
+	active:
+		Filename: cropmin.shp
+		Length: *
+		Tick: 80
+		Start: 0
+	idle:
+		Filename: cropmin.shp
+		Start: 0
+		
+mwlumbershack:
+	Defaults:
+		TilesetOverrides:
+			DESERT: TEMPERAT
+			INTERIOR: TEMPERAT
+	idle:
+		Filename: mwlumbershack.shp
+		Start: 0
+		Offset: 0,-12,0
+		
+ironmine:
+	Defaults:
+		TilesetOverrides:
+			DESERT: TEMPERAT
+			INTERIOR: TEMPERAT
+	active:
+		Filename: iromin.shp
+		Length: 29
+		Tick: 100
+		Start: 1
+	idle:
+		Filename: iromin.shp
+		Start: 0
+goldmine:
+	Defaults:
+		TilesetOverrides:
+			DESERT: TEMPERAT
+			INTERIOR: TEMPERAT
+	active:
+		Filename: golmin.shp
+		Length: 29
+		Tick: 100
+		Start: 1
+	idle:
+		Filename: golmin.shp
+		Start: 0

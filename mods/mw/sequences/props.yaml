@@ -1,0 +1,170 @@
+delbir:
+	idle:
+		Filename: nodstablebird.shp
+		Facings: 32
+		UseClassicFacingFudge: True
+	active:
+		Filename: nodstablebird.shp
+		Start: 32
+		Length: 7
+		Facings: 8
+		Tick: 80
+	icon:
+		Filename: c17icnh.shp
+	
+decor1:
+	idle:
+		Filename: deco1.shp
+	damaged-idle:
+		Filename: deco1.shp
+		Start: 1
+		
+decor2:
+	idle:
+		Filename: deco1.shp
+		Start: 2
+	damaged-idle:
+		Filename: deco1.shp
+		Start: 3
+		
+decor3:
+	idle:
+		Filename: deco1.shp
+		Start: 4
+	damaged-idle:
+		Filename: deco1.shp
+		Start: 4
+		
+decor4:
+	idle:
+		Filename: deco1.shp
+		Start: 5
+	damaged-idle:
+		Filename: deco1.shp
+		Start: 5
+
+decor5:
+	idle:
+		Filename: deco1.shp
+		Start: 6
+	damaged-idle:
+		Filename: deco1.shp
+		Start: 6
+		
+decor6:
+	idle:
+		Filename: deco1.shp
+		Start: 7
+	damaged-idle:
+		Filename: deco1.shp
+		Start: 7
+		
+decor7:
+	idle:
+		Filename: deco1.shp
+		Start: 8
+	damaged-idle:
+		Filename: deco1.shp
+		Start: 8
+		
+decor8:
+	idle:
+		Filename: deco2.shp
+	damaged-idle:
+		Filename: deco2.shp
+	
+decor9:
+	idle:
+		Filename: deco3.shp
+	damaged-idle:
+		Filename: deco3.shp
+		Start: 1
+		
+fireplace:
+	idle:
+		Filename: fireplace.shp
+		Start: 1
+		Length: 9 
+		Tick: 140
+	open:
+		Filename: fireplace.shp
+		Start: 10
+		Length: 28
+		Tick: 80
+	burnloop:
+		Filename: burn-l.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 512
+		Offset: 0, -3
+		
+prop1:
+	idle:
+		Filename: prop1.shp
+		Start: 59
+	make:
+		Filename: prop1.shp
+		Length: 59
+		Tick: 122
+	burnloop:
+		Filename: burn-s.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 512
+		Offset: 0, -21
+		
+prop2:
+	idle:
+		Filename: prop2.shp
+		Start: 59
+	make:
+		Filename: prop2.shp
+		Length: 59
+		Tick: 122
+	  
+prop3:
+	idle:
+		Filename: prop3.shp
+		Start: 59
+	make:
+		Filename: prop3.shp
+		Length: 59
+		Tick: 122
+	  
+prop4:
+	idle:
+		Filename: prop4.shp
+		Start: 59
+	make:
+		Filename: prop4.shp
+		Length: 59
+		Tick: 122
+	  
+prop5:
+	idle:
+		Filename: prop5.shp
+		Start: 59
+	make:
+		Filename: prop5.shp
+		Length: 59
+		Tick: 122
+	  
+prop6:
+	idle:
+		Filename: prop6.shp
+		Start: 59
+	make:
+		Filename: prop6.shp
+		Length: 59
+		Tick: 122
+	  
+prop7:
+	idle:
+		Filename: prop7.shp
+		Start: 59
+	make:
+		Filename: prop7.shp
+		Length: 59
+		Tick: 122

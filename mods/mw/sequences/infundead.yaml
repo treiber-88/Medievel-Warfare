@@ -1,0 +1,602 @@
+acolyte:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: acolyte.shp
+		Start: 122
+		Facings: 8
+	stand:
+		Filename: acolyte.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: acolyte.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: acolyte.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	prey:
+		Filename: acolyte.shp
+		Tick: 100
+		Start: 232
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: acolyte.shp
+		Tick: 100
+		Start: 211
+		Length: 21
+	idle2:
+		Filename: acolyte.shp
+		Tick: 100
+		Start: 190
+		Length: 21 
+	die1:
+		Filename: acolyte.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: acolyte.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: acolyte.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: acolyteicon.shp
+	
+		
+
+undead1:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: undead1smear.shp
+		Start: 122
+		Facings: 8
+	stand:
+		Filename: undead1smear.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: undead1smear.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	make:
+		Filename: undead1born.shp
+		Length: *
+		Tick: 130
+	shoot:
+		Filename: undead1smear.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: undead1smear.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	# large hit
+	die2:
+		Filename: undead1smear.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	# poision
+	die3:
+		Filename: undead1smear.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	# ballista
+	die4:
+		Filename: undead1smear.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: undead1icon.shp
+		
+undead2:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: undead2.shp
+		Start: 122
+		Facings: 8
+	stand:
+		Filename: undead2.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: undead2.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	make:
+		Filename: undead2born.shp
+		Length: *
+		Tick: 130
+	shoot:
+		Filename: undead2.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: undead2.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	# large hit
+	die2:
+		Filename: undead2.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	# poision
+	die3:
+		Filename: undead2.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	# ballista
+	die4:
+		Filename: undead2.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: undead1icon.shp
+		
+undead3:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: undead3.shp
+		Start: 122
+		Facings: 8
+	stand:
+		Filename: undead3.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: undead3.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	make:
+		Filename: undead3born.shp
+		Length: *
+		Tick: 130
+	shoot:
+		Filename: undead3smear.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: undead3.shp
+		Start: 132
+		Length: 21
+		Tick: 80
+	# large hit
+	die2:
+		Filename: undead3.shp
+		Start: 132
+		Length: 21
+		Tick: 80
+	# poision
+	die3:
+		Filename: undead3.shp
+		Start: 132
+		Length: 21
+		Tick: 80
+	# ballista
+	die4:
+		Filename: undead3.shp
+		Start: 132
+		Length: 21
+		Tick: 80
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: undead3icon.shp
+		
+undead4:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: undead4.shp
+		Start: 122
+		Facings: 8
+	stand:
+		Filename: undead4.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: undead4.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	make:
+		Filename: undead4born.shp
+		Length: *
+		Tick: 130
+	shoot:
+		Filename: undead4smear.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: undead4.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	# large hit
+	die2:
+		Filename: undead4.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	# poision
+	die3:
+		Filename: undead4.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	# ballista
+	die4:
+		Filename: undead4.shp
+		Start: 202
+		Length: 20
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+	icon:
+		Filename: undead4icon.shp
+		
+acolyteb:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: acolyteb.shp
+		Start: 122
+		Facings: 8
+	stand:
+		Filename: acolyteb.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: acolyteb.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: acolyteb.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	shootchannel:
+		Filename: acolyteb.shp
+		Tick: 800
+		Facings: 8
+		Frames: 72,79,86,93,100,107,114,121
+	prey:
+		Filename: acolyteb.shp
+		Tick: 100
+		Start: 232
+		Length: 7
+		Facings: 8
+	idle1:
+		Filename: acolyteb.shp
+		Tick: 100
+		Start: 211
+		Length: 21
+	idle2:
+		Filename: acolyteb.shp
+		Tick: 100
+		Start: 190
+		Length: 21 
+	die1:
+		Filename: acolyteb.shp
+		Start: 131
+		Length: 16
+		Tick: 80
+	# large hit
+	die2:
+		Filename: splatterdead.shp
+		Length: *
+		Tick: 80
+	# poision
+	die3:
+		Filename: acolyteb.shp
+		Start: 163
+		Length: 15
+		Tick: 80
+	# ballista
+	die4:
+		Filename: acolyteb.shp
+		Start: 180
+		Length: 11
+		Tick: 80
+	die-crushed:
+		Filename: newe1rot.shp
+		Start: 16
+		Length: 4
+		Tick: 1600
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: cultisticon.shp
+	
+	
+undead5:
+	make:
+		Filename: undead5born.shp
+		Length: *
+		Tick: 130
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: undead5.shp
+		Start: 122
+		Facings: 8
+	stand:
+		Filename: undead5.shp
+		Start: 122
+		Facings: 8
+	run:
+		Filename: undead5.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	shoot:
+		Filename: undead5.shp
+		Tick: 100
+		Start: 66
+		Length: 7
+		Facings: 8
+	die1:
+		Filename: undead5.shp
+		Start: 131
+		Length: 22
+		Tick: 80
+	# large hit
+	die2:
+		Filename: undead5.shp
+		Start: 131
+		Length: 22
+		Tick: 80
+	# poision
+	die3:
+		Filename: undead5.shp
+		Start: 131
+		Length: 22
+		Tick: 80
+	# ballista
+	die4:
+		Filename: undead5.shp
+		Start: 131
+		Length: 22
+		Tick: 80
+	die-crushed:
+		Filename: undead5.shp
+		Start: 131
+		Length: 22
+		Tick: 80
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: undead5icon.shp
+
+undead6:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: undead6.shp
+		Start: 64
+		Facings: 8
+	stand:
+		Filename: undead6.shp
+		Start: 64
+		Facings: 8
+	run:
+		Filename: undead6.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	make:
+		Filename: undead6born.shp
+		Length: *
+		Tick: 130
+	shoot:
+		Filename: undead6.shp
+		Tick: 70
+		Start: 95
+		Length: 14
+		Facings: 8
+	die1:
+		Filename: undead6.shp
+		Start: 74
+		Length: 21
+		Tick: 80
+	# large hit
+	die2:
+		Filename: undead6.shp
+		Start: 74
+		Length: 21
+		Tick: 80
+	# poision
+	die3:
+		Filename: undead6.shp
+		Start: 74
+		Length: 21
+		Tick: 80
+	# ballista
+	die4:
+		Filename: undead6.shp
+		Start: 74
+		Length: 21
+		Tick: 80
+	die-crushed:
+		Filename: undead6.shp
+		Start: 74
+		Length: 21
+		Tick: 80
+		ZOffset: -511
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: undead6icon.shp
+		
+undead7:
+	stunned:
+		Filename: sulm4.shp
+		ZOffset: 125
+		Start: 312
+		Length: 2
+		Tick: 200
+	idle:
+		Filename: undead7.shp
+		Start: 178
+		Facings: 8
+	stand:
+		Filename: undead7.shp
+		Start: 178
+		Facings: 8
+	run:
+		Filename: undead7.shp
+		Start: 0
+		Length: 8
+		Facings: 8
+		Tick: 100
+	make:
+		Filename: undead7born.shp
+		Length: *
+		Tick: 130
+	shoot:
+		Filename: undead7.shp
+		Tick: 100
+		Start: 66
+		Length: 14
+		Facings: 8
+	die1:
+		Filename: undead7.shp
+		Start: 257
+		Length: 20
+		Tick: 80
+	die5:
+		Filename: burningman.shp
+		Length: *
+		Tick: 80
+	icon:
+		Filename: undead7icon.shp
+		
+

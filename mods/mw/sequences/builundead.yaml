@@ -1,0 +1,213 @@
+^pentagram:
+	pentagrams:
+		Filename: pentas.shp
+		Offset: -2,0
+		Length: *
+		ZOffset: -2024
+	circles:
+		Filename: ptimers.shp
+		Length: 21
+		ZOffset: -2024
+	pentagramm:
+		Filename: pentam.shp
+		Offset: -2,0
+		Length: *
+		ZOffset: -2024
+	circlem:
+		Filename: ptimerm.shp
+		Length: 21
+		ZOffset: -2024
+	pentagraml:
+		Filename: pental.shp
+		Offset: -2,0
+		Length: *
+		ZOffset: -2024
+	circlel:
+		Filename: ptimerl.shp
+		Length: 21
+		ZOffset: -2024
+
+sppool: 
+	Inherits: ^pentagram
+	idle:
+		Filename: sppool.shp
+		Start: 37
+	damaged-idle:
+		Filename: sppool.shp
+		Start: 38
+	dead:
+		Filename: sppool.shp
+		Start: 39
+		Tick: 800
+	make:
+		Filename: sppool.shp
+		Length: 37
+		Tick: 140
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib3.tem
+			WINTER: bib3.win
+			SNOW: bib3.sno
+			DESERT: bib3.des
+			JUNGLE: bib3.jun
+			INTERIOR: bib3.tem
+		Length: *
+	icon:
+		Filename: sppoolicon.shp
+
+crypt: 
+	Inherits: ^pentagram
+	idle:
+		Filename: crypt.shp
+		Start: 0
+		Length: 15
+		Tick: 80
+	damaged-idle:
+		Filename: crypt.shp
+		Start: 15
+		Length: 15
+		Tick: 80
+	dead:
+		Filename: crypt.shp
+		Start: 30
+		Tick: 800
+	make:
+		Filename: cryptmake.shp
+		Length: *
+		Tick: 100
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib3.tem
+			WINTER: bib3.win
+			SNOW: bib3.sno
+			DESERT: bib3.des
+			JUNGLE: bib3.jun
+			INTERIOR: bib3.tem
+		Length: *
+	burnloop1:
+		Filename: burn-m.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 512
+		Offset: -22, 10
+	burnloop2:
+		Filename: burn-m.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 512
+		Offset: -3, 17
+	icon:
+		Filename: crypticon.shp
+		
+mauso: 
+	Inherits: ^pentagram
+	idle:
+		Filename: mauso.shp
+		Start: 23
+	damaged-idle:
+		Filename: mauso.shp
+		Start: 24
+	dead:
+		Filename: mauso.shp
+		Start: 25
+		Tick: 800
+	make:
+		Filename: mauso.shp
+		Length: 23
+		Tick: 200
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib3.tem
+			WINTER: bib3.win
+			SNOW: bib3.sno
+			DESERT: bib3.des
+			JUNGLE: bib3.jun
+			INTERIOR: bib3.tem
+		Length: *
+	icon:
+		Filename: mausoicon.shp
+		
+libra: 
+	Inherits: ^pentagram
+	idle:
+		Filename: libra.shp
+		Start: 25
+	damaged-idle:
+		Filename: libra.shp
+		Start: 26
+	dead:
+		Filename: libra.shp
+		Start: 27
+		Tick: 800
+	make:
+		Filename: libra.shp
+		Length: 25
+		Tick: 200
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib3.tem
+			WINTER: bib3.win
+			SNOW: bib3.sno
+			DESERT: bib3.des
+			JUNGLE: bib3.jun
+			INTERIOR: bib3.tem
+		Length: *
+	icon:
+		Filename: libraicon.shp
+		
+tomb: 
+	Inherits: ^pentagram
+	idle:
+		Filename: tomb.shp
+		Start: 25
+		Offset: 0,-12
+	damaged-idle:
+		Filename: tomb.shp
+		Start: 26
+		Offset: 0,-12
+	dead:
+		Filename: tomb.shp
+		Start: 27
+		Tick: 800
+		Offset: 0,-12
+	make:
+		Filename: tomb.shp
+		Length: 25
+		Tick: 200
+		Offset: 0,-12
+	bib:
+		TilesetFilenames:
+			TEMPERAT: bib2.tem
+			WINTER: bib2.win
+			SNOW: bib2.sno
+			DESERT: bib2.des
+			JUNGLE: bib2.jun
+			INTERIOR: bib2.tem
+		Length: *
+	icon:
+		Filename: tombicon.shp
+		
+seal1:
+	icon:
+		Filename: seal1.shp
+		
+seal2:
+	icon:
+		Filename: seal2.shp
+		
+seal3:
+	icon:
+		Filename: seal3.shp
+		
+seal4:
+	icon:
+		Filename: seal4.shp
+		
+seal5:
+	icon:
+		Filename: seal5.shp
+
+		
+		

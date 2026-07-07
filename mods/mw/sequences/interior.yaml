@@ -1,0 +1,737 @@
+        
+stool1:
+	idle:
+		Filename: stoolmw.shp
+		Start: 0
+deadstool1:
+	idle:
+		Filename: stoolmw.shp
+		Start: 8
+stool2:
+	idle:
+		Filename: stoolmw.shp
+		Start: 1
+deadstool2:
+	idle:
+		Filename: stoolmw.shp
+		Start: 9
+stool3:
+	idle:
+		Filename: stoolmw.shp
+		Start: 2
+deadstool3:
+	idle:
+		Filename: stoolmw.shp
+		Start: 10
+stool4:
+	idle:
+		Filename: stoolmw.shp
+		Start: 3
+deadstool4:
+	idle:
+		Filename: stoolmw.shp
+		Start: 11
+stool5:
+	idle:
+		Filename: stoolmw.shp
+		Start: 4
+deadstool5:
+	idle:
+		Filename: stoolmw.shp
+		Start: 12
+stool6:
+	idle:
+		Filename: stoolmw.shp
+		Start: 5
+deadstool6:
+	idle:
+		Filename: stoolmw.shp
+		Start: 13
+stool7:
+	idle:
+		Filename: stoolmw.shp
+		Start: 6
+deadstool7:
+	idle:
+		Filename: stoolmw.shp
+		Start: 14
+stool8:
+	idle:
+		Filename: stoolmw.shp
+		Start: 7
+deadstool8:
+	idle:
+		Filename: stoolmw.shp
+		Start: 15
+        
+table1:
+	idle:
+		Filename: tableroundmw.shp
+		Start: 0
+deadtable1:
+	idle:
+		Filename: tableroundmw.shp
+		Start: 2
+table2:
+	idle:
+		Filename: tableroundmw.shp
+		Start: 1
+deadtable2:
+	idle:
+		Filename: tableroundmw.shp
+		Start: 3
+table3:
+	idle:
+		Filename: itablesquare.shp
+		Start: 0
+deadtable3:
+	idle:
+		Filename: itablesquare.shp
+		Start: 1
+table4:
+	idle:
+		Filename: itablelongv.shp
+		Start: 0
+deadtable4:
+	idle:
+		Filename: itablelongv.shp
+		Start: 1
+table5:
+	idle:
+		Filename: itablelongs.shp
+		Start: 0
+		Offset: 0,3
+deadtable5:
+	idle:
+		Filename: itablelongs.shp
+		Start: 1
+		Offset: 0,3
+ichesta:
+	idle:
+		Filename: ichesta.shp
+		Start: 0
+ichestdeada:
+	idle:
+		Filename: ichesta.shp
+		Start: 9
+		make: *
+ichestb:
+	idle:
+		Filename: ichestb.shp
+		Start: 0
+ichestdeadb:
+	idle:
+		Filename: ichestb.shp
+		Start: 9
+		make: *
+ichestc:
+	idle:
+		Filename: ichestc.shp
+		Start: 0
+ichestdeadc:
+	idle:
+		Filename: ichestc.shp
+		Start: 9
+		make: *
+        
+        
+ipaintinga:
+	idle:
+		Filename: ipainting.shp
+		Start: 0
+ipaintingb:
+	idle:
+		Filename: ipainting.shp
+		Start: 1
+ipaintingc:
+	idle:
+		Filename: ipainting.shp
+		Start: 2
+ipaintingd:
+	idle:
+		Filename: ipainting.shp
+		Start: 3
+        
+barrelmw1:
+	idle:
+		Filename: barrelmw.shp
+		Start: 0
+deadbarrelmw1:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 11
+barrelmw2:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 1
+deadbarrelmw2:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 12
+barrelmw3:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 2
+deadbarrelmw3:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 13
+barrelmw4:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 3
+deadbarrelmw4:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 14
+barrelmw5:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 4
+deadbarrelmw5:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 15
+barrelmw6:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 5
+deadbarrelmw6:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 16
+barrelmw7:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 6
+deadbarrelmw7:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 17
+barrelmw8:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 7
+deadbarrelmw8:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 18
+barrelmw9:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 9
+deadbarrelmw9:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 19
+barrelmw10:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 10
+deadbarrelmw10:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 20
+barrelmw11:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 11
+deadbarrelmw11:
+	idle:
+		Filename: barrelmw.shp
+
+		Start: 21
+        
+idoornorth:
+	idle:
+		Filename: idoorn.shp
+idoornorthopen:
+	idle:
+		Filename: idoorn.shp
+		Start: 9
+		ZOffset: -1025
+	make:
+		Filename: idoorn.shp
+		Length: *
+		Tick: 150
+		ZOffset: -1025
+idoorsouth:
+	idle:
+		Filename: idoors.shp
+idoorsouthopen:
+	idle:
+		Filename: idoors.shp
+		Start: 9
+		ZOffset: -1025
+	make:
+		Filename: idoors.shp
+		Length: *
+		Tick: 150
+		ZOffset: -1025
+idoorwest:
+	idle:
+		Filename: idoorw.shp
+		Offset: 6, -12
+idoorwestopen:
+	idle:
+		Filename: idoorw.shp
+		Start: 9
+		Offset: 6, -12
+		ZOffset: -1025
+	make:
+		Filename: idoorw.shp
+		Length: *
+		Tick: 150
+		Offset: 6, -12
+		ZOffset: -1025
+idooreast:
+	idle:
+		Filename: idoore.shp
+		Offset: -6, -12
+idooreastopen:
+	idle:
+		Filename: idoore.shp
+		Start: 9
+		Offset: -6, -12
+		ZOffset: -1025
+	make:
+		Filename: idoore.shp
+		Length: *
+		Tick: 150
+		Offset: -6, -12
+		ZOffset: -1025
+        
+idoorsnorth:
+	idle:
+		Filename: idoorns.shp
+		Offset: -11,0
+idoorsnorthopen:
+	idle:
+		Filename: idoorns.shp
+		Offset: -11,0
+		Start: 9
+		ZOffset: -1025
+	make:
+		Filename: idoorns.shp
+		Offset: -11,0
+		Length: *
+		Tick: 150
+		ZOffset: -1025
+idoorssouth:
+	idle:
+		Filename: idoorss.shp
+		Offset: -11,0
+idoorssouthopen:
+	idle:
+		Filename: idoorss.shp
+		Offset: -11,0
+		Start: 9
+		ZOffset: -1025
+	make:
+		Filename: idoors.shp
+		Offset: -11,0
+		Length: *
+		Tick: 150
+		ZOffset: -1025
+idoorswest:
+	idle:
+		Filename: idoorws.shp
+		Offset: 6, -12
+idoorswestopen:
+	idle:
+		Filename: idoorws.shp
+		Start: 9
+		Offset: 6, -12
+		ZOffset: -1025
+	make:
+		Filename: idoorws.shp
+		Length: *
+		Tick: 150
+		Offset: 6, -12
+		ZOffset: -1025
+idoorseast:
+	idle:
+		Filename: idoores.shp
+		Offset: -11, -12
+idoorseastopen:
+	idle:
+		Filename: idoores.shp
+		Start: 9
+		Offset: -11, -12
+		ZOffset: -1025
+	make:
+		Filename: idoores.shp
+		Length: *
+		Tick: 150
+		Offset: -1, -12
+		ZOffset: -1025
+        
+idooriron:
+	idle:
+		Filename: idoorgate.shp
+		ZOffset: 1025
+idoorironopen:
+	idle:
+		Filename: idoorgate.shp
+		Start: 9
+	make:
+		Filename: idoorgate.shp
+		Length: *
+		Tick: 150
+		ZOffset: 1025
+        
+idoorbars:
+	idle:
+		Filename: idoorbarsdoor.shp
+		Offset: -11,6
+idoorbarsopen:
+	idle:
+		Filename: idoorbarsdoor.shp
+		Offset: -11,6
+		Start: 9
+		ZOffset: -1025
+	make:
+		Filename: idoorbarsdoor.shp
+		Offset: -11,6
+		Length: *
+		Tick: 150
+		ZOffset: -1025
+        
+
+switcha:
+	idle:
+		Filename: iswitcha.shp
+switchpulleda:
+	idle:
+		Filename: iswitcha.shp
+		Start: 5
+	make:
+		Filename: iswitcha.shp
+		Length: *
+		Tick: 150
+switchb:
+	idle:
+		Filename: iswitchb.shp
+switchpulledb:
+	idle:
+		Filename: iswitchb.shp
+		Start: 5
+	make:
+		Filename: iswitchb.shp
+		Length: *
+		Tick: 150
+switchc:
+	idle:
+		Filename: iswitchc.shp
+switchpulledc:
+	idle:
+		Filename: iswitchc.shp
+		Start: 5
+	make:
+		Filename: iswitchc.shp
+		Length: *
+		Tick: 150
+switchd:
+	idle:
+		Filename: iswitchd.shp
+switchpulledd:
+	idle:
+		Filename: iswitchd.shp
+		Start: 5
+	make:
+		Filename: iswitchd.shp
+		Length: *
+		Tick: 150
+        
+ibooka:
+	idle:
+		Filename: ibooks.shp
+		Start: 0
+ibookb:
+	idle:
+		Filename: ibooks.shp
+		Start: 1
+ibookc:
+	idle:
+		Filename: ibooks.shp
+		Start: 2
+ibookd:
+	idle:
+		Filename: ibooks.shp
+		Start: 3
+ibookdead:
+	idle:
+		Filename: ibooks.shp
+		Start: 4
+        
+ibannera:
+	idle:
+		Filename: ibanner.shp
+		Start: 0
+ibannerb:
+	idle:
+		Filename: ibanner.shp
+		Start: 1
+ibannerc:
+	idle:
+		Filename: ibanner.shp
+		Start: 2
+ibannerd:
+	idle:
+		Filename: ibanner.shp
+		Start: 3
+ibannere:
+	idle:
+		Filename: ibanner.shp
+		Start: 4
+
+objectivea:
+	idle:
+		Filename: imissionobjective.shp
+		Start: 0   
+		ZOffset: 102  
+objectiveb:
+	idle:
+		Filename: imissionobjective.shp
+		Start: 1  
+		ZOffset: 102  
+objectivec:
+	idle:
+		Filename: imissionobjective.shp
+		Start: 2  
+		ZOffset: 102  
+objectived:
+	idle:
+		Filename: imissionobjective.shp
+		Start: 3
+		ZOffset: 102  
+crackwall:
+	idle:
+		Filename: crackwall.shp
+		ZOffset: 102  
+crackwallh:
+	idle:
+		Filename: crackwallh.shp
+		ZOffset: 102  
+        
+        
+firepit:
+	idle:
+		Filename: firepit.shp
+	burnloop:
+		Filename: burn-m.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 512
+		Offset: 0, -6
+        
+firetorch:
+	idle:
+		Filename: firetorch.shp
+	burnloop:
+		Filename: burn-s.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 512
+		Offset: 0, -10
+        
+
+firetorchn:
+	idle:
+		Filename: firetorche.shp
+		Start: 0
+		ZOffset: 1024
+	burnloop:
+		Filename: burn-s.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 1512
+		Offset: 0, -5
+firetorchnw:
+	idle:
+		Filename: firetorche.shp
+		Start: 1
+		ZOffset: 1024
+	burnloop:
+		Filename: burn-s.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 1512
+		Offset: -6, -8
+firetorchw:
+	idle:
+		Filename: firetorche.shp
+		Start: 2
+		ZOffset: 1024
+	burnloop:
+		Filename: burn-s.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 1512
+		Offset: -8, -6
+firetorchsw:
+	idle:
+		Filename: firetorche.shp
+		Start: 3
+		ZOffset: 1024
+	burnloop:
+		Filename: burn-s.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 1512
+		Offset: -7, 3
+firetorchs:
+	idle:
+		Filename: firetorche.shp
+		Start: 4
+		ZOffset: 1024
+	burnloop:
+		Filename: burn-s.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 1512
+		Offset: 0, 4
+firetorchne:
+	idle:
+		Filename: firetorche.shp
+		Start: 7
+		ZOffset: 1024
+	burnloop:
+		Filename: burn-s.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 1512
+		Offset: 6, -8
+firetorche:
+	idle:
+		Filename: firetorche.shp
+		Start: 6
+		ZOffset: 1024
+	burnloop:
+		Filename: burn-s.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 1512
+		Offset: 8, -6
+firetorchse:
+	idle:
+		Filename: firetorche.shp
+		Start: 5
+		ZOffset: 1024
+	burnloop:
+		Filename: burn-s.shp
+		Start: 16
+		Length: 44
+		Tick: 80
+		ZOffset: 1512
+		Offset: 7, 3
+        
+bulb:
+	idle:
+		Filename: bulb.shp
+		Length: *
+		Tick: 200
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+		ZOffset: -10480 
+        
+bulbl:
+	idle:
+		Filename: bulbl.shp
+		Length: *
+		Tick: 200
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+		ZOffset: -10480 
+bulbr:
+	idle:
+		Filename: bulbr.shp
+		Length: *
+		Tick: 200
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+		ZOffset: -10480 
+bulbt:
+	idle:
+		Filename: bulbt.shp
+		Length: *
+		Tick: 200
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+		ZOffset: -10480 
+bulbb:
+	idle:
+		Filename: bulbb.shp
+		Length: *
+		Tick: 200
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+		ZOffset: -10480 
+bulbtr:
+	idle:
+		Filename: bulbtr.shp
+		Length: *
+		Tick: 200
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+		ZOffset: -10480 
+bulbtl:
+	idle:
+		Filename: bulbtl.shp
+		Length: *
+		Tick: 200
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+		ZOffset: -10480 
+bulbbr:
+	idle:
+		Filename: bulbbr.shp
+		Length: *
+		Tick: 200
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+		ZOffset: -10480  
+bulbbl:
+	idle:
+		Filename: bulbbl.shp
+		Length: *
+		Tick: 200
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1 
+		ZOffset: -10480 
+        
+tsbulbtest:
+	idle:
+		Filename: firepit.shp
+		BlendMode: DoubleMultiplicative
+		ZRamp: 1
+	
