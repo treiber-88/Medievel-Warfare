@@ -860,6 +860,9 @@ CRYPT.penta:
 	RevealsShroud:
 		Range: 4c0
 	Inherits: ^Largepenta
+	-Selectable:
+	Selectable:
+		Bounds: 2560, 2560, 0, 0
 	RenderSprites:
 		Image: tomb
 		Palette: undead
@@ -892,6 +895,7 @@ CRYPT.penta:
 	RevealsShroud:
 		Range: 4c0
 	Inherits: ^Wall
+	-Interactable:
 	RequiresBuildableArea:
 		AreaTypes: undeadbuilding
 		Adjacent: 8
